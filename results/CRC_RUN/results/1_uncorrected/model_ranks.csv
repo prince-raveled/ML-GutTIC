@@ -1,0 +1,51 @@
+input,test,model,average_rank,mean_AUROC
+#1 uncorrected,mixed CV,rf,2.8,0.840447007930786
+#1 uncorrected,mixed CV,ridge,3.0,0.8364455659697189
+#1 uncorrected,mixed CV,svm,3.4,0.8250901225666907
+#1 uncorrected,mixed CV,mlp,3.8,0.8298485940879596
+#1 uncorrected,mixed CV,hgb,5.0,0.8271088680605624
+#1 uncorrected,mixed CV,et,6.0,0.8185291997116078
+#1 uncorrected,mixed CV,enet,6.7,0.8174837779379956
+#1 uncorrected,mixed CV,xgb,7.0,0.81211247296323
+#1 uncorrected,mixed CV,lasso,7.5,0.8064167267483778
+#1 uncorrected,mixed CV,knn,9.8,0.7514960346070655
+#1 uncorrected,LOSO: India held out,ridge,1.2,0.6760364004044488
+#1 uncorrected,LOSO: India held out,knn,3.2,0.6248230535894843
+#1 uncorrected,LOSO: India held out,enet,3.5,0.6161779575328615
+#1 uncorrected,LOSO: India held out,mlp,4.0,0.6049544994944389
+#1 uncorrected,LOSO: India held out,lasso,4.7,0.5903943377148634
+#1 uncorrected,LOSO: India held out,svm,6.2,0.5438827098078868
+#1 uncorrected,LOSO: India held out,et,6.8,0.5338725985844287
+#1 uncorrected,LOSO: India held out,rf,7.2,0.5050556117290192
+#1 uncorrected,LOSO: India held out,xgb,8.2,0.4949443882709808
+#1 uncorrected,LOSO: India held out,hgb,10.0,0.3741658240647118
+#1 uncorrected,LOSO: China held out,ridge,2.0,0.7239057239057238
+#1 uncorrected,LOSO: China held out,enet,2.5,0.7160493827160493
+#1 uncorrected,LOSO: China held out,mlp,3.1,0.7023569023569023
+#1 uncorrected,LOSO: China held out,lasso,4.5,0.6915824915824915
+#1 uncorrected,LOSO: China held out,svm,5.9,0.6453423120089786
+#1 uncorrected,LOSO: China held out,et,7.0,0.6430976430976431
+#1 uncorrected,LOSO: China held out,xgb,7.2,0.6448933782267116
+#1 uncorrected,LOSO: China held out,hgb,7.4,0.6323232323232323
+#1 uncorrected,LOSO: China held out,rf,7.6,0.6325476992143659
+#1 uncorrected,LOSO: China held out,knn,7.8,0.6305274971941639
+#1 uncorrected,within India,mlp,2.6,0.8759352881698685
+#1 uncorrected,within India,svm,2.9,0.8808897876643075
+#1 uncorrected,within India,lasso,3.7,0.8741152679474217
+#1 uncorrected,within India,hgb,4.5,0.8663296258847322
+#1 uncorrected,within India,xgb,5.6,0.8614762386248737
+#1 uncorrected,within India,et,6.2,0.8589989888776541
+#1 uncorrected,within India,ridge,6.3,0.8586450960566229
+#1 uncorrected,within India,enet,6.4,0.8625884732052578
+#1 uncorrected,within India,rf,6.8,0.8527300303336703
+#1 uncorrected,within India,knn,10.0,0.7452982810920122
+#1 uncorrected,within China,et,2.4,0.7997755331088665
+#1 uncorrected,within China,rf,3.0,0.7924803591470257
+#1 uncorrected,within China,knn,3.2,0.7883277216610549
+#1 uncorrected,within China,mlp,4.2,0.7771043771043772
+#1 uncorrected,within China,ridge,4.8,0.7753086419753087
+#1 uncorrected,within China,lasso,5.0,0.7598204264870931
+#1 uncorrected,within China,enet,5.6,0.7517396184062851
+#1 uncorrected,within China,xgb,8.6,0.6610549943883276
+#1 uncorrected,within China,svm,8.8,0.6594837261503927
+#1 uncorrected,within China,hgb,9.4,0.6281705948372615

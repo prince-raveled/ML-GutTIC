@@ -1,0 +1,5 @@
+input,samples,genera,studies_tested,consistently_enriched_in_patients,consistently_depleted_in_patients,mixed
+#1 uncorrected,149,275,2,0,0,0
+#2 MMUPHin + Disease,149,118,2,1,0,0
+#3 MMUPHin study only,149,275,2,1,1,0
+#4 MMUPHin + Disease (from #1),149,275,2,1,0,0

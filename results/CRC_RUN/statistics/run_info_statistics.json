@@ -1,0 +1,20 @@
+{
+  "condition": "CRC",
+  "case": "CRC",
+  "control": "Healthy",
+  "files": {
+    "input1": "D:\\Prince\\Projects-Bioinfo\\ML-GutTIC\\FreshStart\\CRC_inputs\\10% Relative abundance merged raw file.tsv",
+    "input2": "D:\\Prince\\Projects-Bioinfo\\ML-GutTIC\\FreshStart\\CRC_inputs\\10% batch-corrected relative abundance file-covariate=disesase.tsv",
+    "input3": "D:\\Prince\\Projects-Bioinfo\\ML-GutTIC\\FreshStart\\CRC_inputs\\RA+10%+batchnormal_CRC.tsv",
+    "input4": "D:\\Prince\\Projects-Bioinfo\\ML-GutTIC\\FreshStart\\CRC_inputs\\RA+10%+batchcovariate_CRC.tsv"
+  },
+  "metadata": "D:\\Prince\\Projects-Bioinfo\\ML-GutTIC\\FreshStart\\CRC_inputs\\metadata_with_studyid.tsv",
+  "method": "Duvallet 2017: per-study Kruskal-Wallis (scipy.stats.mstats.kruskalwallis), BH FDR within study, direction by means, consistent = same direction in >= 2 studies",
+  "q_threshold": 0.05,
+  "min_studies": 2,
+  "re_closure": false,
+  "python": "3.14.6",
+  "scipy": "1.18.1",
+  "pandas": "3.0.5",
+  "seconds": 7.0
+}

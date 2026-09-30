@@ -1,0 +1,5 @@
+input,model,term,R2,F,p,samples
+#1 uncorrected,~ StudyID,StudyID,0.232444049351153,44.5169830625829,0.001,149
+#1 uncorrected,~ Disease,Disease,0.0167298500749362,2.50113151630104,0.015,149
+#1 uncorrected,~ StudyID + Disease (marginal),StudyID,0.232273123006393,45.155805873258,0.001,149
+#1 uncorrected,~ StudyID + Disease (marginal),Disease,0.0165589237301765,3.21919099270627,0.003,149

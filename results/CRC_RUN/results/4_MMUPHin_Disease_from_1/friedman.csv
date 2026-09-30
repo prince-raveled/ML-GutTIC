@@ -1,0 +1,6 @@
+input,test,models,blocks_seeds,chi2,p
+#4 MMUPHin + Disease (from #1),mixed CV,10,5,30.120000000000005,0.00041856343434551094
+#4 MMUPHin + Disease (from #1),LOSO: India held out,10,5,37.407272727272755,2.2258767450552655e-05
+#4 MMUPHin + Disease (from #1),LOSO: China held out,10,5,39.014563106796146,1.145111655513497e-05
+#4 MMUPHin + Disease (from #1),within India,10,5,23.836363636363643,0.0045676528131358436
+#4 MMUPHin + Disease (from #1),within China,10,5,29.378181818181844,0.000559381521761631

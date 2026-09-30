@@ -1,0 +1,351 @@
+input,test,model,seed,fold,AUROC
+#1 presence-absence,mixed CV,rf,1,0,0.9111111111111112
+#1 presence-absence,mixed CV,rf,1,1,0.928888888888889
+#1 presence-absence,mixed CV,rf,1,2,0.8444444444444444
+#1 presence-absence,mixed CV,rf,1,3,0.8125
+#1 presence-absence,mixed CV,rf,1,4,0.7523809523809524
+#1 presence-absence,mixed CV,rf,7,0,0.9066666666666667
+#1 presence-absence,mixed CV,rf,7,1,0.8
+#1 presence-absence,mixed CV,rf,7,2,0.7644444444444445
+#1 presence-absence,mixed CV,rf,7,3,0.875
+#1 presence-absence,mixed CV,rf,7,4,0.8285714285714285
+#1 presence-absence,mixed CV,rf,99,0,0.8088888888888889
+#1 presence-absence,mixed CV,rf,99,1,0.8133333333333335
+#1 presence-absence,mixed CV,rf,99,2,0.9333333333333333
+#1 presence-absence,mixed CV,rf,99,3,0.8928571428571428
+#1 presence-absence,mixed CV,rf,99,4,0.9476190476190477
+#1 presence-absence,mixed CV,rf,2024,0,0.7955555555555557
+#1 presence-absence,mixed CV,rf,2024,1,0.8
+#1 presence-absence,mixed CV,rf,2024,2,0.92
+#1 presence-absence,mixed CV,rf,2024,3,0.7991071428571428
+#1 presence-absence,mixed CV,rf,2024,4,0.8523809523809522
+#1 presence-absence,mixed CV,rf,12345,0,0.9555555555555555
+#1 presence-absence,mixed CV,rf,12345,1,0.8355555555555556
+#1 presence-absence,mixed CV,rf,12345,2,0.9155555555555556
+#1 presence-absence,mixed CV,rf,12345,3,0.8705357142857143
+#1 presence-absence,mixed CV,rf,12345,4,0.7380952380952381
+#1 presence-absence,mixed CV,et,1,0,0.8933333333333334
+#1 presence-absence,mixed CV,et,1,1,0.9133333333333333
+#1 presence-absence,mixed CV,et,1,2,0.8266666666666667
+#1 presence-absence,mixed CV,et,1,3,0.8214285714285714
+#1 presence-absence,mixed CV,et,1,4,0.7809523809523811
+#1 presence-absence,mixed CV,et,7,0,0.9177777777777778
+#1 presence-absence,mixed CV,et,7,1,0.7911111111111111
+#1 presence-absence,mixed CV,et,7,2,0.7733333333333333
+#1 presence-absence,mixed CV,et,7,3,0.8973214285714286
+#1 presence-absence,mixed CV,et,7,4,0.8071428571428572
+#1 presence-absence,mixed CV,et,99,0,0.7822222222222223
+#1 presence-absence,mixed CV,et,99,1,0.808888888888889
+#1 presence-absence,mixed CV,et,99,2,0.9288888888888889
+#1 presence-absence,mixed CV,et,99,3,0.8705357142857143
+#1 presence-absence,mixed CV,et,99,4,0.8952380952380952
+#1 presence-absence,mixed CV,et,2024,0,0.7733333333333334
+#1 presence-absence,mixed CV,et,2024,1,0.8444444444444444
+#1 presence-absence,mixed CV,et,2024,2,0.9333333333333333
+#1 presence-absence,mixed CV,et,2024,3,0.7946428571428572
+#1 presence-absence,mixed CV,et,2024,4,0.8666666666666667
+#1 presence-absence,mixed CV,et,12345,0,0.9511111111111111
+#1 presence-absence,mixed CV,et,12345,1,0.8355555555555556
+#1 presence-absence,mixed CV,et,12345,2,0.9377777777777778
+#1 presence-absence,mixed CV,et,12345,3,0.8348214285714286
+#1 presence-absence,mixed CV,et,12345,4,0.7476190476190476
+#1 presence-absence,mixed CV,xgb,1,0,0.8577777777777779
+#1 presence-absence,mixed CV,xgb,1,1,0.8755555555555555
+#1 presence-absence,mixed CV,xgb,1,2,0.8222222222222222
+#1 presence-absence,mixed CV,xgb,1,3,0.8169642857142857
+#1 presence-absence,mixed CV,xgb,1,4,0.8
+#1 presence-absence,mixed CV,xgb,7,0,0.9066666666666667
+#1 presence-absence,mixed CV,xgb,7,1,0.8044444444444445
+#1 presence-absence,mixed CV,xgb,7,2,0.671111111111111
+#1 presence-absence,mixed CV,xgb,7,3,0.9464285714285714
+#1 presence-absence,mixed CV,xgb,7,4,0.880952380952381
+#1 presence-absence,mixed CV,xgb,99,0,0.7733333333333333
+#1 presence-absence,mixed CV,xgb,99,1,0.8355555555555556
+#1 presence-absence,mixed CV,xgb,99,2,0.9644444444444444
+#1 presence-absence,mixed CV,xgb,99,3,0.8883928571428572
+#1 presence-absence,mixed CV,xgb,99,4,0.861904761904762
+#1 presence-absence,mixed CV,xgb,2024,0,0.831111111111111
+#1 presence-absence,mixed CV,xgb,2024,1,0.8311111111111112
+#1 presence-absence,mixed CV,xgb,2024,2,0.9288888888888889
+#1 presence-absence,mixed CV,xgb,2024,3,0.7678571428571428
+#1 presence-absence,mixed CV,xgb,2024,4,0.819047619047619
+#1 presence-absence,mixed CV,xgb,12345,0,0.9111111111111111
+#1 presence-absence,mixed CV,xgb,12345,1,0.8933333333333334
+#1 presence-absence,mixed CV,xgb,12345,2,0.9511111111111111
+#1 presence-absence,mixed CV,xgb,12345,3,0.8258928571428571
+#1 presence-absence,mixed CV,xgb,12345,4,0.7761904761904762
+#1 presence-absence,mixed CV,hgb,1,0,0.8533333333333333
+#1 presence-absence,mixed CV,hgb,1,1,0.8266666666666667
+#1 presence-absence,mixed CV,hgb,1,2,0.8444444444444446
+#1 presence-absence,mixed CV,hgb,1,3,0.8482142857142857
+#1 presence-absence,mixed CV,hgb,1,4,0.8047619047619048
+#1 presence-absence,mixed CV,hgb,7,0,0.888888888888889
+#1 presence-absence,mixed CV,hgb,7,1,0.768888888888889
+#1 presence-absence,mixed CV,hgb,7,2,0.6888888888888889
+#1 presence-absence,mixed CV,hgb,7,3,0.8883928571428571
+#1 presence-absence,mixed CV,hgb,7,4,0.9333333333333333
+#1 presence-absence,mixed CV,hgb,99,0,0.76
+#1 presence-absence,mixed CV,hgb,99,1,0.8400000000000001
+#1 presence-absence,mixed CV,hgb,99,2,0.9644444444444444
+#1 presence-absence,mixed CV,hgb,99,3,0.8169642857142856
+#1 presence-absence,mixed CV,hgb,99,4,0.7904761904761906
+#1 presence-absence,mixed CV,hgb,2024,0,0.8044444444444444
+#1 presence-absence,mixed CV,hgb,2024,1,0.8266666666666667
+#1 presence-absence,mixed CV,hgb,2024,2,0.8755555555555556
+#1 presence-absence,mixed CV,hgb,2024,3,0.7723214285714286
+#1 presence-absence,mixed CV,hgb,2024,4,0.780952380952381
+#1 presence-absence,mixed CV,hgb,12345,0,0.8844444444444445
+#1 presence-absence,mixed CV,hgb,12345,1,0.9066666666666667
+#1 presence-absence,mixed CV,hgb,12345,2,0.9288888888888889
+#1 presence-absence,mixed CV,hgb,12345,3,0.8035714285714286
+#1 presence-absence,mixed CV,hgb,12345,4,0.7952380952380952
+#1 presence-absence,mixed CV,ridge,1,0,0.8933333333333333
+#1 presence-absence,mixed CV,ridge,1,1,0.8711111111111111
+#1 presence-absence,mixed CV,ridge,1,2,0.8533333333333334
+#1 presence-absence,mixed CV,ridge,1,3,0.8035714285714286
+#1 presence-absence,mixed CV,ridge,1,4,0.8047619047619048
+#1 presence-absence,mixed CV,ridge,7,0,0.9244444444444444
+#1 presence-absence,mixed CV,ridge,7,1,0.8666666666666667
+#1 presence-absence,mixed CV,ridge,7,2,0.7466666666666667
+#1 presence-absence,mixed CV,ridge,7,3,0.8660714285714286
+#1 presence-absence,mixed CV,ridge,7,4,0.8714285714285714
+#1 presence-absence,mixed CV,ridge,99,0,0.7822222222222222
+#1 presence-absence,mixed CV,ridge,99,1,0.8044444444444444
+#1 presence-absence,mixed CV,ridge,99,2,0.9422222222222223
+#1 presence-absence,mixed CV,ridge,99,3,0.8794642857142858
+#1 presence-absence,mixed CV,ridge,99,4,0.8904761904761905
+#1 presence-absence,mixed CV,ridge,2024,0,0.8133333333333334
+#1 presence-absence,mixed CV,ridge,2024,1,0.8444444444444444
+#1 presence-absence,mixed CV,ridge,2024,2,0.9377777777777778
+#1 presence-absence,mixed CV,ridge,2024,3,0.8125
+#1 presence-absence,mixed CV,ridge,2024,4,0.8761904761904762
+#1 presence-absence,mixed CV,ridge,12345,0,0.9733333333333334
+#1 presence-absence,mixed CV,ridge,12345,1,0.8888888888888888
+#1 presence-absence,mixed CV,ridge,12345,2,0.8844444444444445
+#1 presence-absence,mixed CV,ridge,12345,3,0.90625
+#1 presence-absence,mixed CV,ridge,12345,4,0.7714285714285716
+#1 presence-absence,mixed CV,lasso,1,0,0.88
+#1 presence-absence,mixed CV,lasso,1,1,0.8266666666666667
+#1 presence-absence,mixed CV,lasso,1,2,0.808888888888889
+#1 presence-absence,mixed CV,lasso,1,3,0.7723214285714286
+#1 presence-absence,mixed CV,lasso,1,4,0.819047619047619
+#1 presence-absence,mixed CV,lasso,7,0,0.8888888888888891
+#1 presence-absence,mixed CV,lasso,7,1,0.6733333333333333
+#1 presence-absence,mixed CV,lasso,7,2,0.711111111111111
+#1 presence-absence,mixed CV,lasso,7,3,0.8906249999999999
+#1 presence-absence,mixed CV,lasso,7,4,0.8523809523809525
+#1 presence-absence,mixed CV,lasso,99,0,0.7466666666666666
+#1 presence-absence,mixed CV,lasso,99,1,0.8088888888888889
+#1 presence-absence,mixed CV,lasso,99,2,0.9555555555555556
+#1 presence-absence,mixed CV,lasso,99,3,0.8080357142857143
+#1 presence-absence,mixed CV,lasso,99,4,0.8809523809523809
+#1 presence-absence,mixed CV,lasso,2024,0,0.7733333333333334
+#1 presence-absence,mixed CV,lasso,2024,1,0.7088888888888889
+#1 presence-absence,mixed CV,lasso,2024,2,0.9111111111111111
+#1 presence-absence,mixed CV,lasso,2024,3,0.7589285714285714
+#1 presence-absence,mixed CV,lasso,2024,4,0.8238095238095238
+#1 presence-absence,mixed CV,lasso,12345,0,0.9066666666666666
+#1 presence-absence,mixed CV,lasso,12345,1,0.8311111111111111
+#1 presence-absence,mixed CV,lasso,12345,2,0.9244444444444444
+#1 presence-absence,mixed CV,lasso,12345,3,0.7723214285714286
+#1 presence-absence,mixed CV,lasso,12345,4,0.7952380952380953
+#1 presence-absence,mixed CV,enet,1,0,0.9288888888888889
+#1 presence-absence,mixed CV,enet,1,1,0.8755555555555556
+#1 presence-absence,mixed CV,enet,1,2,0.84
+#1 presence-absence,mixed CV,enet,1,3,0.8392857142857143
+#1 presence-absence,mixed CV,enet,1,4,0.7809523809523811
+#1 presence-absence,mixed CV,enet,7,0,0.8911111111111111
+#1 presence-absence,mixed CV,enet,7,1,0.7177777777777777
+#1 presence-absence,mixed CV,enet,7,2,0.7288888888888889
+#1 presence-absence,mixed CV,enet,7,3,0.8794642857142857
+#1 presence-absence,mixed CV,enet,7,4,0.8857142857142858
+#1 presence-absence,mixed CV,enet,99,0,0.7688888888888888
+#1 presence-absence,mixed CV,enet,99,1,0.8088888888888889
+#1 presence-absence,mixed CV,enet,99,2,0.9466666666666667
+#1 presence-absence,mixed CV,enet,99,3,0.8660714285714286
+#1 presence-absence,mixed CV,enet,99,4,0.9142857142857143
+#1 presence-absence,mixed CV,enet,2024,0,0.7644444444444445
+#1 presence-absence,mixed CV,enet,2024,1,0.691111111111111
+#1 presence-absence,mixed CV,enet,2024,2,0.9333333333333333
+#1 presence-absence,mixed CV,enet,2024,3,0.7589285714285715
+#1 presence-absence,mixed CV,enet,2024,4,0.8285714285714286
+#1 presence-absence,mixed CV,enet,12345,0,0.9466666666666667
+#1 presence-absence,mixed CV,enet,12345,1,0.7266666666666666
+#1 presence-absence,mixed CV,enet,12345,2,0.9422222222222223
+#1 presence-absence,mixed CV,enet,12345,3,0.8214285714285714
+#1 presence-absence,mixed CV,enet,12345,4,0.7857142857142858
+#1 presence-absence,mixed CV,svm,1,0,0.9466666666666668
+#1 presence-absence,mixed CV,svm,1,1,0.8311111111111111
+#1 presence-absence,mixed CV,svm,1,2,0.8311111111111111
+#1 presence-absence,mixed CV,svm,1,3,0.7901785714285714
+#1 presence-absence,mixed CV,svm,1,4,0.7857142857142857
+#1 presence-absence,mixed CV,svm,7,0,0.92
+#1 presence-absence,mixed CV,svm,7,1,0.8755555555555555
+#1 presence-absence,mixed CV,svm,7,2,0.7155555555555556
+#1 presence-absence,mixed CV,svm,7,3,0.8839285714285714
+#1 presence-absence,mixed CV,svm,7,4,0.7857142857142857
+#1 presence-absence,mixed CV,svm,99,0,0.7377777777777779
+#1 presence-absence,mixed CV,svm,99,1,0.7822222222222222
+#1 presence-absence,mixed CV,svm,99,2,0.8888888888888888
+#1 presence-absence,mixed CV,svm,99,3,0.8928571428571428
+#1 presence-absence,mixed CV,svm,99,4,0.8380952380952381
+#1 presence-absence,mixed CV,svm,2024,0,0.8222222222222223
+#1 presence-absence,mixed CV,svm,2024,1,0.84
+#1 presence-absence,mixed CV,svm,2024,2,0.9111111111111111
+#1 presence-absence,mixed CV,svm,2024,3,0.7857142857142856
+#1 presence-absence,mixed CV,svm,2024,4,0.8285714285714286
+#1 presence-absence,mixed CV,svm,12345,0,0.9555555555555556
+#1 presence-absence,mixed CV,svm,12345,1,0.8933333333333333
+#1 presence-absence,mixed CV,svm,12345,2,0.9022222222222223
+#1 presence-absence,mixed CV,svm,12345,3,0.90625
+#1 presence-absence,mixed CV,svm,12345,4,0.7523809523809524
+#1 presence-absence,mixed CV,knn,1,0,0.7911111111111111
+#1 presence-absence,mixed CV,knn,1,1,0.8244444444444444
+#1 presence-absence,mixed CV,knn,1,2,0.8400000000000001
+#1 presence-absence,mixed CV,knn,1,3,0.6227678571428571
+#1 presence-absence,mixed CV,knn,1,4,0.7619047619047619
+#1 presence-absence,mixed CV,knn,7,0,0.7822222222222222
+#1 presence-absence,mixed CV,knn,7,1,0.8266666666666667
+#1 presence-absence,mixed CV,knn,7,2,0.6888888888888889
+#1 presence-absence,mixed CV,knn,7,3,0.875
+#1 presence-absence,mixed CV,knn,7,4,0.7666666666666667
+#1 presence-absence,mixed CV,knn,99,0,0.668888888888889
+#1 presence-absence,mixed CV,knn,99,1,0.7644444444444445
+#1 presence-absence,mixed CV,knn,99,2,0.8266666666666667
+#1 presence-absence,mixed CV,knn,99,3,0.8392857142857143
+#1 presence-absence,mixed CV,knn,99,4,0.8809523809523809
+#1 presence-absence,mixed CV,knn,2024,0,0.6733333333333333
+#1 presence-absence,mixed CV,knn,2024,1,0.8222222222222222
+#1 presence-absence,mixed CV,knn,2024,2,0.8711111111111112
+#1 presence-absence,mixed CV,knn,2024,3,0.7633928571428572
+#1 presence-absence,mixed CV,knn,2024,4,0.7952380952380953
+#1 presence-absence,mixed CV,knn,12345,0,0.9022222222222223
+#1 presence-absence,mixed CV,knn,12345,1,0.8711111111111112
+#1 presence-absence,mixed CV,knn,12345,2,0.9155555555555557
+#1 presence-absence,mixed CV,knn,12345,3,0.7767857142857143
+#1 presence-absence,mixed CV,knn,12345,4,0.7095238095238096
+#1 presence-absence,mixed CV,mlp,1,0,0.9111111111111111
+#1 presence-absence,mixed CV,mlp,1,1,0.8355555555555556
+#1 presence-absence,mixed CV,mlp,1,2,0.8177777777777777
+#1 presence-absence,mixed CV,mlp,1,3,0.7767857142857142
+#1 presence-absence,mixed CV,mlp,1,4,0.7952380952380953
+#1 presence-absence,mixed CV,mlp,7,0,0.88
+#1 presence-absence,mixed CV,mlp,7,1,0.8355555555555555
+#1 presence-absence,mixed CV,mlp,7,2,0.7022222222222222
+#1 presence-absence,mixed CV,mlp,7,3,0.8258928571428572
+#1 presence-absence,mixed CV,mlp,7,4,0.8952380952380953
+#1 presence-absence,mixed CV,mlp,99,0,0.7644444444444445
+#1 presence-absence,mixed CV,mlp,99,1,0.8400000000000001
+#1 presence-absence,mixed CV,mlp,99,2,0.9111111111111111
+#1 presence-absence,mixed CV,mlp,99,3,0.8705357142857143
+#1 presence-absence,mixed CV,mlp,99,4,0.8666666666666667
+#1 presence-absence,mixed CV,mlp,2024,0,0.8177777777777778
+#1 presence-absence,mixed CV,mlp,2024,1,0.88
+#1 presence-absence,mixed CV,mlp,2024,2,0.9377777777777778
+#1 presence-absence,mixed CV,mlp,2024,3,0.7946428571428572
+#1 presence-absence,mixed CV,mlp,2024,4,0.8714285714285714
+#1 presence-absence,mixed CV,mlp,12345,0,0.8888888888888888
+#1 presence-absence,mixed CV,mlp,12345,1,0.9111111111111111
+#1 presence-absence,mixed CV,mlp,12345,2,0.9111111111111112
+#1 presence-absence,mixed CV,mlp,12345,3,0.8348214285714286
+#1 presence-absence,mixed CV,mlp,12345,4,0.7857142857142857
+#1 presence-absence,LOSO: India held out,rf,1,0,0.7199191102123357
+#1 presence-absence,LOSO: India held out,rf,7,0,0.7770475227502528
+#1 presence-absence,LOSO: India held out,rf,99,0,0.782103134479272
+#1 presence-absence,LOSO: India held out,rf,2024,0,0.756319514661274
+#1 presence-absence,LOSO: India held out,rf,12345,0,0.7780586450960566
+#1 presence-absence,LOSO: India held out,et,1,0,0.7939838220424671
+#1 presence-absence,LOSO: India held out,et,7,0,0.7942366026289182
+#1 presence-absence,LOSO: India held out,et,99,0,0.7765419615773508
+#1 presence-absence,LOSO: India held out,et,2024,0,0.8301314459049546
+#1 presence-absence,LOSO: India held out,et,12345,0,0.7641557128412538
+#1 presence-absence,LOSO: India held out,xgb,1,0,0.6653185035389282
+#1 presence-absence,LOSO: India held out,xgb,7,0,0.6233569261880688
+#1 presence-absence,LOSO: India held out,xgb,99,0,0.6233569261880688
+#1 presence-absence,LOSO: India held out,xgb,2024,0,0.6233569261880688
+#1 presence-absence,LOSO: India held out,xgb,12345,0,0.6198179979777553
+#1 presence-absence,LOSO: India held out,hgb,1,0,0.47269969666329625
+#1 presence-absence,LOSO: India held out,hgb,7,0,0.47269969666329625
+#1 presence-absence,LOSO: India held out,hgb,99,0,0.47269969666329625
+#1 presence-absence,LOSO: India held out,hgb,2024,0,0.47269969666329625
+#1 presence-absence,LOSO: India held out,hgb,12345,0,0.47269969666329625
+#1 presence-absence,LOSO: India held out,ridge,1,0,0.7467138523761375
+#1 presence-absence,LOSO: India held out,ridge,7,0,0.7477249747219413
+#1 presence-absence,LOSO: India held out,ridge,99,0,0.7355915065722952
+#1 presence-absence,LOSO: India held out,ridge,2024,0,0.762891809908999
+#1 presence-absence,LOSO: India held out,ridge,12345,0,0.762891809908999
+#1 presence-absence,LOSO: India held out,lasso,1,0,0.6946410515672397
+#1 presence-absence,LOSO: India held out,lasso,7,0,0.7259858442871587
+#1 presence-absence,LOSO: India held out,lasso,99,0,0.7244691607684529
+#1 presence-absence,LOSO: India held out,lasso,2024,0,0.7254802831142568
+#1 presence-absence,LOSO: India held out,lasso,12345,0,0.7264914054600607
+#1 presence-absence,LOSO: India held out,enet,1,0,0.7659251769464105
+#1 presence-absence,LOSO: India held out,enet,7,0,0.7881698685540951
+#1 presence-absence,LOSO: India held out,enet,99,0,0.7386248736097067
+#1 presence-absence,LOSO: India held out,enet,2024,0,0.7269969666329625
+#1 presence-absence,LOSO: India held out,enet,12345,0,0.7259858442871587
+#1 presence-absence,LOSO: India held out,svm,1,0,0.7669362992922143
+#1 presence-absence,LOSO: India held out,svm,7,0,0.7517694641051568
+#1 presence-absence,LOSO: India held out,svm,99,0,0.7669362992922143
+#1 presence-absence,LOSO: India held out,svm,2024,0,0.7396359959555106
+#1 presence-absence,LOSO: India held out,svm,12345,0,0.7396359959555106
+#1 presence-absence,LOSO: India held out,knn,1,0,0.6268958543983822
+#1 presence-absence,LOSO: India held out,knn,7,0,0.6268958543983822
+#1 presence-absence,LOSO: India held out,knn,99,0,0.6268958543983822
+#1 presence-absence,LOSO: India held out,knn,2024,0,0.6061678463094035
+#1 presence-absence,LOSO: India held out,knn,12345,0,0.6256319514661274
+#1 presence-absence,LOSO: India held out,mlp,1,0,0.6779575328614762
+#1 presence-absence,LOSO: India held out,mlp,7,0,0.7472194135490395
+#1 presence-absence,LOSO: India held out,mlp,99,0,0.7740141557128414
+#1 presence-absence,LOSO: India held out,mlp,2024,0,0.6774519716885744
+#1 presence-absence,LOSO: India held out,mlp,12345,0,0.6986855409504551
+#1 presence-absence,LOSO: China held out,rf,1,0,0.7665544332210998
+#1 presence-absence,LOSO: China held out,rf,7,0,0.7620650953984288
+#1 presence-absence,LOSO: China held out,rf,99,0,0.7755331088664422
+#1 presence-absence,LOSO: China held out,rf,2024,0,0.712682379349046
+#1 presence-absence,LOSO: China held out,rf,12345,0,0.7648709315375982
+#1 presence-absence,LOSO: China held out,et,1,0,0.7149270482603816
+#1 presence-absence,LOSO: China held out,et,7,0,0.7671156004489338
+#1 presence-absence,LOSO: China held out,et,99,0,0.7575757575757576
+#1 presence-absence,LOSO: China held out,et,2024,0,0.7687991021324355
+#1 presence-absence,LOSO: China held out,et,12345,0,0.7542087542087542
+#1 presence-absence,LOSO: China held out,xgb,1,0,0.7609427609427609
+#1 presence-absence,LOSO: China held out,xgb,7,0,0.7519640852974185
+#1 presence-absence,LOSO: China held out,xgb,99,0,0.7373737373737373
+#1 presence-absence,LOSO: China held out,xgb,2024,0,0.7609427609427609
+#1 presence-absence,LOSO: China held out,xgb,12345,0,0.7609427609427609
+#1 presence-absence,LOSO: China held out,hgb,1,0,0.7317620650953984
+#1 presence-absence,LOSO: China held out,hgb,7,0,0.7317620650953984
+#1 presence-absence,LOSO: China held out,hgb,99,0,0.7485970819304152
+#1 presence-absence,LOSO: China held out,hgb,2024,0,0.7508417508417509
+#1 presence-absence,LOSO: China held out,hgb,12345,0,0.7317620650953984
+#1 presence-absence,LOSO: China held out,ridge,1,0,0.7530864197530864
+#1 presence-absence,LOSO: China held out,ridge,7,0,0.7530864197530864
+#1 presence-absence,LOSO: China held out,ridge,99,0,0.7373737373737373
+#1 presence-absence,LOSO: China held out,ridge,2024,0,0.7586980920314252
+#1 presence-absence,LOSO: China held out,ridge,12345,0,0.7530864197530864
+#1 presence-absence,LOSO: China held out,lasso,1,0,0.7384960718294051
+#1 presence-absence,LOSO: China held out,lasso,7,0,0.7306397306397305
+#1 presence-absence,LOSO: China held out,lasso,99,0,0.6902356902356902
+#1 presence-absence,LOSO: China held out,lasso,2024,0,0.7362514029180696
+#1 presence-absence,LOSO: China held out,lasso,12345,0,0.7362514029180696
+#1 presence-absence,LOSO: China held out,enet,1,0,0.7384960718294051
+#1 presence-absence,LOSO: China held out,enet,7,0,0.7362514029180696
+#1 presence-absence,LOSO: China held out,enet,99,0,0.7227833894500562
+#1 presence-absence,LOSO: China held out,enet,2024,0,0.7497194163860831
+#1 presence-absence,LOSO: China held out,enet,12345,0,0.7373737373737373
+#1 presence-absence,LOSO: China held out,svm,1,0,0.7283950617283951
+#1 presence-absence,LOSO: China held out,svm,7,0,0.7250280583613917
+#1 presence-absence,LOSO: China held out,svm,99,0,0.7250280583613917
+#1 presence-absence,LOSO: China held out,svm,2024,0,0.7250280583613917
+#1 presence-absence,LOSO: China held out,svm,12345,0,0.7093153759820426
+#1 presence-absence,LOSO: China held out,knn,1,0,0.7104377104377104
+#1 presence-absence,LOSO: China held out,knn,7,0,0.6049382716049383
+#1 presence-absence,LOSO: China held out,knn,99,0,0.6924803591470258
+#1 presence-absence,LOSO: China held out,knn,2024,0,0.7104377104377104
+#1 presence-absence,LOSO: China held out,knn,12345,0,0.7104377104377104
+#1 presence-absence,LOSO: China held out,mlp,1,0,0.7384960718294051
+#1 presence-absence,LOSO: China held out,mlp,7,0,0.7598204264870932
+#1 presence-absence,LOSO: China held out,mlp,99,0,0.7351290684624019
+#1 presence-absence,LOSO: China held out,mlp,2024,0,0.7732884399551065
+#1 presence-absence,LOSO: China held out,mlp,12345,0,0.7104377104377104

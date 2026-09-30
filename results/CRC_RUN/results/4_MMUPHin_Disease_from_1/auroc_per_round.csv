@@ -1,0 +1,851 @@
+input,test,model,seed,fold,AUROC
+#4 MMUPHin + Disease (from #1),mixed CV,rf,1,0,0.9600000000000001
+#4 MMUPHin + Disease (from #1),mixed CV,rf,1,1,0.9111111111111112
+#4 MMUPHin + Disease (from #1),mixed CV,rf,1,2,0.8577777777777778
+#4 MMUPHin + Disease (from #1),mixed CV,rf,1,3,0.7410714285714286
+#4 MMUPHin + Disease (from #1),mixed CV,rf,1,4,0.8095238095238095
+#4 MMUPHin + Disease (from #1),mixed CV,rf,7,0,0.9511111111111111
+#4 MMUPHin + Disease (from #1),mixed CV,rf,7,1,0.7955555555555556
+#4 MMUPHin + Disease (from #1),mixed CV,rf,7,2,0.7688888888888888
+#4 MMUPHin + Disease (from #1),mixed CV,rf,7,3,0.8258928571428571
+#4 MMUPHin + Disease (from #1),mixed CV,rf,7,4,0.861904761904762
+#4 MMUPHin + Disease (from #1),mixed CV,rf,99,0,0.8333333333333333
+#4 MMUPHin + Disease (from #1),mixed CV,rf,99,1,0.8311111111111111
+#4 MMUPHin + Disease (from #1),mixed CV,rf,99,2,0.8844444444444444
+#4 MMUPHin + Disease (from #1),mixed CV,rf,99,3,0.8839285714285714
+#4 MMUPHin + Disease (from #1),mixed CV,rf,99,4,0.8761904761904762
+#4 MMUPHin + Disease (from #1),mixed CV,rf,2024,0,0.7977777777777778
+#4 MMUPHin + Disease (from #1),mixed CV,rf,2024,1,0.8
+#4 MMUPHin + Disease (from #1),mixed CV,rf,2024,2,0.9022222222222223
+#4 MMUPHin + Disease (from #1),mixed CV,rf,2024,3,0.8169642857142857
+#4 MMUPHin + Disease (from #1),mixed CV,rf,2024,4,0.8714285714285714
+#4 MMUPHin + Disease (from #1),mixed CV,rf,12345,0,0.9155555555555556
+#4 MMUPHin + Disease (from #1),mixed CV,rf,12345,1,0.8266666666666667
+#4 MMUPHin + Disease (from #1),mixed CV,rf,12345,2,0.9199999999999999
+#4 MMUPHin + Disease (from #1),mixed CV,rf,12345,3,0.9419642857142857
+#4 MMUPHin + Disease (from #1),mixed CV,rf,12345,4,0.75
+#4 MMUPHin + Disease (from #1),mixed CV,et,1,0,0.9266666666666666
+#4 MMUPHin + Disease (from #1),mixed CV,et,1,1,0.92
+#4 MMUPHin + Disease (from #1),mixed CV,et,1,2,0.8844444444444445
+#4 MMUPHin + Disease (from #1),mixed CV,et,1,3,0.7477678571428572
+#4 MMUPHin + Disease (from #1),mixed CV,et,1,4,0.8523809523809525
+#4 MMUPHin + Disease (from #1),mixed CV,et,7,0,0.9
+#4 MMUPHin + Disease (from #1),mixed CV,et,7,1,0.7644444444444445
+#4 MMUPHin + Disease (from #1),mixed CV,et,7,2,0.7866666666666667
+#4 MMUPHin + Disease (from #1),mixed CV,et,7,3,0.8258928571428572
+#4 MMUPHin + Disease (from #1),mixed CV,et,7,4,0.8166666666666667
+#4 MMUPHin + Disease (from #1),mixed CV,et,99,0,0.8022222222222223
+#4 MMUPHin + Disease (from #1),mixed CV,et,99,1,0.8600000000000001
+#4 MMUPHin + Disease (from #1),mixed CV,et,99,2,0.8866666666666667
+#4 MMUPHin + Disease (from #1),mixed CV,et,99,3,0.9017857142857143
+#4 MMUPHin + Disease (from #1),mixed CV,et,99,4,0.8952380952380954
+#4 MMUPHin + Disease (from #1),mixed CV,et,2024,0,0.8222222222222222
+#4 MMUPHin + Disease (from #1),mixed CV,et,2024,1,0.8711111111111112
+#4 MMUPHin + Disease (from #1),mixed CV,et,2024,2,0.928888888888889
+#4 MMUPHin + Disease (from #1),mixed CV,et,2024,3,0.8191964285714286
+#4 MMUPHin + Disease (from #1),mixed CV,et,2024,4,0.8142857142857143
+#4 MMUPHin + Disease (from #1),mixed CV,et,12345,0,0.88
+#4 MMUPHin + Disease (from #1),mixed CV,et,12345,1,0.8066666666666668
+#4 MMUPHin + Disease (from #1),mixed CV,et,12345,2,0.9155555555555556
+#4 MMUPHin + Disease (from #1),mixed CV,et,12345,3,0.9285714285714286
+#4 MMUPHin + Disease (from #1),mixed CV,et,12345,4,0.7904761904761906
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,1,0,0.8622222222222223
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,1,1,0.8222222222222222
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,1,2,0.8177777777777777
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,1,3,0.8125
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,1,4,0.780952380952381
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,7,0,0.9066666666666666
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,7,1,0.7866666666666667
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,7,2,0.64
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,7,3,0.7901785714285714
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,7,4,0.7238095238095238
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,99,0,0.8088888888888889
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,99,1,0.72
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,99,2,0.9155555555555556
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,99,3,0.8616071428571428
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,99,4,0.8095238095238095
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,2024,0,0.76
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,2024,1,0.8311111111111111
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,2024,2,0.9111111111111111
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,2024,3,0.6607142857142857
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,2024,4,0.861904761904762
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,12345,0,0.7733333333333333
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,12345,1,0.6977777777777777
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,12345,2,0.9333333333333333
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,12345,3,0.8705357142857143
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,12345,4,0.7
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,1,0,0.8711111111111112
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,1,1,0.8755555555555556
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,1,2,0.7822222222222222
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,1,3,0.7767857142857143
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,1,4,0.7523809523809524
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,7,0,0.9022222222222223
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,7,1,0.8044444444444445
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,7,2,0.6355555555555555
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,7,3,0.8035714285714285
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,7,4,0.8476190476190476
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,99,0,0.7688888888888888
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,99,1,0.7911111111111111
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,99,2,0.9333333333333333
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,99,3,0.8392857142857143
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,99,4,0.7476190476190476
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,2024,0,0.7911111111111111
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,2024,1,0.7777777777777778
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,2024,2,0.8533333333333334
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,2024,3,0.65625
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,2024,4,0.8761904761904762
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,12345,0,0.8311111111111111
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,12345,1,0.7377777777777778
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,12345,2,0.8977777777777778
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,12345,3,0.8883928571428572
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,12345,4,0.761904761904762
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,1,0,0.9600000000000001
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,1,1,0.8577777777777779
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,1,2,0.84
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,1,3,0.84375
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,1,4,0.8
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,7,0,0.9288888888888889
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,7,1,0.8666666666666668
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,7,2,0.648888888888889
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,7,3,0.8794642857142857
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,7,4,0.8809523809523809
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,99,0,0.8355555555555555
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,99,1,0.8044444444444445
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,99,2,0.9377777777777778
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,99,3,0.9017857142857143
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,99,4,0.8523809523809524
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,2024,0,0.8266666666666667
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,2024,1,0.8933333333333333
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,2024,2,0.8755555555555555
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,2024,3,0.8258928571428572
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,2024,4,0.861904761904762
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,12345,0,0.9288888888888889
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,12345,1,0.8888888888888888
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,12345,2,0.9066666666666666
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,12345,3,0.8973214285714286
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,12345,4,0.7952380952380953
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,1,0,0.9066666666666666
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,1,1,0.76
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,1,2,0.7911111111111111
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,1,3,0.7455357142857143
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,1,4,0.8285714285714286
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,7,0,0.9066666666666667
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,7,1,0.8044444444444444
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,7,2,0.5822222222222222
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,7,3,0.90625
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,7,4,0.8142857142857143
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,99,0,0.7644444444444445
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,99,1,0.8177777777777778
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,99,2,0.8844444444444444
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,99,3,0.8348214285714286
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,99,4,0.7666666666666667
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,2024,0,0.6799999999999999
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,2024,1,0.7866666666666666
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,2024,2,0.8222222222222223
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,2024,3,0.71875
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,2024,4,0.8285714285714285
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,12345,0,0.8755555555555554
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,12345,1,0.8266666666666667
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,12345,2,0.92
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,12345,3,0.7723214285714286
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,12345,4,0.7904761904761906
+#4 MMUPHin + Disease (from #1),mixed CV,enet,1,0,0.9022222222222224
+#4 MMUPHin + Disease (from #1),mixed CV,enet,1,1,0.8577777777777779
+#4 MMUPHin + Disease (from #1),mixed CV,enet,1,2,0.8133333333333334
+#4 MMUPHin + Disease (from #1),mixed CV,enet,1,3,0.8258928571428572
+#4 MMUPHin + Disease (from #1),mixed CV,enet,1,4,0.8
+#4 MMUPHin + Disease (from #1),mixed CV,enet,7,0,0.92
+#4 MMUPHin + Disease (from #1),mixed CV,enet,7,1,0.7955555555555556
+#4 MMUPHin + Disease (from #1),mixed CV,enet,7,2,0.6222222222222222
+#4 MMUPHin + Disease (from #1),mixed CV,enet,7,3,0.9017857142857143
+#4 MMUPHin + Disease (from #1),mixed CV,enet,7,4,0.8857142857142857
+#4 MMUPHin + Disease (from #1),mixed CV,enet,99,0,0.7466666666666666
+#4 MMUPHin + Disease (from #1),mixed CV,enet,99,1,0.8
+#4 MMUPHin + Disease (from #1),mixed CV,enet,99,2,0.9422222222222222
+#4 MMUPHin + Disease (from #1),mixed CV,enet,99,3,0.84375
+#4 MMUPHin + Disease (from #1),mixed CV,enet,99,4,0.8761904761904762
+#4 MMUPHin + Disease (from #1),mixed CV,enet,2024,0,0.7466666666666667
+#4 MMUPHin + Disease (from #1),mixed CV,enet,2024,1,0.7911111111111111
+#4 MMUPHin + Disease (from #1),mixed CV,enet,2024,2,0.8577777777777778
+#4 MMUPHin + Disease (from #1),mixed CV,enet,2024,3,0.7321428571428572
+#4 MMUPHin + Disease (from #1),mixed CV,enet,2024,4,0.861904761904762
+#4 MMUPHin + Disease (from #1),mixed CV,enet,12345,0,0.9111111111111111
+#4 MMUPHin + Disease (from #1),mixed CV,enet,12345,1,0.8044444444444445
+#4 MMUPHin + Disease (from #1),mixed CV,enet,12345,2,0.9511111111111111
+#4 MMUPHin + Disease (from #1),mixed CV,enet,12345,3,0.8616071428571428
+#4 MMUPHin + Disease (from #1),mixed CV,enet,12345,4,0.7857142857142858
+#4 MMUPHin + Disease (from #1),mixed CV,svm,1,0,0.9422222222222223
+#4 MMUPHin + Disease (from #1),mixed CV,svm,1,1,0.8577777777777778
+#4 MMUPHin + Disease (from #1),mixed CV,svm,1,2,0.8444444444444444
+#4 MMUPHin + Disease (from #1),mixed CV,svm,1,3,0.8348214285714286
+#4 MMUPHin + Disease (from #1),mixed CV,svm,1,4,0.8142857142857143
+#4 MMUPHin + Disease (from #1),mixed CV,svm,7,0,0.9333333333333333
+#4 MMUPHin + Disease (from #1),mixed CV,svm,7,1,0.8666666666666666
+#4 MMUPHin + Disease (from #1),mixed CV,svm,7,2,0.7066666666666667
+#4 MMUPHin + Disease (from #1),mixed CV,svm,7,3,0.9017857142857143
+#4 MMUPHin + Disease (from #1),mixed CV,svm,7,4,0.8142857142857143
+#4 MMUPHin + Disease (from #1),mixed CV,svm,99,0,0.8088888888888889
+#4 MMUPHin + Disease (from #1),mixed CV,svm,99,1,0.8400000000000001
+#4 MMUPHin + Disease (from #1),mixed CV,svm,99,2,0.9333333333333333
+#4 MMUPHin + Disease (from #1),mixed CV,svm,99,3,0.8883928571428572
+#4 MMUPHin + Disease (from #1),mixed CV,svm,99,4,0.8952380952380952
+#4 MMUPHin + Disease (from #1),mixed CV,svm,2024,0,0.8355555555555556
+#4 MMUPHin + Disease (from #1),mixed CV,svm,2024,1,0.9022222222222223
+#4 MMUPHin + Disease (from #1),mixed CV,svm,2024,2,0.888888888888889
+#4 MMUPHin + Disease (from #1),mixed CV,svm,2024,3,0.84375
+#4 MMUPHin + Disease (from #1),mixed CV,svm,2024,4,0.8428571428571429
+#4 MMUPHin + Disease (from #1),mixed CV,svm,12345,0,0.9377777777777778
+#4 MMUPHin + Disease (from #1),mixed CV,svm,12345,1,0.8977777777777778
+#4 MMUPHin + Disease (from #1),mixed CV,svm,12345,2,0.9155555555555556
+#4 MMUPHin + Disease (from #1),mixed CV,svm,12345,3,0.8794642857142858
+#4 MMUPHin + Disease (from #1),mixed CV,svm,12345,4,0.7857142857142858
+#4 MMUPHin + Disease (from #1),mixed CV,knn,1,0,0.8666666666666667
+#4 MMUPHin + Disease (from #1),mixed CV,knn,1,1,0.768888888888889
+#4 MMUPHin + Disease (from #1),mixed CV,knn,1,2,0.8311111111111111
+#4 MMUPHin + Disease (from #1),mixed CV,knn,1,3,0.7410714285714286
+#4 MMUPHin + Disease (from #1),mixed CV,knn,1,4,0.7880952380952382
+#4 MMUPHin + Disease (from #1),mixed CV,knn,7,0,0.7377777777777778
+#4 MMUPHin + Disease (from #1),mixed CV,knn,7,1,0.8355555555555556
+#4 MMUPHin + Disease (from #1),mixed CV,knn,7,2,0.5844444444444445
+#4 MMUPHin + Disease (from #1),mixed CV,knn,7,3,0.8794642857142857
+#4 MMUPHin + Disease (from #1),mixed CV,knn,7,4,0.7666666666666667
+#4 MMUPHin + Disease (from #1),mixed CV,knn,99,0,0.6444444444444445
+#4 MMUPHin + Disease (from #1),mixed CV,knn,99,1,0.7444444444444444
+#4 MMUPHin + Disease (from #1),mixed CV,knn,99,2,0.8511111111111112
+#4 MMUPHin + Disease (from #1),mixed CV,knn,99,3,0.8794642857142857
+#4 MMUPHin + Disease (from #1),mixed CV,knn,99,4,0.8333333333333334
+#4 MMUPHin + Disease (from #1),mixed CV,knn,2024,0,0.7644444444444445
+#4 MMUPHin + Disease (from #1),mixed CV,knn,2024,1,0.7999999999999999
+#4 MMUPHin + Disease (from #1),mixed CV,knn,2024,2,0.6222222222222221
+#4 MMUPHin + Disease (from #1),mixed CV,knn,2024,3,0.7633928571428571
+#4 MMUPHin + Disease (from #1),mixed CV,knn,2024,4,0.7333333333333334
+#4 MMUPHin + Disease (from #1),mixed CV,knn,12345,0,0.88
+#4 MMUPHin + Disease (from #1),mixed CV,knn,12345,1,0.8733333333333333
+#4 MMUPHin + Disease (from #1),mixed CV,knn,12345,2,0.7822222222222222
+#4 MMUPHin + Disease (from #1),mixed CV,knn,12345,3,0.7834821428571428
+#4 MMUPHin + Disease (from #1),mixed CV,knn,12345,4,0.6761904761904762
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,1,0,0.9511111111111112
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,1,1,0.8355555555555556
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,1,2,0.8355555555555556
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,1,3,0.7678571428571429
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,1,4,0.8142857142857143
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,7,0,0.9377777777777778
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,7,1,0.8666666666666666
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,7,2,0.6533333333333333
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,7,3,0.8348214285714286
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,7,4,0.7523809523809524
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,99,0,0.7777777777777777
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,99,1,0.8222222222222222
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,99,2,0.9066666666666667
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,99,3,0.8794642857142858
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,99,4,0.8904761904761904
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,2024,0,0.7733333333333333
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,2024,1,0.8888888888888888
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,2024,2,0.8755555555555555
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,2024,3,0.8526785714285714
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,2024,4,0.8238095238095238
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,12345,0,0.8711111111111112
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,12345,1,0.9199999999999999
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,12345,2,0.9022222222222223
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,12345,3,0.8348214285714286
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,12345,4,0.8142857142857143
+#4 MMUPHin + Disease (from #1),LOSO: India held out,rf,1,0,0.570273003033367
+#4 MMUPHin + Disease (from #1),LOSO: India held out,rf,7,0,0.5308392315470172
+#4 MMUPHin + Disease (from #1),LOSO: India held out,rf,99,0,0.474469160768453
+#4 MMUPHin + Disease (from #1),LOSO: India held out,rf,2024,0,0.5146612740141556
+#4 MMUPHin + Disease (from #1),LOSO: India held out,rf,12345,0,0.48078867542972703
+#4 MMUPHin + Disease (from #1),LOSO: India held out,et,1,0,0.512639029322548
+#4 MMUPHin + Disease (from #1),LOSO: India held out,et,7,0,0.45500505561172905
+#4 MMUPHin + Disease (from #1),LOSO: India held out,et,99,0,0.46789686552072796
+#4 MMUPHin + Disease (from #1),LOSO: India held out,et,2024,0,0.5085945399393327
+#4 MMUPHin + Disease (from #1),LOSO: India held out,et,12345,0,0.48938321536905965
+#4 MMUPHin + Disease (from #1),LOSO: India held out,xgb,1,0,0.352881698685541
+#4 MMUPHin + Disease (from #1),LOSO: India held out,xgb,7,0,0.32861476238624876
+#4 MMUPHin + Disease (from #1),LOSO: India held out,xgb,99,0,0.352881698685541
+#4 MMUPHin + Disease (from #1),LOSO: India held out,xgb,2024,0,0.352881698685541
+#4 MMUPHin + Disease (from #1),LOSO: India held out,xgb,12345,0,0.32861476238624876
+#4 MMUPHin + Disease (from #1),LOSO: India held out,hgb,1,0,0.38877654196157735
+#4 MMUPHin + Disease (from #1),LOSO: India held out,hgb,7,0,0.38877654196157735
+#4 MMUPHin + Disease (from #1),LOSO: India held out,hgb,99,0,0.38877654196157735
+#4 MMUPHin + Disease (from #1),LOSO: India held out,hgb,2024,0,0.38877654196157735
+#4 MMUPHin + Disease (from #1),LOSO: India held out,hgb,12345,0,0.38877654196157735
+#4 MMUPHin + Disease (from #1),LOSO: India held out,ridge,1,0,0.7391304347826088
+#4 MMUPHin + Disease (from #1),LOSO: India held out,ridge,7,0,0.7330637007077856
+#4 MMUPHin + Disease (from #1),LOSO: India held out,ridge,99,0,0.6526794742163802
+#4 MMUPHin + Disease (from #1),LOSO: India held out,ridge,2024,0,0.6885743174924167
+#4 MMUPHin + Disease (from #1),LOSO: India held out,ridge,12345,0,0.7330637007077856
+#4 MMUPHin + Disease (from #1),LOSO: India held out,lasso,1,0,0.5571284125379171
+#4 MMUPHin + Disease (from #1),LOSO: India held out,lasso,7,0,0.6213346814964611
+#4 MMUPHin + Disease (from #1),LOSO: India held out,lasso,99,0,0.6349848331648129
+#4 MMUPHin + Disease (from #1),LOSO: India held out,lasso,2024,0,0.6258847320525783
+#4 MMUPHin + Disease (from #1),LOSO: India held out,lasso,12345,0,0.6334681496461072
+#4 MMUPHin + Disease (from #1),LOSO: India held out,enet,1,0,0.6713852376137512
+#4 MMUPHin + Disease (from #1),LOSO: India held out,enet,7,0,0.7350859453993933
+#4 MMUPHin + Disease (from #1),LOSO: India held out,enet,99,0,0.6420626895854399
+#4 MMUPHin + Disease (from #1),LOSO: India held out,enet,2024,0,0.7194135490394338
+#4 MMUPHin + Disease (from #1),LOSO: India held out,enet,12345,0,0.6420626895854399
+#4 MMUPHin + Disease (from #1),LOSO: India held out,svm,1,0,0.7745197168857432
+#4 MMUPHin + Disease (from #1),LOSO: India held out,svm,7,0,0.4590495449949443
+#4 MMUPHin + Disease (from #1),LOSO: India held out,svm,99,0,0.654196157735086
+#4 MMUPHin + Disease (from #1),LOSO: India held out,svm,2024,0,0.654196157735086
+#4 MMUPHin + Disease (from #1),LOSO: India held out,svm,12345,0,0.654196157735086
+#4 MMUPHin + Disease (from #1),LOSO: India held out,knn,1,0,0.6450960566228513
+#4 MMUPHin + Disease (from #1),LOSO: India held out,knn,7,0,0.5505561172901923
+#4 MMUPHin + Disease (from #1),LOSO: India held out,knn,99,0,0.6491405460060667
+#4 MMUPHin + Disease (from #1),LOSO: India held out,knn,2024,0,0.7007077856420627
+#4 MMUPHin + Disease (from #1),LOSO: India held out,knn,12345,0,0.6450960566228513
+#4 MMUPHin + Disease (from #1),LOSO: India held out,mlp,1,0,0.6177957532861477
+#4 MMUPHin + Disease (from #1),LOSO: India held out,mlp,7,0,0.531850353892821
+#4 MMUPHin + Disease (from #1),LOSO: India held out,mlp,99,0,0.6723963599595552
+#4 MMUPHin + Disease (from #1),LOSO: India held out,mlp,2024,0,0.6501516683518707
+#4 MMUPHin + Disease (from #1),LOSO: India held out,mlp,12345,0,0.5920121334681496
+#4 MMUPHin + Disease (from #1),LOSO: China held out,rf,1,0,0.5892255892255892
+#4 MMUPHin + Disease (from #1),LOSO: China held out,rf,7,0,0.585297418630752
+#4 MMUPHin + Disease (from #1),LOSO: China held out,rf,99,0,0.6217732884399552
+#4 MMUPHin + Disease (from #1),LOSO: China held out,rf,2024,0,0.6150392817059483
+#4 MMUPHin + Disease (from #1),LOSO: China held out,rf,12345,0,0.6251402918069585
+#4 MMUPHin + Disease (from #1),LOSO: China held out,et,1,0,0.5566778900112234
+#4 MMUPHin + Disease (from #1),LOSO: China held out,et,7,0,0.5566778900112234
+#4 MMUPHin + Disease (from #1),LOSO: China held out,et,99,0,0.564534231200898
+#4 MMUPHin + Disease (from #1),LOSO: China held out,et,2024,0,0.5701459034792368
+#4 MMUPHin + Disease (from #1),LOSO: China held out,et,12345,0,0.5594837261503928
+#4 MMUPHin + Disease (from #1),LOSO: China held out,xgb,1,0,0.5836139169472502
+#4 MMUPHin + Disease (from #1),LOSO: China held out,xgb,7,0,0.5836139169472502
+#4 MMUPHin + Disease (from #1),LOSO: China held out,xgb,99,0,0.6150392817059483
+#4 MMUPHin + Disease (from #1),LOSO: China held out,xgb,2024,0,0.5836139169472502
+#4 MMUPHin + Disease (from #1),LOSO: China held out,xgb,12345,0,0.5836139169472502
+#4 MMUPHin + Disease (from #1),LOSO: China held out,hgb,1,0,0.6363636363636364
+#4 MMUPHin + Disease (from #1),LOSO: China held out,hgb,7,0,0.6363636363636364
+#4 MMUPHin + Disease (from #1),LOSO: China held out,hgb,99,0,0.6363636363636364
+#4 MMUPHin + Disease (from #1),LOSO: China held out,hgb,2024,0,0.6363636363636364
+#4 MMUPHin + Disease (from #1),LOSO: China held out,hgb,12345,0,0.6363636363636364
+#4 MMUPHin + Disease (from #1),LOSO: China held out,ridge,1,0,0.7093153759820426
+#4 MMUPHin + Disease (from #1),LOSO: China held out,ridge,7,0,0.7205387205387206
+#4 MMUPHin + Disease (from #1),LOSO: China held out,ridge,99,0,0.7093153759820426
+#4 MMUPHin + Disease (from #1),LOSO: China held out,ridge,2024,0,0.7093153759820426
+#4 MMUPHin + Disease (from #1),LOSO: China held out,ridge,12345,0,0.7093153759820426
+#4 MMUPHin + Disease (from #1),LOSO: China held out,lasso,1,0,0.691358024691358
+#4 MMUPHin + Disease (from #1),LOSO: China held out,lasso,7,0,0.6936026936026936
+#4 MMUPHin + Disease (from #1),LOSO: China held out,lasso,99,0,0.6902356902356901
+#4 MMUPHin + Disease (from #1),LOSO: China held out,lasso,2024,0,0.6902356902356901
+#4 MMUPHin + Disease (from #1),LOSO: China held out,lasso,12345,0,0.6621773288439955
+#4 MMUPHin + Disease (from #1),LOSO: China held out,enet,1,0,0.691358024691358
+#4 MMUPHin + Disease (from #1),LOSO: China held out,enet,7,0,0.7890011223344556
+#4 MMUPHin + Disease (from #1),LOSO: China held out,enet,99,0,0.686868686868687
+#4 MMUPHin + Disease (from #1),LOSO: China held out,enet,2024,0,0.7194163860830528
+#4 MMUPHin + Disease (from #1),LOSO: China held out,enet,12345,0,0.7093153759820425
+#4 MMUPHin + Disease (from #1),LOSO: China held out,svm,1,0,0.6734006734006734
+#4 MMUPHin + Disease (from #1),LOSO: China held out,svm,7,0,0.7003367003367003
+#4 MMUPHin + Disease (from #1),LOSO: China held out,svm,99,0,0.7003367003367003
+#4 MMUPHin + Disease (from #1),LOSO: China held out,svm,2024,0,0.7003367003367003
+#4 MMUPHin + Disease (from #1),LOSO: China held out,svm,12345,0,0.7003367003367003
+#4 MMUPHin + Disease (from #1),LOSO: China held out,knn,1,0,0.5527497194163861
+#4 MMUPHin + Disease (from #1),LOSO: China held out,knn,7,0,0.6879910213243546
+#4 MMUPHin + Disease (from #1),LOSO: China held out,knn,99,0,0.6195286195286195
+#4 MMUPHin + Disease (from #1),LOSO: China held out,knn,2024,0,0.5353535353535354
+#4 MMUPHin + Disease (from #1),LOSO: China held out,knn,12345,0,0.5802469135802469
+#4 MMUPHin + Disease (from #1),LOSO: China held out,mlp,1,0,0.7328843995510662
+#4 MMUPHin + Disease (from #1),LOSO: China held out,mlp,7,0,0.7418630751964086
+#4 MMUPHin + Disease (from #1),LOSO: China held out,mlp,99,0,0.6891133557800224
+#4 MMUPHin + Disease (from #1),LOSO: China held out,mlp,2024,0,0.6307519640852974
+#4 MMUPHin + Disease (from #1),LOSO: China held out,mlp,12345,0,0.6677890011223345
+#4 MMUPHin + Disease (from #1),within India,rf,1,0,0.925
+#4 MMUPHin + Disease (from #1),within India,rf,1,1,0.7777777777777778
+#4 MMUPHin + Disease (from #1),within India,rf,1,2,0.7901234567901235
+#4 MMUPHin + Disease (from #1),within India,rf,1,3,0.8765432098765432
+#4 MMUPHin + Disease (from #1),within India,rf,1,4,0.9861111111111112
+#4 MMUPHin + Disease (from #1),within India,rf,7,0,0.8125
+#4 MMUPHin + Disease (from #1),within India,rf,7,1,0.9382716049382717
+#4 MMUPHin + Disease (from #1),within India,rf,7,2,1.0
+#4 MMUPHin + Disease (from #1),within India,rf,7,3,0.7530864197530864
+#4 MMUPHin + Disease (from #1),within India,rf,7,4,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within India,rf,99,0,0.8625
+#4 MMUPHin + Disease (from #1),within India,rf,99,1,0.7777777777777778
+#4 MMUPHin + Disease (from #1),within India,rf,99,2,0.9012345679012346
+#4 MMUPHin + Disease (from #1),within India,rf,99,3,0.9259259259259259
+#4 MMUPHin + Disease (from #1),within India,rf,99,4,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within India,rf,2024,0,0.9
+#4 MMUPHin + Disease (from #1),within India,rf,2024,1,0.9135802469135802
+#4 MMUPHin + Disease (from #1),within India,rf,2024,2,0.8148148148148149
+#4 MMUPHin + Disease (from #1),within India,rf,2024,3,0.9506172839506173
+#4 MMUPHin + Disease (from #1),within India,rf,2024,4,0.9166666666666666
+#4 MMUPHin + Disease (from #1),within India,rf,12345,0,0.925
+#4 MMUPHin + Disease (from #1),within India,rf,12345,1,0.9012345679012346
+#4 MMUPHin + Disease (from #1),within India,rf,12345,2,0.8518518518518519
+#4 MMUPHin + Disease (from #1),within India,rf,12345,3,0.8703703703703703
+#4 MMUPHin + Disease (from #1),within India,rf,12345,4,0.75
+#4 MMUPHin + Disease (from #1),within India,et,1,0,0.975
+#4 MMUPHin + Disease (from #1),within India,et,1,1,0.7530864197530864
+#4 MMUPHin + Disease (from #1),within India,et,1,2,0.8148148148148149
+#4 MMUPHin + Disease (from #1),within India,et,1,3,0.882716049382716
+#4 MMUPHin + Disease (from #1),within India,et,1,4,1.0
+#4 MMUPHin + Disease (from #1),within India,et,7,0,0.8374999999999999
+#4 MMUPHin + Disease (from #1),within India,et,7,1,0.8518518518518519
+#4 MMUPHin + Disease (from #1),within India,et,7,2,1.0
+#4 MMUPHin + Disease (from #1),within India,et,7,3,0.7530864197530864
+#4 MMUPHin + Disease (from #1),within India,et,7,4,0.9305555555555556
+#4 MMUPHin + Disease (from #1),within India,et,99,0,0.9125
+#4 MMUPHin + Disease (from #1),within India,et,99,1,0.7901234567901234
+#4 MMUPHin + Disease (from #1),within India,et,99,2,0.8580246913580246
+#4 MMUPHin + Disease (from #1),within India,et,99,3,0.9876543209876543
+#4 MMUPHin + Disease (from #1),within India,et,99,4,0.9027777777777777
+#4 MMUPHin + Disease (from #1),within India,et,2024,0,0.875
+#4 MMUPHin + Disease (from #1),within India,et,2024,1,0.962962962962963
+#4 MMUPHin + Disease (from #1),within India,et,2024,2,0.8518518518518519
+#4 MMUPHin + Disease (from #1),within India,et,2024,3,0.9012345679012346
+#4 MMUPHin + Disease (from #1),within India,et,2024,4,0.9166666666666666
+#4 MMUPHin + Disease (from #1),within India,et,12345,0,0.9
+#4 MMUPHin + Disease (from #1),within India,et,12345,1,0.9135802469135802
+#4 MMUPHin + Disease (from #1),within India,et,12345,2,0.8641975308641976
+#4 MMUPHin + Disease (from #1),within India,et,12345,3,0.8518518518518519
+#4 MMUPHin + Disease (from #1),within India,et,12345,4,0.7916666666666667
+#4 MMUPHin + Disease (from #1),within India,xgb,1,0,0.9
+#4 MMUPHin + Disease (from #1),within India,xgb,1,1,0.7283950617283951
+#4 MMUPHin + Disease (from #1),within India,xgb,1,2,0.8271604938271605
+#4 MMUPHin + Disease (from #1),within India,xgb,1,3,0.8271604938271605
+#4 MMUPHin + Disease (from #1),within India,xgb,1,4,0.9583333333333333
+#4 MMUPHin + Disease (from #1),within India,xgb,7,0,0.8625
+#4 MMUPHin + Disease (from #1),within India,xgb,7,1,0.9012345679012346
+#4 MMUPHin + Disease (from #1),within India,xgb,7,2,0.9382716049382716
+#4 MMUPHin + Disease (from #1),within India,xgb,7,3,0.6666666666666667
+#4 MMUPHin + Disease (from #1),within India,xgb,7,4,0.861111111111111
+#4 MMUPHin + Disease (from #1),within India,xgb,99,0,0.8374999999999999
+#4 MMUPHin + Disease (from #1),within India,xgb,99,1,0.7777777777777778
+#4 MMUPHin + Disease (from #1),within India,xgb,99,2,0.9012345679012346
+#4 MMUPHin + Disease (from #1),within India,xgb,99,3,0.9506172839506173
+#4 MMUPHin + Disease (from #1),within India,xgb,99,4,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within India,xgb,2024,0,0.9375
+#4 MMUPHin + Disease (from #1),within India,xgb,2024,1,0.8395061728395061
+#4 MMUPHin + Disease (from #1),within India,xgb,2024,2,0.8271604938271605
+#4 MMUPHin + Disease (from #1),within India,xgb,2024,3,1.0
+#4 MMUPHin + Disease (from #1),within India,xgb,2024,4,0.9166666666666666
+#4 MMUPHin + Disease (from #1),within India,xgb,12345,0,0.85
+#4 MMUPHin + Disease (from #1),within India,xgb,12345,1,0.8271604938271604
+#4 MMUPHin + Disease (from #1),within India,xgb,12345,2,0.9382716049382716
+#4 MMUPHin + Disease (from #1),within India,xgb,12345,3,0.888888888888889
+#4 MMUPHin + Disease (from #1),within India,xgb,12345,4,0.7777777777777778
+#4 MMUPHin + Disease (from #1),within India,hgb,1,0,0.9375
+#4 MMUPHin + Disease (from #1),within India,hgb,1,1,0.7654320987654321
+#4 MMUPHin + Disease (from #1),within India,hgb,1,2,0.9012345679012346
+#4 MMUPHin + Disease (from #1),within India,hgb,1,3,0.8765432098765432
+#4 MMUPHin + Disease (from #1),within India,hgb,1,4,0.7083333333333333
+#4 MMUPHin + Disease (from #1),within India,hgb,7,0,0.8875000000000001
+#4 MMUPHin + Disease (from #1),within India,hgb,7,1,0.9135802469135803
+#4 MMUPHin + Disease (from #1),within India,hgb,7,2,0.8641975308641976
+#4 MMUPHin + Disease (from #1),within India,hgb,7,3,0.7901234567901234
+#4 MMUPHin + Disease (from #1),within India,hgb,7,4,0.8749999999999999
+#4 MMUPHin + Disease (from #1),within India,hgb,99,0,0.8
+#4 MMUPHin + Disease (from #1),within India,hgb,99,1,0.7283950617283951
+#4 MMUPHin + Disease (from #1),within India,hgb,99,2,0.8641975308641975
+#4 MMUPHin + Disease (from #1),within India,hgb,99,3,0.962962962962963
+#4 MMUPHin + Disease (from #1),within India,hgb,99,4,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within India,hgb,2024,0,0.9125000000000001
+#4 MMUPHin + Disease (from #1),within India,hgb,2024,1,0.8395061728395062
+#4 MMUPHin + Disease (from #1),within India,hgb,2024,2,0.8641975308641975
+#4 MMUPHin + Disease (from #1),within India,hgb,2024,3,0.925925925925926
+#4 MMUPHin + Disease (from #1),within India,hgb,2024,4,0.8194444444444444
+#4 MMUPHin + Disease (from #1),within India,hgb,12345,0,0.8374999999999999
+#4 MMUPHin + Disease (from #1),within India,hgb,12345,1,0.8271604938271604
+#4 MMUPHin + Disease (from #1),within India,hgb,12345,2,0.8765432098765432
+#4 MMUPHin + Disease (from #1),within India,hgb,12345,3,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within India,hgb,12345,4,0.875
+#4 MMUPHin + Disease (from #1),within India,ridge,1,0,0.9
+#4 MMUPHin + Disease (from #1),within India,ridge,1,1,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within India,ridge,1,2,0.9135802469135802
+#4 MMUPHin + Disease (from #1),within India,ridge,1,3,0.9259259259259259
+#4 MMUPHin + Disease (from #1),within India,ridge,1,4,0.861111111111111
+#4 MMUPHin + Disease (from #1),within India,ridge,7,0,0.7749999999999999
+#4 MMUPHin + Disease (from #1),within India,ridge,7,1,0.9382716049382717
+#4 MMUPHin + Disease (from #1),within India,ridge,7,2,0.9259259259259258
+#4 MMUPHin + Disease (from #1),within India,ridge,7,3,0.7160493827160495
+#4 MMUPHin + Disease (from #1),within India,ridge,7,4,0.8472222222222223
+#4 MMUPHin + Disease (from #1),within India,ridge,99,0,0.9375
+#4 MMUPHin + Disease (from #1),within India,ridge,99,1,0.8024691358024691
+#4 MMUPHin + Disease (from #1),within India,ridge,99,2,0.8641975308641976
+#4 MMUPHin + Disease (from #1),within India,ridge,99,3,0.9259259259259258
+#4 MMUPHin + Disease (from #1),within India,ridge,99,4,0.8472222222222223
+#4 MMUPHin + Disease (from #1),within India,ridge,2024,0,0.925
+#4 MMUPHin + Disease (from #1),within India,ridge,2024,1,0.8765432098765432
+#4 MMUPHin + Disease (from #1),within India,ridge,2024,2,0.8395061728395062
+#4 MMUPHin + Disease (from #1),within India,ridge,2024,3,0.9629629629629629
+#4 MMUPHin + Disease (from #1),within India,ridge,2024,4,0.8472222222222222
+#4 MMUPHin + Disease (from #1),within India,ridge,12345,0,0.9
+#4 MMUPHin + Disease (from #1),within India,ridge,12345,1,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within India,ridge,12345,2,0.9012345679012346
+#4 MMUPHin + Disease (from #1),within India,ridge,12345,3,0.8148148148148148
+#4 MMUPHin + Disease (from #1),within India,ridge,12345,4,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within India,lasso,1,0,0.8625
+#4 MMUPHin + Disease (from #1),within India,lasso,1,1,0.8765432098765431
+#4 MMUPHin + Disease (from #1),within India,lasso,1,2,0.9135802469135802
+#4 MMUPHin + Disease (from #1),within India,lasso,1,3,0.9135802469135803
+#4 MMUPHin + Disease (from #1),within India,lasso,1,4,0.861111111111111
+#4 MMUPHin + Disease (from #1),within India,lasso,7,0,0.9625
+#4 MMUPHin + Disease (from #1),within India,lasso,7,1,0.925925925925926
+#4 MMUPHin + Disease (from #1),within India,lasso,7,2,0.9259259259259258
+#4 MMUPHin + Disease (from #1),within India,lasso,7,3,0.6666666666666667
+#4 MMUPHin + Disease (from #1),within India,lasso,7,4,0.861111111111111
+#4 MMUPHin + Disease (from #1),within India,lasso,99,0,0.95
+#4 MMUPHin + Disease (from #1),within India,lasso,99,1,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within India,lasso,99,2,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within India,lasso,99,3,0.9506172839506173
+#4 MMUPHin + Disease (from #1),within India,lasso,99,4,0.8472222222222223
+#4 MMUPHin + Disease (from #1),within India,lasso,2024,0,0.9125
+#4 MMUPHin + Disease (from #1),within India,lasso,2024,1,0.8765432098765432
+#4 MMUPHin + Disease (from #1),within India,lasso,2024,2,0.8518518518518517
+#4 MMUPHin + Disease (from #1),within India,lasso,2024,3,0.9629629629629629
+#4 MMUPHin + Disease (from #1),within India,lasso,2024,4,0.875
+#4 MMUPHin + Disease (from #1),within India,lasso,12345,0,0.9125
+#4 MMUPHin + Disease (from #1),within India,lasso,12345,1,0.8765432098765431
+#4 MMUPHin + Disease (from #1),within India,lasso,12345,2,0.9259259259259259
+#4 MMUPHin + Disease (from #1),within India,lasso,12345,3,0.8395061728395061
+#4 MMUPHin + Disease (from #1),within India,lasso,12345,4,0.875
+#4 MMUPHin + Disease (from #1),within India,enet,1,0,0.8625
+#4 MMUPHin + Disease (from #1),within India,enet,1,1,0.8641975308641975
+#4 MMUPHin + Disease (from #1),within India,enet,1,2,0.8765432098765431
+#4 MMUPHin + Disease (from #1),within India,enet,1,3,0.8641975308641976
+#4 MMUPHin + Disease (from #1),within India,enet,1,4,0.861111111111111
+#4 MMUPHin + Disease (from #1),within India,enet,7,0,0.9125
+#4 MMUPHin + Disease (from #1),within India,enet,7,1,0.925925925925926
+#4 MMUPHin + Disease (from #1),within India,enet,7,2,0.9259259259259258
+#4 MMUPHin + Disease (from #1),within India,enet,7,3,0.6666666666666667
+#4 MMUPHin + Disease (from #1),within India,enet,7,4,0.8749999999999999
+#4 MMUPHin + Disease (from #1),within India,enet,99,0,0.9625
+#4 MMUPHin + Disease (from #1),within India,enet,99,1,0.8641975308641975
+#4 MMUPHin + Disease (from #1),within India,enet,99,2,0.8765432098765433
+#4 MMUPHin + Disease (from #1),within India,enet,99,3,0.9506172839506173
+#4 MMUPHin + Disease (from #1),within India,enet,99,4,0.8472222222222223
+#4 MMUPHin + Disease (from #1),within India,enet,2024,0,0.9125
+#4 MMUPHin + Disease (from #1),within India,enet,2024,1,0.8641975308641975
+#4 MMUPHin + Disease (from #1),within India,enet,2024,2,0.8271604938271605
+#4 MMUPHin + Disease (from #1),within India,enet,2024,3,0.9629629629629629
+#4 MMUPHin + Disease (from #1),within India,enet,2024,4,0.875
+#4 MMUPHin + Disease (from #1),within India,enet,12345,0,0.9125
+#4 MMUPHin + Disease (from #1),within India,enet,12345,1,0.8518518518518519
+#4 MMUPHin + Disease (from #1),within India,enet,12345,2,0.9382716049382716
+#4 MMUPHin + Disease (from #1),within India,enet,12345,3,0.8518518518518517
+#4 MMUPHin + Disease (from #1),within India,enet,12345,4,0.875
+#4 MMUPHin + Disease (from #1),within India,svm,1,0,0.9
+#4 MMUPHin + Disease (from #1),within India,svm,1,1,0.8641975308641975
+#4 MMUPHin + Disease (from #1),within India,svm,1,2,0.9135802469135802
+#4 MMUPHin + Disease (from #1),within India,svm,1,3,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within India,svm,1,4,0.9166666666666667
+#4 MMUPHin + Disease (from #1),within India,svm,7,0,0.8125
+#4 MMUPHin + Disease (from #1),within India,svm,7,1,0.962962962962963
+#4 MMUPHin + Disease (from #1),within India,svm,7,2,0.9135802469135803
+#4 MMUPHin + Disease (from #1),within India,svm,7,3,0.6790123456790125
+#4 MMUPHin + Disease (from #1),within India,svm,7,4,0.8472222222222223
+#4 MMUPHin + Disease (from #1),within India,svm,99,0,0.9
+#4 MMUPHin + Disease (from #1),within India,svm,99,1,0.8765432098765432
+#4 MMUPHin + Disease (from #1),within India,svm,99,2,0.9012345679012346
+#4 MMUPHin + Disease (from #1),within India,svm,99,3,0.9753086419753085
+#4 MMUPHin + Disease (from #1),within India,svm,99,4,0.861111111111111
+#4 MMUPHin + Disease (from #1),within India,svm,2024,0,0.9375
+#4 MMUPHin + Disease (from #1),within India,svm,2024,1,0.925925925925926
+#4 MMUPHin + Disease (from #1),within India,svm,2024,2,0.8641975308641975
+#4 MMUPHin + Disease (from #1),within India,svm,2024,3,1.0
+#4 MMUPHin + Disease (from #1),within India,svm,2024,4,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within India,svm,12345,0,0.925
+#4 MMUPHin + Disease (from #1),within India,svm,12345,1,0.8765432098765431
+#4 MMUPHin + Disease (from #1),within India,svm,12345,2,0.9753086419753086
+#4 MMUPHin + Disease (from #1),within India,svm,12345,3,0.8765432098765431
+#4 MMUPHin + Disease (from #1),within India,svm,12345,4,0.875
+#4 MMUPHin + Disease (from #1),within India,knn,1,0,0.7375
+#4 MMUPHin + Disease (from #1),within India,knn,1,1,0.8148148148148149
+#4 MMUPHin + Disease (from #1),within India,knn,1,2,0.7160493827160495
+#4 MMUPHin + Disease (from #1),within India,knn,1,3,0.654320987654321
+#4 MMUPHin + Disease (from #1),within India,knn,1,4,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within India,knn,7,0,0.775
+#4 MMUPHin + Disease (from #1),within India,knn,7,1,0.8765432098765432
+#4 MMUPHin + Disease (from #1),within India,knn,7,2,0.8641975308641975
+#4 MMUPHin + Disease (from #1),within India,knn,7,3,0.4876543209876543
+#4 MMUPHin + Disease (from #1),within India,knn,7,4,0.8333333333333333
+#4 MMUPHin + Disease (from #1),within India,knn,99,0,0.8125
+#4 MMUPHin + Disease (from #1),within India,knn,99,1,0.8641975308641975
+#4 MMUPHin + Disease (from #1),within India,knn,99,2,0.7530864197530864
+#4 MMUPHin + Disease (from #1),within India,knn,99,3,0.7530864197530863
+#4 MMUPHin + Disease (from #1),within India,knn,99,4,0.861111111111111
+#4 MMUPHin + Disease (from #1),within India,knn,2024,0,0.8625
+#4 MMUPHin + Disease (from #1),within India,knn,2024,1,0.6790123456790124
+#4 MMUPHin + Disease (from #1),within India,knn,2024,2,0.7530864197530864
+#4 MMUPHin + Disease (from #1),within India,knn,2024,3,0.9876543209876543
+#4 MMUPHin + Disease (from #1),within India,knn,2024,4,0.9444444444444444
+#4 MMUPHin + Disease (from #1),within India,knn,12345,0,0.625
+#4 MMUPHin + Disease (from #1),within India,knn,12345,1,0.9074074074074073
+#4 MMUPHin + Disease (from #1),within India,knn,12345,2,0.9382716049382716
+#4 MMUPHin + Disease (from #1),within India,knn,12345,3,0.7407407407407407
+#4 MMUPHin + Disease (from #1),within India,knn,12345,4,0.8472222222222222
+#4 MMUPHin + Disease (from #1),within India,mlp,1,0,0.8125
+#4 MMUPHin + Disease (from #1),within India,mlp,1,1,0.8765432098765431
+#4 MMUPHin + Disease (from #1),within India,mlp,1,2,0.9135802469135802
+#4 MMUPHin + Disease (from #1),within India,mlp,1,3,0.9506172839506173
+#4 MMUPHin + Disease (from #1),within India,mlp,1,4,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within India,mlp,7,0,0.875
+#4 MMUPHin + Disease (from #1),within India,mlp,7,1,0.9135802469135802
+#4 MMUPHin + Disease (from #1),within India,mlp,7,2,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within India,mlp,7,3,0.7037037037037037
+#4 MMUPHin + Disease (from #1),within India,mlp,7,4,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within India,mlp,99,0,0.9
+#4 MMUPHin + Disease (from #1),within India,mlp,99,1,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within India,mlp,99,2,0.8518518518518519
+#4 MMUPHin + Disease (from #1),within India,mlp,99,3,0.9506172839506173
+#4 MMUPHin + Disease (from #1),within India,mlp,99,4,0.8333333333333334
+#4 MMUPHin + Disease (from #1),within India,mlp,2024,0,0.8624999999999999
+#4 MMUPHin + Disease (from #1),within India,mlp,2024,1,0.8765432098765432
+#4 MMUPHin + Disease (from #1),within India,mlp,2024,2,0.8518518518518517
+#4 MMUPHin + Disease (from #1),within India,mlp,2024,3,0.9629629629629629
+#4 MMUPHin + Disease (from #1),within India,mlp,2024,4,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within India,mlp,12345,0,0.95
+#4 MMUPHin + Disease (from #1),within India,mlp,12345,1,0.9012345679012346
+#4 MMUPHin + Disease (from #1),within India,mlp,12345,2,0.925925925925926
+#4 MMUPHin + Disease (from #1),within India,mlp,12345,3,0.8765432098765432
+#4 MMUPHin + Disease (from #1),within India,mlp,12345,4,0.8888888888888888
+#4 MMUPHin + Disease (from #1),within China,rf,1,0,0.9166666666666667
+#4 MMUPHin + Disease (from #1),within China,rf,1,1,0.7222222222222222
+#4 MMUPHin + Disease (from #1),within China,rf,1,2,0.8571428571428571
+#4 MMUPHin + Disease (from #1),within China,rf,1,3,0.7428571428571429
+#4 MMUPHin + Disease (from #1),within China,rf,1,4,0.742857142857143
+#4 MMUPHin + Disease (from #1),within China,rf,7,0,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within China,rf,7,1,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within China,rf,7,2,0.5714285714285715
+#4 MMUPHin + Disease (from #1),within China,rf,7,3,0.9428571428571428
+#4 MMUPHin + Disease (from #1),within China,rf,7,4,0.8571428571428572
+#4 MMUPHin + Disease (from #1),within China,rf,99,0,0.7500000000000001
+#4 MMUPHin + Disease (from #1),within China,rf,99,1,0.9166666666666667
+#4 MMUPHin + Disease (from #1),within China,rf,99,2,0.7142857142857142
+#4 MMUPHin + Disease (from #1),within China,rf,99,3,0.8142857142857143
+#4 MMUPHin + Disease (from #1),within China,rf,99,4,0.5142857142857143
+#4 MMUPHin + Disease (from #1),within China,rf,2024,0,0.7500000000000001
+#4 MMUPHin + Disease (from #1),within China,rf,2024,1,0.9166666666666667
+#4 MMUPHin + Disease (from #1),within China,rf,2024,2,0.6285714285714287
+#4 MMUPHin + Disease (from #1),within China,rf,2024,3,0.9142857142857143
+#4 MMUPHin + Disease (from #1),within China,rf,2024,4,0.9142857142857143
+#4 MMUPHin + Disease (from #1),within China,rf,12345,0,1.0
+#4 MMUPHin + Disease (from #1),within China,rf,12345,1,0.888888888888889
+#4 MMUPHin + Disease (from #1),within China,rf,12345,2,0.8571428571428571
+#4 MMUPHin + Disease (from #1),within China,rf,12345,3,0.8857142857142857
+#4 MMUPHin + Disease (from #1),within China,rf,12345,4,0.5714285714285714
+#4 MMUPHin + Disease (from #1),within China,et,1,0,0.888888888888889
+#4 MMUPHin + Disease (from #1),within China,et,1,1,0.8055555555555556
+#4 MMUPHin + Disease (from #1),within China,et,1,2,0.9142857142857143
+#4 MMUPHin + Disease (from #1),within China,et,1,3,0.7714285714285715
+#4 MMUPHin + Disease (from #1),within China,et,1,4,0.8
+#4 MMUPHin + Disease (from #1),within China,et,7,0,0.7361111111111112
+#4 MMUPHin + Disease (from #1),within China,et,7,1,0.8055555555555557
+#4 MMUPHin + Disease (from #1),within China,et,7,2,0.6571428571428571
+#4 MMUPHin + Disease (from #1),within China,et,7,3,0.9714285714285715
+#4 MMUPHin + Disease (from #1),within China,et,7,4,0.7142857142857143
+#4 MMUPHin + Disease (from #1),within China,et,99,0,0.8055555555555556
+#4 MMUPHin + Disease (from #1),within China,et,99,1,0.9444444444444444
+#4 MMUPHin + Disease (from #1),within China,et,99,2,0.6000000000000001
+#4 MMUPHin + Disease (from #1),within China,et,99,3,0.8285714285714285
+#4 MMUPHin + Disease (from #1),within China,et,99,4,0.6857142857142857
+#4 MMUPHin + Disease (from #1),within China,et,2024,0,0.6666666666666666
+#4 MMUPHin + Disease (from #1),within China,et,2024,1,0.9722222222222223
+#4 MMUPHin + Disease (from #1),within China,et,2024,2,0.6857142857142857
+#4 MMUPHin + Disease (from #1),within China,et,2024,3,0.9142857142857143
+#4 MMUPHin + Disease (from #1),within China,et,2024,4,0.7714285714285714
+#4 MMUPHin + Disease (from #1),within China,et,12345,0,1.0
+#4 MMUPHin + Disease (from #1),within China,et,12345,1,0.8055555555555555
+#4 MMUPHin + Disease (from #1),within China,et,12345,2,0.7714285714285715
+#4 MMUPHin + Disease (from #1),within China,et,12345,3,0.7714285714285714
+#4 MMUPHin + Disease (from #1),within China,et,12345,4,0.6000000000000001
+#4 MMUPHin + Disease (from #1),within China,xgb,1,0,0.9444444444444445
+#4 MMUPHin + Disease (from #1),within China,xgb,1,1,0.7222222222222223
+#4 MMUPHin + Disease (from #1),within China,xgb,1,2,0.7428571428571429
+#4 MMUPHin + Disease (from #1),within China,xgb,1,3,0.6
+#4 MMUPHin + Disease (from #1),within China,xgb,1,4,0.6000000000000001
+#4 MMUPHin + Disease (from #1),within China,xgb,7,0,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within China,xgb,7,1,0.7777777777777779
+#4 MMUPHin + Disease (from #1),within China,xgb,7,2,0.6
+#4 MMUPHin + Disease (from #1),within China,xgb,7,3,0.7142857142857143
+#4 MMUPHin + Disease (from #1),within China,xgb,7,4,0.7428571428571429
+#4 MMUPHin + Disease (from #1),within China,xgb,99,0,0.6111111111111113
+#4 MMUPHin + Disease (from #1),within China,xgb,99,1,0.8333333333333334
+#4 MMUPHin + Disease (from #1),within China,xgb,99,2,0.6857142857142857
+#4 MMUPHin + Disease (from #1),within China,xgb,99,3,0.8285714285714286
+#4 MMUPHin + Disease (from #1),within China,xgb,99,4,0.4857142857142857
+#4 MMUPHin + Disease (from #1),within China,xgb,2024,0,0.8333333333333334
+#4 MMUPHin + Disease (from #1),within China,xgb,2024,1,0.9444444444444444
+#4 MMUPHin + Disease (from #1),within China,xgb,2024,2,0.6571428571428571
+#4 MMUPHin + Disease (from #1),within China,xgb,2024,3,0.942857142857143
+#4 MMUPHin + Disease (from #1),within China,xgb,2024,4,0.7428571428571429
+#4 MMUPHin + Disease (from #1),within China,xgb,12345,0,0.9722222222222223
+#4 MMUPHin + Disease (from #1),within China,xgb,12345,1,0.8333333333333333
+#4 MMUPHin + Disease (from #1),within China,xgb,12345,2,0.7428571428571429
+#4 MMUPHin + Disease (from #1),within China,xgb,12345,3,0.7428571428571429
+#4 MMUPHin + Disease (from #1),within China,xgb,12345,4,0.5142857142857142
+#4 MMUPHin + Disease (from #1),within China,hgb,1,0,0.6388888888888888
+#4 MMUPHin + Disease (from #1),within China,hgb,1,1,0.6944444444444446
+#4 MMUPHin + Disease (from #1),within China,hgb,1,2,0.6857142857142857
+#4 MMUPHin + Disease (from #1),within China,hgb,1,3,0.6
+#4 MMUPHin + Disease (from #1),within China,hgb,1,4,0.6285714285714287
+#4 MMUPHin + Disease (from #1),within China,hgb,7,0,0.7777777777777779
+#4 MMUPHin + Disease (from #1),within China,hgb,7,1,0.6944444444444444
+#4 MMUPHin + Disease (from #1),within China,hgb,7,2,0.4285714285714286
+#4 MMUPHin + Disease (from #1),within China,hgb,7,3,0.7142857142857143
+#4 MMUPHin + Disease (from #1),within China,hgb,7,4,0.6
+#4 MMUPHin + Disease (from #1),within China,hgb,99,0,0.5833333333333334
+#4 MMUPHin + Disease (from #1),within China,hgb,99,1,0.6666666666666667
+#4 MMUPHin + Disease (from #1),within China,hgb,99,2,0.8
+#4 MMUPHin + Disease (from #1),within China,hgb,99,3,0.6000000000000001
+#4 MMUPHin + Disease (from #1),within China,hgb,99,4,0.31428571428571433
+#4 MMUPHin + Disease (from #1),within China,hgb,2024,0,0.8333333333333335
+#4 MMUPHin + Disease (from #1),within China,hgb,2024,1,0.9166666666666667
+#4 MMUPHin + Disease (from #1),within China,hgb,2024,2,0.6
+#4 MMUPHin + Disease (from #1),within China,hgb,2024,3,0.8
+#4 MMUPHin + Disease (from #1),within China,hgb,2024,4,0.6857142857142857
+#4 MMUPHin + Disease (from #1),within China,hgb,12345,0,0.47222222222222227
+#4 MMUPHin + Disease (from #1),within China,hgb,12345,1,0.6666666666666666
+#4 MMUPHin + Disease (from #1),within China,hgb,12345,2,0.7142857142857143
+#4 MMUPHin + Disease (from #1),within China,hgb,12345,3,0.5714285714285715
+#4 MMUPHin + Disease (from #1),within China,hgb,12345,4,0.37142857142857144
+#4 MMUPHin + Disease (from #1),within China,ridge,1,0,0.8055555555555556
+#4 MMUPHin + Disease (from #1),within China,ridge,1,1,0.7777777777777778
+#4 MMUPHin + Disease (from #1),within China,ridge,1,2,0.8285714285714286
+#4 MMUPHin + Disease (from #1),within China,ridge,1,3,0.8285714285714285
+#4 MMUPHin + Disease (from #1),within China,ridge,1,4,0.8857142857142857
+#4 MMUPHin + Disease (from #1),within China,ridge,7,0,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within China,ridge,7,1,0.7777777777777778
+#4 MMUPHin + Disease (from #1),within China,ridge,7,2,0.5428571428571429
+#4 MMUPHin + Disease (from #1),within China,ridge,7,3,0.9142857142857143
+#4 MMUPHin + Disease (from #1),within China,ridge,7,4,0.8
+#4 MMUPHin + Disease (from #1),within China,ridge,99,0,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within China,ridge,99,1,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within China,ridge,99,2,0.7142857142857143
+#4 MMUPHin + Disease (from #1),within China,ridge,99,3,0.8285714285714286
+#4 MMUPHin + Disease (from #1),within China,ridge,99,4,0.7142857142857142
+#4 MMUPHin + Disease (from #1),within China,ridge,2024,0,0.7500000000000001
+#4 MMUPHin + Disease (from #1),within China,ridge,2024,1,0.888888888888889
+#4 MMUPHin + Disease (from #1),within China,ridge,2024,2,0.7714285714285715
+#4 MMUPHin + Disease (from #1),within China,ridge,2024,3,0.9714285714285715
+#4 MMUPHin + Disease (from #1),within China,ridge,2024,4,0.8285714285714286
+#4 MMUPHin + Disease (from #1),within China,ridge,12345,0,1.0
+#4 MMUPHin + Disease (from #1),within China,ridge,12345,1,0.9166666666666667
+#4 MMUPHin + Disease (from #1),within China,ridge,12345,2,0.8571428571428572
+#4 MMUPHin + Disease (from #1),within China,ridge,12345,3,0.7714285714285715
+#4 MMUPHin + Disease (from #1),within China,ridge,12345,4,0.5714285714285714
+#4 MMUPHin + Disease (from #1),within China,lasso,1,0,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within China,lasso,1,1,0.638888888888889
+#4 MMUPHin + Disease (from #1),within China,lasso,1,2,0.8571428571428571
+#4 MMUPHin + Disease (from #1),within China,lasso,1,3,0.7714285714285714
+#4 MMUPHin + Disease (from #1),within China,lasso,1,4,0.7142857142857143
+#4 MMUPHin + Disease (from #1),within China,lasso,7,0,0.9166666666666667
+#4 MMUPHin + Disease (from #1),within China,lasso,7,1,0.75
+#4 MMUPHin + Disease (from #1),within China,lasso,7,2,0.5142857142857142
+#4 MMUPHin + Disease (from #1),within China,lasso,7,3,0.8571428571428572
+#4 MMUPHin + Disease (from #1),within China,lasso,7,4,0.6857142857142857
+#4 MMUPHin + Disease (from #1),within China,lasso,99,0,0.8333333333333334
+#4 MMUPHin + Disease (from #1),within China,lasso,99,1,0.8333333333333334
+#4 MMUPHin + Disease (from #1),within China,lasso,99,2,0.6285714285714286
+#4 MMUPHin + Disease (from #1),within China,lasso,99,3,0.8285714285714286
+#4 MMUPHin + Disease (from #1),within China,lasso,99,4,0.7714285714285715
+#4 MMUPHin + Disease (from #1),within China,lasso,2024,0,0.7500000000000001
+#4 MMUPHin + Disease (from #1),within China,lasso,2024,1,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within China,lasso,2024,2,0.7999999999999999
+#4 MMUPHin + Disease (from #1),within China,lasso,2024,3,1.0
+#4 MMUPHin + Disease (from #1),within China,lasso,2024,4,0.8
+#4 MMUPHin + Disease (from #1),within China,lasso,12345,0,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within China,lasso,12345,1,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within China,lasso,12345,2,0.8857142857142857
+#4 MMUPHin + Disease (from #1),within China,lasso,12345,3,0.6857142857142857
+#4 MMUPHin + Disease (from #1),within China,lasso,12345,4,0.5714285714285714
+#4 MMUPHin + Disease (from #1),within China,enet,1,0,0.8333333333333334
+#4 MMUPHin + Disease (from #1),within China,enet,1,1,0.7222222222222223
+#4 MMUPHin + Disease (from #1),within China,enet,1,2,0.8857142857142857
+#4 MMUPHin + Disease (from #1),within China,enet,1,3,0.7714285714285714
+#4 MMUPHin + Disease (from #1),within China,enet,1,4,0.7142857142857143
+#4 MMUPHin + Disease (from #1),within China,enet,7,0,0.9444444444444445
+#4 MMUPHin + Disease (from #1),within China,enet,7,1,0.6944444444444444
+#4 MMUPHin + Disease (from #1),within China,enet,7,2,0.5428571428571429
+#4 MMUPHin + Disease (from #1),within China,enet,7,3,0.9142857142857143
+#4 MMUPHin + Disease (from #1),within China,enet,7,4,0.7142857142857143
+#4 MMUPHin + Disease (from #1),within China,enet,99,0,0.8055555555555556
+#4 MMUPHin + Disease (from #1),within China,enet,99,1,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within China,enet,99,2,0.8857142857142857
+#4 MMUPHin + Disease (from #1),within China,enet,99,3,0.8285714285714285
+#4 MMUPHin + Disease (from #1),within China,enet,99,4,0.6857142857142857
+#4 MMUPHin + Disease (from #1),within China,enet,2024,0,0.7500000000000001
+#4 MMUPHin + Disease (from #1),within China,enet,2024,1,0.888888888888889
+#4 MMUPHin + Disease (from #1),within China,enet,2024,2,0.7999999999999999
+#4 MMUPHin + Disease (from #1),within China,enet,2024,3,0.9714285714285715
+#4 MMUPHin + Disease (from #1),within China,enet,2024,4,0.8
+#4 MMUPHin + Disease (from #1),within China,enet,12345,0,1.0
+#4 MMUPHin + Disease (from #1),within China,enet,12345,1,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within China,enet,12345,2,0.8857142857142857
+#4 MMUPHin + Disease (from #1),within China,enet,12345,3,0.7142857142857143
+#4 MMUPHin + Disease (from #1),within China,enet,12345,4,0.5714285714285714
+#4 MMUPHin + Disease (from #1),within China,svm,1,0,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within China,svm,1,1,0.7777777777777778
+#4 MMUPHin + Disease (from #1),within China,svm,1,2,0.8571428571428572
+#4 MMUPHin + Disease (from #1),within China,svm,1,3,0.942857142857143
+#4 MMUPHin + Disease (from #1),within China,svm,1,4,0.8571428571428571
+#4 MMUPHin + Disease (from #1),within China,svm,7,0,0.8055555555555556
+#4 MMUPHin + Disease (from #1),within China,svm,7,1,0.7222222222222222
+#4 MMUPHin + Disease (from #1),within China,svm,7,2,0.5714285714285714
+#4 MMUPHin + Disease (from #1),within China,svm,7,3,0.9428571428571428
+#4 MMUPHin + Disease (from #1),within China,svm,7,4,0.8285714285714286
+#4 MMUPHin + Disease (from #1),within China,svm,99,0,0.7777777777777778
+#4 MMUPHin + Disease (from #1),within China,svm,99,1,0.888888888888889
+#4 MMUPHin + Disease (from #1),within China,svm,99,2,0.8
+#4 MMUPHin + Disease (from #1),within China,svm,99,3,0.8285714285714286
+#4 MMUPHin + Disease (from #1),within China,svm,99,4,0.7714285714285714
+#4 MMUPHin + Disease (from #1),within China,svm,2024,0,0.7777777777777778
+#4 MMUPHin + Disease (from #1),within China,svm,2024,1,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within China,svm,2024,2,0.7428571428571429
+#4 MMUPHin + Disease (from #1),within China,svm,2024,3,0.9428571428571428
+#4 MMUPHin + Disease (from #1),within China,svm,2024,4,0.9142857142857144
+#4 MMUPHin + Disease (from #1),within China,svm,12345,0,1.0
+#4 MMUPHin + Disease (from #1),within China,svm,12345,1,0.9444444444444445
+#4 MMUPHin + Disease (from #1),within China,svm,12345,2,0.8571428571428572
+#4 MMUPHin + Disease (from #1),within China,svm,12345,3,0.8857142857142857
+#4 MMUPHin + Disease (from #1),within China,svm,12345,4,0.5714285714285715
+#4 MMUPHin + Disease (from #1),within China,knn,1,0,0.7222222222222222
+#4 MMUPHin + Disease (from #1),within China,knn,1,1,0.8055555555555556
+#4 MMUPHin + Disease (from #1),within China,knn,1,2,0.8285714285714286
+#4 MMUPHin + Disease (from #1),within China,knn,1,3,0.8571428571428571
+#4 MMUPHin + Disease (from #1),within China,knn,1,4,0.8
+#4 MMUPHin + Disease (from #1),within China,knn,7,0,0.6944444444444445
+#4 MMUPHin + Disease (from #1),within China,knn,7,1,0.8333333333333334
+#4 MMUPHin + Disease (from #1),within China,knn,7,2,0.6285714285714286
+#4 MMUPHin + Disease (from #1),within China,knn,7,3,1.0
+#4 MMUPHin + Disease (from #1),within China,knn,7,4,0.9714285714285715
+#4 MMUPHin + Disease (from #1),within China,knn,99,0,0.8055555555555555
+#4 MMUPHin + Disease (from #1),within China,knn,99,1,0.9444444444444444
+#4 MMUPHin + Disease (from #1),within China,knn,99,2,0.8571428571428571
+#4 MMUPHin + Disease (from #1),within China,knn,99,3,0.9285714285714286
+#4 MMUPHin + Disease (from #1),within China,knn,99,4,0.7142857142857142
+#4 MMUPHin + Disease (from #1),within China,knn,2024,0,0.7777777777777778
+#4 MMUPHin + Disease (from #1),within China,knn,2024,1,0.9444444444444444
+#4 MMUPHin + Disease (from #1),within China,knn,2024,2,0.8
+#4 MMUPHin + Disease (from #1),within China,knn,2024,3,0.9428571428571428
+#4 MMUPHin + Disease (from #1),within China,knn,2024,4,0.8857142857142857
+#4 MMUPHin + Disease (from #1),within China,knn,12345,0,1.0
+#4 MMUPHin + Disease (from #1),within China,knn,12345,1,0.8333333333333334
+#4 MMUPHin + Disease (from #1),within China,knn,12345,2,0.8857142857142857
+#4 MMUPHin + Disease (from #1),within China,knn,12345,3,0.8571428571428572
+#4 MMUPHin + Disease (from #1),within China,knn,12345,4,0.6000000000000001
+#4 MMUPHin + Disease (from #1),within China,mlp,1,0,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within China,mlp,1,1,0.7222222222222223
+#4 MMUPHin + Disease (from #1),within China,mlp,1,2,0.7714285714285714
+#4 MMUPHin + Disease (from #1),within China,mlp,1,3,0.8285714285714286
+#4 MMUPHin + Disease (from #1),within China,mlp,1,4,0.9142857142857143
+#4 MMUPHin + Disease (from #1),within China,mlp,7,0,0.8611111111111112
+#4 MMUPHin + Disease (from #1),within China,mlp,7,1,0.7222222222222222
+#4 MMUPHin + Disease (from #1),within China,mlp,7,2,0.6000000000000001
+#4 MMUPHin + Disease (from #1),within China,mlp,7,3,0.9142857142857143
+#4 MMUPHin + Disease (from #1),within China,mlp,7,4,0.7142857142857142
+#4 MMUPHin + Disease (from #1),within China,mlp,99,0,0.8333333333333334
+#4 MMUPHin + Disease (from #1),within China,mlp,99,1,0.888888888888889
+#4 MMUPHin + Disease (from #1),within China,mlp,99,2,0.9142857142857143
+#4 MMUPHin + Disease (from #1),within China,mlp,99,3,0.8285714285714286
+#4 MMUPHin + Disease (from #1),within China,mlp,99,4,0.7714285714285715
+#4 MMUPHin + Disease (from #1),within China,mlp,2024,0,0.75
+#4 MMUPHin + Disease (from #1),within China,mlp,2024,1,0.888888888888889
+#4 MMUPHin + Disease (from #1),within China,mlp,2024,2,0.7142857142857142
+#4 MMUPHin + Disease (from #1),within China,mlp,2024,3,0.9714285714285715
+#4 MMUPHin + Disease (from #1),within China,mlp,2024,4,0.7999999999999999
+#4 MMUPHin + Disease (from #1),within China,mlp,12345,0,1.0
+#4 MMUPHin + Disease (from #1),within China,mlp,12345,1,0.8333333333333334
+#4 MMUPHin + Disease (from #1),within China,mlp,12345,2,0.8
+#4 MMUPHin + Disease (from #1),within China,mlp,12345,3,0.7428571428571429
+#4 MMUPHin + Disease (from #1),within China,mlp,12345,4,0.6857142857142857

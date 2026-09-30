@@ -1,0 +1,119 @@
+feature,name,q_India,direction_India,q_China,direction_China,studies_enriched,studies_depleted,consistently_associated
+Fusobacterium_C,Fusobacterium_C,3.0430262031200574e-06,enriched in patients,0.028749531870620258,enriched in patients,2,0,enriched in patients
+Bacteroides_H_857956,Bacteroides_H_857956,0.006685668833548976,enriched in patients,0.3809446862378025,not significant,1,0,no
+Collinsella,Collinsella,0.040709857706345276,enriched in patients,0.07461187555706005,not significant,1,0,no
+Vescimonas,Vescimonas,0.0004715528210051238,enriched in patients,0.3006432808495611,not significant,1,0,no
+Bilophila,Bilophila,0.0008137615877954291,enriched in patients,0.32315464347122025,not significant,1,0,no
+Dysosmobacter,Dysosmobacter,0.006015420881661307,enriched in patients,0.8100595415061043,not significant,1,0,no
+Hominicoprocola,Hominicoprocola,0.030782729283613686,enriched in patients,0.4362335325193427,not significant,1,0,no
+Ruminococcus_C_58660,Ruminococcus_C_58660,0.006685668833548976,enriched in patients,0.14352301215475388,not significant,1,0,no
+Porphyromonas_A,Porphyromonas_A,0.01508409286240976,enriched in patients,0.07461187555706005,not significant,1,0,no
+Butyricimonas,Butyricimonas,0.0005054078994010404,enriched in patients,0.7602708865479548,not significant,1,0,no
+Intestinibacter,Intestinibacter,0.02989354266201435,enriched in patients,0.9156134818979983,not significant,1,0,no
+Odoribacter_865974,Odoribacter_865974,0.006015420881661307,enriched in patients,0.7602708865479548,not significant,1,0,no
+Limosilactobacillus,Limosilactobacillus,0.014940594582744778,enriched in patients,0.16506938612415267,not significant,1,0,no
+Anaerotruncus,Anaerotruncus,0.030190455906942845,enriched in patients,0.17379183229167258,not significant,1,0,no
+Anaerotignum_189125,Anaerotignum_189125,1.8608029583242667e-05,enriched in patients,0.8868866066009308,not significant,1,0,no
+Phascolarctobacterium_A_40086,Phascolarctobacterium_A_40086,0.039066180242111254,enriched in patients,0.16506938612415267,not significant,1,0,no
+Desulfovibrio_446353,Desulfovibrio_446353,0.0012778760357626733,enriched in patients,0.9917751301999876,not significant,1,0,no
+Ruthenibacterium,Ruthenibacterium,0.006555957809803716,enriched in patients,0.5667967584307205,not significant,1,0,no
+Dorea_D_146760,Dorea_D_146760,0.010531899180956553,enriched in patients,0.4362335325193427,not significant,1,0,no
+Limivicinus,Limivicinus,0.030782729283613686,enriched in patients,0.3846935861165222,not significant,1,0,no
+Lawsonibacter,Lawsonibacter,3.4415182259739464e-06,enriched in patients,0.9917751301999876,not significant,1,0,no
+Methanobrevibacter_A,Methanobrevibacter_A,0.006015420881661307,enriched in patients,0.8031081786814259,not significant,1,0,no
+S5-A14a,S5-A14a,0.006015420881661307,enriched in patients,0.6819406216916493,not significant,1,0,no
+Parabacteroides_B_862066,Parabacteroides_B_862066,0.010531899180956553,enriched in patients,0.32315464347122025,not significant,1,0,no
+Parvimonas,Parvimonas,1.45965124986082e-05,enriched in patients,0.07461187555706005,not significant,1,0,no
+Peptostreptococcus,Peptostreptococcus,1.45965124986082e-05,enriched in patients,0.055103836808744304,not significant,1,0,no
+Hungatella_A_128155,Hungatella_A_128155,0.030782729283613686,enriched in patients,0.32315464347122025,not significant,1,0,no
+Dialister_36337,Dialister_36337,0.012871008399831602,enriched in patients,0.07461187555706005,not significant,1,0,no
+Angelakisella,Angelakisella,0.01833435164357124,enriched in patients,0.6829225354656242,not significant,1,0,no
+Bulleidia,Bulleidia,0.004382425935345819,enriched in patients,0.16506938612415267,not significant,1,0,no
+Eubacterium_J,Eubacterium_J,0.006015420881661307,enriched in patients,0.16812854517320805,not significant,1,0,no
+Ruminiclostridium_E,Ruminiclostridium_E,0.023878669215079515,enriched in patients,0.5666405414204627,not significant,1,0,no
+Akkermansia,Akkermansia,0.006685668833548976,enriched in patients,0.8100595415061043,not significant,1,0,no
+Otoolea_134252,Otoolea_134252,0.012209765470481608,enriched in patients,0.07461187555706005,not significant,1,0,no
+Onthenecus,Onthenecus,0.006079879226055641,enriched in patients,0.11256831291711666,not significant,1,0,no
+Holdemania,Holdemania,0.00040661076410881307,enriched in patients,0.9225469629002974,not significant,1,0,no
+Gemella,Gemella,0.010305666232020698,enriched in patients,0.567905938856985,not significant,1,0,no
+Megasphaera_A_38685,Megasphaera_A_38685,0.006555957809803716,depleted in patients,0.4565421090362865,not significant,0,1,no
+Roseburia_A_166204,Roseburia_A_166204,0.01898017198267893,depleted in patients,0.055103836808744304,not significant,0,1,no
+Dialister_37762,Dialister_37762,0.16399366798007659,not significant,0.550357945359833,not significant,0,0,no
+Veillonella_A,Veillonella_A,0.4056789053960545,not significant,0.4884391727728633,not significant,0,0,no
+Clostridium_T,Clostridium_T,0.541815155731497,not significant,0.2739029971552407,not significant,0,0,no
+Anaerobutyricum,Anaerobutyricum,0.8897001973092012,not significant,0.055103836808744304,not significant,0,0,no
+Eubacterium_I,Eubacterium_I,0.3292801185869826,not significant,0.3450015025546044,not significant,0,0,no
+Turicibacter,Turicibacter,0.5296470084879858,not significant,0.6829225354656242,not significant,0,0,no
+Bifidobacterium_388775,Bifidobacterium_388775,0.32032211507684044,not significant,0.4837010148778145,not significant,0,0,no
+Blautia_A_141781,Blautia_A_141781,0.10830082731899938,not significant,0.07461187555706005,not significant,0,0,no
+Phocaeicola_A,Phocaeicola_A,0.4056789053960545,not significant,0.6336728702154777,not significant,0,0,no
+Ruminococcus_E,Ruminococcus_E,0.2632521315462746,not significant,0.07461187555706005,not significant,0,0,no
+Parasutterella_564865,Parasutterella_564865,0.7108834200869534,not significant,0.5300968320705843,not significant,0,0,no
+Faecalibacterium,Faecalibacterium,0.1272808994263134,not significant,0.6829225354656242,not significant,0,0,no
+Sutterella,Sutterella,0.40395297808498576,not significant,0.6841151214641459,not significant,0,0,no
+Ruminococcus_B,Ruminococcus_B,0.20612166764070208,not significant,0.3809446862378025,not significant,0,0,no
+Schaedlerella,Schaedlerella,0.32032211507684044,not significant,0.07461187555706005,not significant,0,0,no
+Streptococcus,Streptococcus,0.8614315681816808,not significant,0.16506938612415267,not significant,0,0,no
+Gemmiger_A_73129,Gemmiger_A_73129,0.9639685825343572,not significant,0.17379183229167258,not significant,0,0,no
+Agathobaculum,Agathobaculum,0.3296808408927791,not significant,0.16506938612415267,not significant,0,0,no
+Prevotella,Prevotella,0.16399366798007659,not significant,0.09882594414298931,not significant,0,0,no
+Limisoma,Limisoma,0.7180426775057702,not significant,0.8885460744901098,not significant,0,0,no
+Anaerotardibacter,Anaerotardibacter,0.5457673658492435,not significant,0.9156134818979983,not significant,0,0,no
+Eubacterium_G_180878,Eubacterium_G_180878,0.8811064191507803,not significant,0.13710398161818174,not significant,0,0,no
+Clostridium_A_51961,Clostridium_A_51961,0.3082559540981536,not significant,0.17428113708496445,not significant,0,0,no
+Mediterraneibacter_A_155507,Mediterraneibacter_A_155507,0.8310898270400443,not significant,0.9257014238760087,not significant,0,0,no
+Limivivens,Limivivens,0.8897001973092012,not significant,0.3006432808495611,not significant,0,0,no
+Slackia,Slackia,0.3195476377475202,not significant,0.9221548224247924,not significant,0,0,no
+RUG13077,RUG13077,0.26304156826378117,not significant,0.7243479890724887,not significant,0,0,no
+Alloprevotella,Alloprevotella,0.5747846008610189,not significant,0.07461187555706005,not significant,0,0,no
+Fusicatenibacter,Fusicatenibacter,0.8811064191507803,not significant,0.09882594414298931,not significant,0,0,no
+Eubacterium_R,Eubacterium_R,0.9296749666887723,not significant,0.09943915877930351,not significant,0,0,no
+Blautia_A_141780,Blautia_A_141780,0.35002486784536385,not significant,0.508067218619876,not significant,0,0,no
+Muricoprocola,Muricoprocola,0.8784234074199997,not significant,0.07461187555706005,not significant,0,0,no
+Eggerthella,Eggerthella,0.1732606109307722,not significant,0.7243479890724887,not significant,0,0,no
+Acidaminococcus,Acidaminococcus,0.5747846008610189,not significant,0.8183671190644416,not significant,0,0,no
+Alistipes_A_871404,Alistipes_A_871404,0.7141592636064434,not significant,0.24102988216720855,not significant,0,0,no
+Hominisplanchenecus_A,Hominisplanchenecus_A,0.7180426775057702,not significant,0.07461187555706005,not significant,0,0,no
+Adlercreutzia_A_404257,Adlercreutzia_A_404257,0.5457673658492435,not significant,0.2377633460340655,not significant,0,0,no
+Coprococcus_A_187866,Coprococcus_A_187866,0.26196150298024107,not significant,0.13627344792545584,not significant,0,0,no
+Paraprevotella,Paraprevotella,0.8538050833779174,not significant,0.5180619312470284,not significant,0,0,no
+Fimenecus,Fimenecus,0.8614315681816808,not significant,0.3716493459696738,not significant,0,0,no
+Lactobacillus,Lactobacillus,0.3394331990672635,not significant,0.4837010148778145,not significant,0,0,no
+Eisenbergiella,Eisenbergiella,0.8811064191507803,not significant,0.0924172853874052,not significant,0,0,no
+Alistipes_A_871400,Alistipes_A_871400,0.05345245127721502,not significant,0.7602708865479548,not significant,0,0,no
+Mogibacterium_A,Mogibacterium_A,0.4585404349898744,not significant,0.13163633019135118,not significant,0,0,no
+Actinomyces,Actinomyces,0.5544800421853205,not significant,0.8733474452584699,not significant,0,0,no
+Anaerostipes,Anaerostipes,0.9672383234060081,not significant,0.3846935861165222,not significant,0,0,no
+Coprococcus_A_121497,Coprococcus_A_121497,0.9672383234060081,not significant,0.3809446862378025,not significant,0,0,no
+Barnesiella_B,Barnesiella_B,0.8311649700180099,not significant,0.7770961011856832,not significant,0,0,no
+Lachnospira,Lachnospira,0.1183804000583223,not significant,0.4089481355287851,not significant,0,0,no
+UMGS1071,UMGS1071,0.40395297808498576,not significant,0.3016890471897612,not significant,0,0,no
+Butyribacter,Butyribacter,0.4734474804048868,not significant,0.24102988216720855,not significant,0,0,no
+Pauljensenia,Pauljensenia,0.14390778652158595,not significant,0.9294481595754961,not significant,0,0,no
+Megamonas,Megamonas,0.3082559540981536,not significant,0.32315464347122025,not significant,0,0,no
+Granulicatella,Granulicatella,0.5747846008610189,not significant,0.4362335325193427,not significant,0,0,no
+Faecalibacillus,Faecalibacillus,0.32032211507684044,not significant,0.09238801091397306,not significant,0,0,no
+Lachnoclostridium_B,Lachnoclostridium_B,0.32032211507684044,not significant,0.7602708865479548,not significant,0,0,no
+Limiplasma,Limiplasma,0.2938671254735678,not significant,0.6841151214641459,not significant,0,0,no
+Enterocloster,Enterocloster,0.9622858128163139,not significant,0.4362335325193427,not significant,0,0,no
+Alitiscatomonas,Alitiscatomonas,0.8867638831274233,not significant,0.7602708865479548,not significant,0,0,no
+Evtepia,Evtepia,0.32032211507684044,not significant,0.7243479890724887,not significant,0,0,no
+CAG-217,CAG-217,0.8614315681816808,not significant,0.567905938856985,not significant,0,0,no
+Holdemanella,Holdemanella,0.8310898270400443,not significant,0.32315464347122025,not significant,0,0,no
+Hominilimicola,Hominilimicola,0.6689069589604622,not significant,0.07461187555706005,not significant,0,0,no
+Agathobacter_164119,Agathobacter_164119,0.11316380532725089,not significant,0.6819406216916493,not significant,0,0,no
+Bariatricus,Bariatricus,0.40395297808498576,not significant,0.3016890471897612,not significant,0,0,no
+Terrisporobacter,Terrisporobacter,0.08665918498834994,not significant,0.5365259838038164,not significant,0,0,no
+Weissella,Weissella,0.7108834200869534,not significant,0.10665676478024504,not significant,0,0,no
+Fusobacterium_A,Fusobacterium_A,0.11316380532725089,not significant,0.7928990696600983,not significant,0,0,no
+Clostridium_R_135822,Clostridium_R_135822,0.12474121224625331,not significant,0.972586069496811,not significant,0,0,no
+Rothia,Rothia,0.1732606109307722,not significant,0.7243479890724887,not significant,0,0,no
+SFMI01,SFMI01,0.3525425421226941,not significant,0.16506938612415267,not significant,0,0,no
+Clostridium_AQ,Clostridium_AQ,0.32032211507684044,not significant,0.3006432808495611,not significant,0,0,no
+Allisonella,Allisonella,0.2718632547963593,not significant,0.8733474452584699,not significant,0,0,no
+Raoultibacter,Raoultibacter,0.1635620168823081,not significant,0.8698449072600116,not significant,0,0,no
+Thomasclavelia,Thomasclavelia,0.17105328708067483,not significant,0.14281686728520715,not significant,0,0,no
+Ligilactobacillus,Ligilactobacillus,0.5747846008610189,not significant,0.3846935861165222,not significant,0,0,no
+Pyramidobacter,Pyramidobacter,0.20612166764070208,not significant,0.32315464347122025,not significant,0,0,no
+Merdimmobilis,Merdimmobilis,0.36945157487889096,not significant,0.6829225354656242,not significant,0,0,no
+Enterenecus,Enterenecus,0.4428394062846621,not significant,0.08176514318573945,not significant,0,0,no

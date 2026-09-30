@@ -1,0 +1,51 @@
+input,test,model,average_rank,mean_AUROC
+#3 MMUPHin study only,mixed CV,rf,2.4,0.856957462148522
+#3 MMUPHin study only,mixed CV,et,3.4,0.8518024513338138
+#3 MMUPHin study only,mixed CV,svm,3.4,0.8412400865176639
+#3 MMUPHin study only,mixed CV,mlp,3.6,0.8432588320115357
+#3 MMUPHin study only,mixed CV,ridge,4.2,0.8400144196106705
+#3 MMUPHin study only,mixed CV,xgb,6.0,0.8280821917808219
+#3 MMUPHin study only,mixed CV,enet,6.4,0.8224585436193224
+#3 MMUPHin study only,mixed CV,hgb,7.6,0.8135544340302812
+#3 MMUPHin study only,mixed CV,lasso,8.4,0.8027757750540735
+#3 MMUPHin study only,mixed CV,knn,9.6,0.765086517664023
+#3 MMUPHin study only,LOSO: India held out,enet,1.8,0.7530839231547017
+#3 MMUPHin study only,LOSO: India held out,ridge,2.4,0.7221435793731041
+#3 MMUPHin study only,LOSO: India held out,knn,4.0,0.6683518705763397
+#3 MMUPHin study only,LOSO: India held out,svm,4.0,0.6983822042467138
+#3 MMUPHin study only,LOSO: India held out,lasso,5.0,0.6481294236602629
+#3 MMUPHin study only,LOSO: India held out,rf,6.0,0.6085439838220424
+#3 MMUPHin study only,LOSO: India held out,mlp,6.6,0.6103134479271992
+#3 MMUPHin study only,LOSO: India held out,et,7.4,0.580788675429727
+#3 MMUPHin study only,LOSO: India held out,xgb,7.8,0.587360970677452
+#3 MMUPHin study only,LOSO: India held out,hgb,10.0,0.4498483316481295
+#3 MMUPHin study only,LOSO: China held out,xgb,1.6,0.7281705948372615
+#3 MMUPHin study only,LOSO: China held out,ridge,2.6,0.7196408529741862
+#3 MMUPHin study only,LOSO: China held out,enet,2.8,0.7301907968574635
+#3 MMUPHin study only,LOSO: China held out,mlp,4.4,0.6924803591470259
+#3 MMUPHin study only,LOSO: China held out,svm,4.4,0.7068462401795734
+#3 MMUPHin study only,LOSO: China held out,lasso,6.6,0.685297418630752
+#3 MMUPHin study only,LOSO: China held out,hgb,6.8,0.6774410774410774
+#3 MMUPHin study only,LOSO: China held out,rf,8.0,0.6588103254769921
+#3 MMUPHin study only,LOSO: China held out,knn,8.4,0.6197530864197531
+#3 MMUPHin study only,LOSO: China held out,et,9.4,0.5906846240179574
+#3 MMUPHin study only,within India,lasso,2.2,0.8805864509605662
+#3 MMUPHin study only,within India,mlp,3.6,0.8734074823053589
+#3 MMUPHin study only,within India,et,4.4,0.8706774519716886
+#3 MMUPHin study only,within India,enet,4.6,0.8672396359959554
+#3 MMUPHin study only,within India,svm,5.0,0.8565217391304347
+#3 MMUPHin study only,within India,ridge,5.6,0.861071789686552
+#3 MMUPHin study only,within India,rf,6.2,0.8574317492416583
+#3 MMUPHin study only,within India,hgb,6.6,0.8495449949443883
+#3 MMUPHin study only,within India,xgb,7.0,0.8434782608695652
+#3 MMUPHin study only,within India,knn,9.8,0.7811931243680486
+#3 MMUPHin study only,within China,et,2.0,0.8235690235690235
+#3 MMUPHin study only,within China,knn,2.0,0.8127946127946128
+#3 MMUPHin study only,within China,rf,2.6,0.8168350168350168
+#3 MMUPHin study only,within China,mlp,4.0,0.7910213243546578
+#3 MMUPHin study only,within China,enet,5.6,0.7658810325476992
+#3 MMUPHin study only,within China,lasso,5.8,0.7712682379349045
+#3 MMUPHin study only,within China,ridge,6.4,0.7503928170594837
+#3 MMUPHin study only,within China,xgb,8.2,0.7019079685746352
+#3 MMUPHin study only,within China,svm,9.0,0.6444444444444445
+#3 MMUPHin study only,within China,hgb,9.4,0.6307519640852974

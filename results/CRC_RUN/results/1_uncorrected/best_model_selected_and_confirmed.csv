@@ -1,0 +1,3 @@
+input,selected_in,selected_model,selection_AUROC,confirmed_on,confirmed_AUROC_mean,confirmed_AUROC_sd,confirmed_AUROC_CI,confirmed_AUPRC_mean,confirmed_MCC_mean
+#1 uncorrected,within India,SVM (RBF),0.8808897876643075,LOSO: China held out,0.6453423120089786,0.08913554527300685,0.575-0.838,0.6323029596192699,0.25925925925925924
+#1 uncorrected,within China,Extra trees,0.7997755331088665,LOSO: India held out,0.5338725985844287,0.061038006512596554,0.356-0.590,0.6078141809267633,0.018500443553232018

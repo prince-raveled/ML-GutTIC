@@ -1,0 +1,5 @@
+input,model,term,R2,F,p,samples
+#3 MMUPHin study only,~ StudyID,StudyID,0.0868637202597879,13.9836376688719,0.001,149
+#3 MMUPHin study only,~ Disease,Disease,0.0189200099530065,2.83487737117005,0.003,149
+#3 MMUPHin study only,~ StudyID + Disease (marginal),StudyID,0.0862737446432974,14.076753244205,0.001,149
+#3 MMUPHin study only,~ StudyID + Disease (marginal),Disease,0.018330034336516,2.99079831737648,0.002,149

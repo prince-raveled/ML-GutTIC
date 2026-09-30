@@ -1,0 +1,48 @@
+input,feature,name,direction,check1_passing_models,check2_stable_models,stable_models,model_types,check3,check4_models_consistent_across_cohorts,check4,check5_statistics,label
+#2 MMUPHin + Disease,Fusobacterium_C,Fusobacterium_C,toward case,10,10,"enet, et, hgb, knn, lasso, mlp, rf, ridge, svm, xgb","distance, kernel, linear, neural, tree",True,8,True,pending,supported (pending statistics)
+#2 MMUPHin + Disease,Faecalibacillus,Faecalibacillus,toward control,10,9,"enet, hgb, knn, lasso, mlp, rf, ridge, svm, xgb","distance, kernel, linear, neural, tree",True,8,True,pending,supported (pending statistics)
+#2 MMUPHin + Disease,Dorea_D_146760,Dorea_D_146760,toward case,10,10,"enet, et, hgb, knn, lasso, mlp, rf, ridge, svm, xgb","distance, kernel, linear, neural, tree",True,0,False,pending,cohort-specific
+#2 MMUPHin + Disease,Parvimonas,Parvimonas,toward case,10,10,"enet, et, hgb, knn, lasso, mlp, rf, ridge, svm, xgb","distance, kernel, linear, neural, tree",True,2,False,pending,cohort-specific
+#2 MMUPHin + Disease,Peptostreptococcus,Peptostreptococcus,toward case,10,10,"enet, et, hgb, knn, lasso, mlp, rf, ridge, svm, xgb","distance, kernel, linear, neural, tree",True,4,False,pending,cohort-specific
+#2 MMUPHin + Disease,Schaedlerella,Schaedlerella,toward control,10,9,"enet, et, hgb, lasso, mlp, rf, ridge, svm, xgb","kernel, linear, neural, tree",True,4,False,pending,cohort-specific
+#2 MMUPHin + Disease,Roseburia_A_166204,Roseburia_A_166204,toward control,10,7,"enet, et, hgb, knn, rf, svm, xgb","distance, kernel, linear, tree",True,0,False,pending,cohort-specific
+#2 MMUPHin + Disease,Lawsonibacter,Lawsonibacter,toward case,10,7,"enet, et, lasso, rf, ridge, svm, xgb","kernel, linear, tree",True,0,False,pending,cohort-specific
+#2 MMUPHin + Disease,Limosilactobacillus,Limosilactobacillus,toward case,10,6,"enet, et, knn, mlp, rf, svm","distance, kernel, linear, neural, tree",True,0,False,pending,cohort-specific
+#2 MMUPHin + Disease,Anaerotignum_189125,Anaerotignum_189125,toward case,10,6,"et, knn, mlp, rf, ridge, svm","distance, kernel, linear, neural, tree",True,0,False,pending,cohort-specific
+#2 MMUPHin + Disease,Eubacterium_J,Eubacterium_J,toward case,10,6,"enet, knn, lasso, mlp, ridge, svm","distance, kernel, linear, neural",True,0,False,pending,cohort-specific
+#2 MMUPHin + Disease,Bulleidia,Bulleidia,toward case,10,5,"enet, et, knn, rf, svm","distance, kernel, linear, tree",True,1,False,pending,cohort-specific
+#2 MMUPHin + Disease,Bifidobacterium_388775,Bifidobacterium_388775,toward control,10,4,"et, hgb, rf, xgb",tree,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Intestinibacter,Intestinibacter,toward case,10,4,"hgb, mlp, ridge, xgb","linear, neural, tree",False,0,False,pending,model-specific
+#2 MMUPHin + Disease,UMGS1071,UMGS1071,toward control,10,4,"enet, et, ridge, svm","kernel, linear, tree",False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Clostridium_R_135822,Clostridium_R_135822,toward case,10,4,"et, hgb, rf, xgb",tree,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Dysosmobacter,Dysosmobacter,toward case,10,3,"hgb, rf, xgb",tree,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Ruminococcus_C_58660,Ruminococcus_C_58660,toward case,10,3,"et, hgb, rf",tree,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Parabacteroides_B_862066,Parabacteroides_B_862066,toward case,10,3,"et, rf, xgb",tree,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Megasphaera_A_38685,Megasphaera_A_38685,toward control,10,2,"knn, svm","distance, kernel",False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Clostridium_T,Clostridium_T,toward control,10,2,"hgb, xgb",tree,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Butyricimonas,Butyricimonas,toward case,10,2,"ridge, svm","kernel, linear",False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Paraprevotella,Paraprevotella,toward control,10,2,"ridge, svm","kernel, linear",False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Desulfovibrio_446353,Desulfovibrio_446353,toward case,10,2,"et, knn","distance, tree",False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Methanobrevibacter_A,Methanobrevibacter_A,toward case,10,2,"knn, rf","distance, tree",False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Bariatricus,Bariatricus,toward control,10,2,"knn, xgb","distance, tree",False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Rothia,Rothia,toward control,10,2,"hgb, svm","kernel, tree",False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Bacteroides_H_857956,Bacteroides_H_857956,toward case,10,1,rf,tree,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Anaerobutyricum,Anaerobutyricum,toward control,10,1,rf,tree,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Faecalibacterium,Faecalibacterium,toward case,10,1,xgb,tree,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Eubacterium_G_180878,Eubacterium_G_180878,toward control,10,1,knn,distance,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Porphyromonas_A,Porphyromonas_A,toward case,10,1,rf,tree,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Slackia,Slackia,toward control,10,1,hgb,tree,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Eubacterium_R,Eubacterium_R,toward control,10,1,xgb,tree,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Alistipes_A_871404,Alistipes_A_871404,toward control,10,1,mlp,neural,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Coprococcus_A_187866,Coprococcus_A_187866,toward control,10,1,hgb,tree,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Phascolarctobacterium_A_40086,Phascolarctobacterium_A_40086,toward control,10,1,enet,linear,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Ruthenibacterium,Ruthenibacterium,toward case,10,1,mlp,neural,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Anaerostipes,Anaerostipes,toward case,10,1,hgb,tree,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Megamonas,Megamonas,toward control,10,1,mlp,neural,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Hominilimicola,Hominilimicola,toward control,10,1,svm,kernel,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Dialister_36337,Dialister_36337,toward case,10,1,et,tree,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Allisonella,Allisonella,toward case,10,1,svm,kernel,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Akkermansia,Akkermansia,toward case,10,1,knn,distance,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Otoolea_134252,Otoolea_134252,toward case,10,1,et,tree,False,1,False,pending,model-specific
+#2 MMUPHin + Disease,Holdemania,Holdemania,toward case,10,1,et,tree,False,0,False,pending,model-specific
+#2 MMUPHin + Disease,Enterenecus,Enterenecus,toward control,10,1,lasso,linear,False,0,False,pending,model-specific

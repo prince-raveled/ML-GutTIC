@@ -1,0 +1,5 @@
+input,file,features,samples,missing_values,negative_values,features_zero_everywhere,samples_not_in_metadata,other_labels_excluded,sample_total_min,sample_total_max,metadata_samples_missing_from_table
+#1 uncorrected,D:\Prince\Projects-Bioinfo\ML-GutTIC\FreshStart\CRC_inputs\10% Relative abundance merged raw file.tsv,275,149,0,0,0,0,,1.0,1.0,87
+#2 MMUPHin + Disease,D:\Prince\Projects-Bioinfo\ML-GutTIC\FreshStart\CRC_inputs\10% batch-corrected relative abundance file-covariate=disesase.tsv,118,149,0,0,0,0,,0.3089,0.9747,87
+#3 MMUPHin study only,D:\Prince\Projects-Bioinfo\ML-GutTIC\FreshStart\CRC_inputs\RA+10%+batchnormal_CRC.tsv,275,149,0,0,0,0,,1.0,1.0,87
+#4 MMUPHin + Disease (from #1),D:\Prince\Projects-Bioinfo\ML-GutTIC\FreshStart\CRC_inputs\RA+10%+batchcovariate_CRC.tsv,275,149,0,0,0,0,,1.0,1.0,87

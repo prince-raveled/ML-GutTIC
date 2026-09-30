@@ -1,0 +1,3 @@
+input,selected_in,selected_model,selection_AUROC,confirmed_on,confirmed_AUROC_mean,confirmed_AUROC_sd,confirmed_AUROC_CI,confirmed_AUPRC_mean,confirmed_MCC_mean
+#3 MMUPHin study only,within India,LASSO,0.8805864509605662,LOSO: China held out,0.685297418630752,0.017087519051105084,0.526-0.802,0.6047271006405674,0.3103259745227209
+#3 MMUPHin study only,within China,Extra trees,0.8235690235690235,LOSO: India held out,0.580788675429727,0.037787780862779626,0.497-0.740,0.5957713321563436,0.07829180170687812
