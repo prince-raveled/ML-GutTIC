@@ -830,8 +830,9 @@ def plot_cd(avg, ph, n_blocks, title, path):
         if j > i and j > last_end:
             ax.plot([avg[models[i]], avg[models[j]]], [0.6 + 0.15 * level] * 2, color="tab:red", lw=3)
             level, last_end = level + 1, j
-    ax.set_title(f"{title}\n(bars: not significantly different, Finner p > 0.05; {n_blocks} seeds)",
-                 fontsize=9)
+    ax.set_title(f"{title}\nAverage AUROC rank over {n_blocks} seeds (1 = best, right). Red bar = models NOT "
+                 f"significantly different (Finner p > 0.05);\nmodels that share no bar differ significantly "
+                 f"(Finner p < 0.05)", fontsize=9)
     ax.axis("off")
     fig.tight_layout()
     fig.savefig(path, dpi=200, bbox_inches="tight")
