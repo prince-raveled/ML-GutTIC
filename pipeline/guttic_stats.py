@@ -47,7 +47,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import scipy
-from scipy.stats import false_discovery_control
+from scipy.stats import false_discovery_control, mannwhitneyu
 from scipy.stats.mstats import kruskalwallis
 
 import matplotlib
@@ -66,7 +66,9 @@ INPUTS = {"input1": ("#1 uncorrected", "RA+10%"),
           "input4": ("#4 MMUPHin + Disease (from #1)", "RA+10%+batchcovariate")}
 ID_COLS = ["SampleID", "sampleid", "sample_id", "#SampleID", "Sample", "sample", "Run", "run_accession"]
 STUDY_COLS = ["StudyID", "studyid", "study_id", "Study", "study", "BioProject", "bioproject"]
-LABEL_COLS = ["Disease", "disease", "Diagnosis", "diagnosis", "Status", "status", "Group", "group"]
+# the same column lists as guttic_ml.py, so both branches read the same metadata columns
+LABEL_COLS = ["Disease", "disease", "Condition", "condition", "Diagnosis", "diagnosis", "Group", "group",
+              "Status", "status"]
 
 
 # ---------------------------------------------------------------- reading --
@@ -83,19 +85,26 @@ def find(folder, stem):
 
 
 def read_table(path):
-    """Abundance table ('#' comment lines skipped, except a '#OTU ID' header)."""
+    """Abundance table ('#' comment lines skipped, except a '#OTU ID' header).
+    Reads exactly like guttic_ml.read_table: comment rows are skipped in Excel
+    files too, and a UTF-8 byte-order mark is tolerated."""
     path = Path(path)
     if path.suffix.lower() in (".xlsx", ".xls"):
-        return pd.read_excel(path, index_col=0)
+        raw = pd.read_excel(path, header=None)
+        start = 0
+        while (isinstance(raw.iat[start, 0], str) and raw.iat[start, 0].startswith("#")
+               and not raw.iat[start, 0].upper().startswith("#OTU")):
+            start += 1
+        return pd.read_excel(path, header=start, index_col=0)
     sep = "," if path.suffix.lower() == ".csv" else "\t"
-    with open(path, encoding="utf-8") as fh:
+    with open(path, encoding="utf-8-sig") as fh:
         skip = 0
         for line in fh:
-            if line.startswith("#") and not line.startswith("#OTU"):
+            if line.startswith("#") and not line.upper().startswith("#OTU"):
                 skip += 1
             else:
                 break
-    return pd.read_csv(path, sep=sep, skiprows=skip, index_col=0)
+    return pd.read_csv(path, sep=sep, skiprows=skip, index_col=0, encoding="utf-8-sig")
 
 
 def pick(columns, candidates, override, what):
@@ -212,6 +221,7 @@ def consistency(long, features):
     wide["name"] = [display_name(f) for f in wide.index]
     for s in studies:
         d = long[long["study"] == s].set_index("feature")
+        wide[f"p_{s}"] = d["p"]          # raw p: q also depends on every other genus's p
         wide[f"q_{s}"] = d["q"]
         wide[f"direction_{s}"] = d["direction"].reindex(wide.index).fillna("not present")
     dirs = wide[[f"direction_{s}" for s in studies]]
@@ -222,6 +232,28 @@ def consistency(long, features):
         [up & down, up, down], ["mixed", "enriched in patients", "depleted in patients"], default="no")
     return wide.reset_index().sort_values(["consistently_associated", "studies_enriched", "studies_depleted"],
                                           ascending=[True, False, False])
+
+
+def alpha_diversity(X, lab, case, control, names):
+    """Richness (genera present) and Shannon diversity per study, patients vs
+    controls (Mann-Whitney). In the first CRC run, Indian CRC samples carried
+    many more genera than Indian controls (median 145 vs 115) while China
+    showed the opposite trend; a shift like that makes most significant genera
+    look "enriched in patients" and should be reported with the results."""
+    rows = []
+    P = X.div(X.sum(axis=1).replace(0, np.nan), axis=0).fillna(0)
+    shannon = -(P.where(P > 0, 1) * np.log(P.where(P > 0, 1))).sum(axis=1)
+    richness = (X > 0).sum(axis=1)
+    for s in sorted(set(lab["StudyID"])):
+        sub = lab[lab["StudyID"] == s]
+        ca, co = sub.index[sub["Disease"] == case], sub.index[sub["Disease"] == control]
+        if not len(ca) or not len(co):
+            continue
+        for metric, v in (("richness", richness), ("shannon", shannon)):
+            rows.append({"study": names.get(s, s), "StudyID": s, "metric": metric,
+                         "median_patients": float(v[ca].median()), "median_controls": float(v[co].median()),
+                         "mannwhitney_p": float(mannwhitneyu(v[ca], v[co]).pvalue)})
+    return pd.DataFrame(rows)
 
 
 # ----------------------------------------------------------------- figures --
@@ -237,10 +269,22 @@ def cell_colour(q, effect):
 
 def plot_heatmap(long, cons, label, path):
     """Genera significant in at least one study x studies, plus a column for
-    the consistency across studies (Duvallet Fig. 3a / Supplementary Fig. 14)."""
+    the consistency across studies (Duvallet Fig. 3a / Supplementary Fig. 14).
+    Every significant genus, unclassified ones included, is written to
+    signed_q_heatmap.xlsx; the figure leaves out the unclassified genera."""
     studies = list(dict.fromkeys(long["study"]))
     hits = long.loc[long["significant"], "feature"].unique()
     if not len(hits):
+        return
+    c_all = cons.set_index("feature").loc[hits]
+    table = c_all.reset_index()
+    table.insert(2, "unclassified", table["name"].str.startswith("unclassified"))
+    try:
+        table.to_excel(Path(path).with_suffix(".xlsx"), index=False)
+    except ImportError:                                    # openpyxl missing
+        table.to_csv(Path(path).with_suffix(".csv"), index=False)
+    hits = [f for f in hits if not str(c_all.loc[f, "name"]).startswith("unclassified")]
+    if not hits:
         return
     q = long.pivot(index="feature", columns="study", values="q").reindex(index=hits, columns=studies)
     eff = long.pivot(index="feature", columns="study",
@@ -267,7 +311,8 @@ def plot_heatmap(long, cons, label, path):
     ax.grid(which="minor", color="white", lw=1)
     ax.tick_params(which="minor", length=0)
     ax.axvline(len(studies) - 0.5, color="black", lw=1)
-    ax.set_title(f"{label}\nKruskal-Wallis per study, BH FDR", fontsize=9, pad=28)
+    ax.set_title(f"{label}\nKruskal-Wallis per study, BH FDR (classified genera; all genera in "
+                 f"signed_q_heatmap.xlsx)", fontsize=9, pad=28)
     legend = [Patch(color=RED, label="higher in patients, q < 0.05"),
               Patch(color=BLUE, label="higher in controls, q < 0.05"),
               Patch(color=cell_colour(0.5, 1), label="not significant (fades to grey as q -> 1)"),
@@ -355,6 +400,8 @@ def main():
         cons.to_csv(out / "consistency_across_studies.csv", index=False)
         (out / "figures").mkdir(exist_ok=True)
         plot_heatmap(long, cons, label, out / "figures" / "signed_q_heatmap.png")
+        alpha_diversity(X, lab, case, args.control, names).to_csv(out / "alpha_diversity_per_study.csv",
+                                                                  index=False)
         all_summaries.append(summary.assign(input=label))
         overall.append({"input": label, "samples": len(lab), "genera": X.shape[1],
                         "studies_tested": int(summary["tested"].sum()),

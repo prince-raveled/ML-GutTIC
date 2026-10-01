@@ -2,6 +2,10 @@
 
 This pipeline carries out the 10 design steps described in `../ML-GutTIC_Methodology_10_steps.docx`, one condition at a time.
 
+**Corrections of 2026-10-01:** see `CHANGES.md` for every problem found in the first CRC run, why it mattered and what changed. Re-run all three scripts.
+
+Requirements: Python with numpy, pandas, scipy, scikit-learn, xgboost, shap, matplotlib and **openpyxl** (Excel tables); R with MMUPHin and vegan.
+
 ## Files
 
 | File | Role |
@@ -46,9 +50,9 @@ Useful options:
 - SHAP runs on mixed CV, both LOSO tests and the within-cohort tests. The 9D checks use only mixed CV and LOSO; within-cohort SHAP adds importance rows and beeswarm plots. Use `--no-within-shap` to skip the within-cohort part.
 - `--jobs N`: number of parallel workers. The default is all cores.
 - An interrupted run resumes from `<out>/<COND>_RUN/results/_cache`. Use `--fresh` to start again.
-- If SHAP is switched on after a block was cached without it, that block is tuned and fitted again from scratch, with the full grid search.
+- A cached block is reused only if it was made with the same data, test, grid, seeds, class weights, SHAP settings and code version (its stored signature); otherwise it is fitted again.
 
-**Class imbalance (Step 6)** is checked automatically. If the larger group is more than 2× the smaller one, balanced class weights are used for every model except KNN, which cannot take weights. The decision is written to `run_log.txt` and `run_info.json`.
+**Class imbalance (Step 6)** is checked automatically for every test, on the people that test trains on. If the larger group is more than 2× the smaller one, balanced class weights are used for every model except KNN, which cannot take weights. The decision is written to `<input>/class_balance_per_test.csv`.
 
 ## Folder layout
 
@@ -73,13 +77,15 @@ A `--quick` test run goes to `<COND>_RUN_quick/` instead.
   - `all_metrics_summary.csv`: every input × test × model.
   - `run_log.txt`, `run_info.json`: the log, and the settings and package versions.
 - **Per input folder** (`1_uncorrected/`, `2_MMUPHin_Disease/`, `3_MMUPHin_study_only/`, `4_MMUPHin_Disease_from_1/`, `1_presence_absence/`):
-  - `metrics_summary.csv`: mean ± SD over seeds, 95% bootstrap CI and per-round AUROC.
+  - `metrics_summary.csv`: mean ± SD over seeds, 95% bootstrap CI of that mean and per-round AUROC. An undefined MCC (everyone called one class) counts as 0; `MCC_set_to_0_seeds` and `undefined_metrics` say how often.
   - `metrics_per_seed.csv`, `auroc_per_round.csv`.
-  - `chosen_settings.csv`, `chosen_settings_summary.csv`: the tuned settings, including which scaler was picked and how often.
+  - `chosen_settings.csv`, `chosen_settings_summary.csv`: the tuned settings, including which scaler was picked and how often, class weights, convergence, and for linear models the number of genera with a non-zero coefficient.
+  - `class_balance_per_test.csv`: imbalance ratio and class-weight decision per test.
   - `friedman.csv`, `finner_pairs.csv`, `model_ranks.csv`, `best_model_selected_and_confirmed.csv`.
-  - `shap_importance.csv`, `key_genera.csv`: the Step 9 results and the 9D labels.
+  - `shap_importance.csv`, `key_genera.csv`: the Step 9 results and the 9D labels (check 4 counts only models whose LOSO AUROC CI is above 0.5).
+  - `figures/shap_rank_heatmap.xlsx`: every genus in the heatmap table, unclassified ones included (the figure shows classified genera only).
   - `permanova.csv`.
-  - `figures/`: ROC and precision–recall curves, critical-difference diagrams, SHAP beeswarms and the SHAP rank heatmap.
+  - `figures/`: ROC and precision–recall curves, critical-difference diagrams, **model-comparison plots** (`model_auroc_<test>.png`: AUROC of all models with 95% CI, best model highlighted; `model_auroc_all_tests.png`), SHAP beeswarms (colour = relative abundance) and the SHAP rank heatmap.
 - **`input_comparison/`** (Step 10B): #2, #3 and #4 each against #1, plus #4 against #3 (the Disease covariate alone). Contains AUROC differences, the Wilcoxon test across models, overlap of supported genera, and figures.
 
 ## Statistics branch (`guttic_stats.py`) and check 5 (`check5.py`)
@@ -102,7 +108,8 @@ python guttic_stats.py --condition CRC --inputs-dir ../CRC_inputs --out ../resul
   - `kruskal_wallis_per_study.csv`
   - `per_study_summary.csv` (including the percentage of significant genera enriched in patients)
   - `consistency_across_studies.csv`
-  - `figures/signed_q_heatmap.png`: genera significant in at least one study; red = higher in patients, blue = higher in controls, faded = not significant, white = not present; a last column marks genera consistent across studies (Duvallet Fig. 3a)
+  - `figures/signed_q_heatmap.png`: classified genera significant in at least one study; red = higher in patients, blue = higher in controls, faded = not significant, white = not present; a last column marks genera consistent across studies (Duvallet Fig. 3a). Every significant genus, unclassified included, is in `signed_q_heatmap.xlsx`.
+  - `alpha_diversity_per_study.csv`: richness and Shannon diversity, patients vs controls, per study (Mann–Whitney).
   - plus, for all inputs together, `figures/per_study_summary.png`: significant genera per study and the percentage enriched in patients (Duvallet Fig. 2b)
 - Rerunning overwrites the same files; the tables come out identical because the tests involve no randomness.
 

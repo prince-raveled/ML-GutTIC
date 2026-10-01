@@ -18,19 +18,24 @@ One run analyses one condition (e.g. CRC). For every input table it applies:
                       ridge, LASSO, elastic net, SVM (RBF), KNN, MLP
   5  Tuning           nested grid search (inner stratified 5-fold, AUROC);
                       the scaler is part of the grid for the six CLR models
-  6  Class balance    automatic: balanced class weights only if the
-                      imbalance ratio (larger / smaller class) is above 2
+  6  Class balance    automatic, per test: balanced class weights only if the
+                      imbalance ratio (larger / smaller class) of the people
+                      that test trains on is above 2
   7  Scoring          AUROC, AUPRC, TP/FP/TN/FN, sensitivity, specificity,
                       precision, NPV, F1, balanced accuracy, MCC (+unitMCC),
-                      Cohen's kappa; cut-off 0.5; all predictions of a seed
-                      scored at once; mean +/- SD over the 5 seeds; 95%
-                      bootstrap CI (primary seed); per-round AUROC as supplement
+                      Cohen's kappa; cut-off 0.5 on the probability (SVM is
+                      Platt-calibrated); all predictions of a seed scored at
+                      once; mean +/- SD over the 5 seeds; 95% bootstrap CI of
+                      that 5-seed mean; per-round AUROC as supplement;
+                      model-comparison plot (all models, every test)
   8  Comparison       ranks, Friedman + Finner post hoc, critical-difference
                       diagram; best model chosen within one cohort and
                       confirmed on the other(s)
-  9  Key genera       SHAP (Tree / Linear / Permutation explainer) on test
-                      samples with training background; top 20, direction,
-                      stability, agreement, cross-cohort check; 9D labels
+  9  Key genera       SHAP (Tree / Linear / Permutation explainer, 10
+                      permutations) on test samples with training background;
+                      top 20, direction (on raw abundance), stability,
+                      agreement, cross-cohort check (only models that work in
+                      LOSO count); 9D labels; rank heatmap (+ Excel table)
   10 Checks           PERMANOVA per input; input comparison (#2, #3 and #4 each
                       vs #1, and #4 vs #3); presence/absence input on #1
 
@@ -54,6 +59,7 @@ Usage:
 """
 import argparse
 import glob
+import hashlib
 import json
 import logging
 import math
@@ -77,6 +83,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 from scipy.stats import friedmanchisquare, norm, spearmanr, wilcoxon  # noqa: E402
+from sklearn.calibration import CalibratedClassifierCV  # noqa: E402
 from sklearn.ensemble import (ExtraTreesClassifier, HistGradientBoostingClassifier,  # noqa: E402
                               RandomForestClassifier)
 from sklearn.exceptions import ConvergenceWarning  # noqa: E402
@@ -97,6 +104,7 @@ from guttic_steps import CLR, DropAllZero  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 LOG = logging.getLogger("guttic")
+R_VERSIONS = {}                          # R / MMUPHin / vegan versions, filled when R scripts run
 
 # ------------------------------------------------------------------ design ---
 SEEDS = [12345, 1, 7, 2024, 99]          # Step 2 (12345 = Duvallet's default seed)
@@ -112,6 +120,9 @@ CHECK2_SEEDS = 4                         # Step 9D: top 20 in >= 4 of 5 seeds
 CHECK34_FRACTION = 0.5                   # Step 9D: >= half of the passing models
 CHECK3_TYPES = 2                         # Step 9D: >= 2 model types
 PERM_BACKGROUND = 100                    # Step 9B: background samples for Permutation SHAP
+PERM_PERMUTATIONS = 10                   # Step 9B: permutations per person (SHAP's own default)
+CHECK4_LOSO_MUST_WORK = True             # Step 9D check 4: count a model only if its LOSO AUROC CI > 0.5
+CODE_VERSION = "2026-10-01"              # part of the cache signature: bump to force refits
 
 MODELS = ["rf", "et", "xgb", "hgb", "ridge", "lasso", "enet", "svm", "knn", "mlp"]
 MODEL_NAMES = {"rf": "Random forest", "et": "Extra trees", "xgb": "XGBoost",
@@ -127,19 +138,29 @@ LINEAR = {"ridge", "lasso", "enet"}
 # counts raised to 300/500/1000 (Duvallet, Lee: 1000; within Sun's 100-1000);
 # HistGradientBoosting and extra trees borrow the nearest Garach Velez grid;
 # elastic-net L1 mix and MLP grid points are ours (MLP ranges from Sun 2025).
-C_GRID = [float(c) for c in np.logspace(-4, 4, 20)]
+# Extensions (first CRC run, 2026-09): options were added wherever the tuned
+# value sat on the edge of the grid in most rounds, so the search could go
+# further in that direction - C down to 1e-6 (ridge picked 1e-4 in 29/375
+# rounds), 100 XGBoost trees and depth 2 (300 trees in 365/375), HGB
+# min_samples_leaf 5/10 and 100 iterations (its default leaf minimum of 20 made
+# every depth identical on small training sets), KNN k up to 31 (k=21 was the
+# most common pick). Every original grid value is kept.
+C_GRID = [1e-6, 1e-5] + [float(c) for c in np.logspace(-4, 4, 20)]
 GRIDS = {
     "rf": {"model__n_estimators": [300, 500, 1000], "model__max_features": ["sqrt", "log2"],
            "model__max_depth": [None, 3, 5, 7, 8]},
     "et": {"model__n_estimators": [300, 500, 1000], "model__max_features": ["sqrt", "log2"],
            "model__max_depth": [None, 3, 5, 7, 8]},
-    "xgb": {"model__max_depth": [3, 5, 7, 8], "model__n_estimators": [300, 500, 800]},
-    "hgb": {"model__max_depth": [3, 5, 7, 8], "model__max_iter": [300, 500, 800]},
+    "xgb": {"model__max_depth": [2, 3, 5, 7, 8], "model__n_estimators": [100, 300, 500, 800]},
+    "hgb": {"model__max_depth": [3, 5, 7, 8], "model__max_iter": [100, 300, 500, 800],
+            "model__min_samples_leaf": [5, 10, 20]},
     "ridge": {"model__C": C_GRID},
     "lasso": {"model__C": C_GRID},
     "enet": {"model__C": C_GRID, "model__l1_ratio": [0.1, 0.5, 0.9]},
-    "svm": {"model__C": [0.001, 0.1, 1, 10, 100, 1000], "model__gamma": ["scale", "auto"]},
-    "knn": {"model__n_neighbors": list(range(7, 22, 2)), "model__weights": ["uniform", "distance"]},
+    # SVM is wrapped in CalibratedClassifierCV (see build_model), hence "estimator__"
+    "svm": {"model__estimator__C": [0.001, 0.1, 1, 10, 100, 1000],
+            "model__estimator__gamma": ["scale", "auto"]},
+    "knn": {"model__n_neighbors": list(range(7, 32, 2)), "model__weights": ["uniform", "distance"]},
     "mlp": {"model__hidden_layer_sizes": [(32,), (64,), (32, 32), (64, 32)],
             "model__alpha": [1e-5, 1e-3, 1e-1], "model__learning_rate_init": [1e-4, 1e-3, 1e-2]},
 }
@@ -147,10 +168,10 @@ QUICK_GRIDS = {
     "rf": {"model__n_estimators": [100], "model__max_depth": [None, 5]},
     "et": {"model__n_estimators": [100], "model__max_depth": [None, 5]},
     "xgb": {"model__max_depth": [3], "model__n_estimators": [100]},
-    "hgb": {"model__max_depth": [3], "model__max_iter": [100]},
+    "hgb": {"model__max_depth": [3], "model__max_iter": [100], "model__min_samples_leaf": [5, 20]},
     "ridge": {"model__C": [0.1, 10]}, "lasso": {"model__C": [0.1, 10]},
     "enet": {"model__C": [0.1, 10], "model__l1_ratio": [0.5]},
-    "svm": {"model__C": [1, 10]}, "knn": {"model__n_neighbors": [7, 11]},
+    "svm": {"model__estimator__C": [1, 10]}, "knn": {"model__n_neighbors": [7, 11]},
     "mlp": {"model__hidden_layer_sizes": [(32,)], "model__alpha": [1e-3]},
 }
 
@@ -290,8 +311,15 @@ def display_name(feature):
 
 
 def genus_key(name):
-    """Genus used to match features between inputs with different naming."""
-    return None if name.startswith("unclassified") else name
+    """Name used to match features between inputs. Unclassified genera are kept
+    (they used to be dropped, which under-counted the supported genera of an
+    input); #1, #3 and #4 share the same features and display names, and #2
+    has no unclassified genera, so the readable name matches correctly."""
+    return name
+
+
+def is_unclassified(name):
+    return str(name).startswith("unclassified")
 
 
 @dataclass
@@ -384,6 +412,8 @@ def build_from_input1(path1, meta, target, covariate=None):
         if run.returncode != 0:
             LOG.info(f"  MMUPHin failed for {name}: {run.stderr[-800:]}")
             return None
+        if run.stdout.strip():                         # "MMUPHin x.y.z | R version ..."
+            R_VERSIONS["make_batchnormal.R"] = run.stdout.strip().splitlines()[-1]
         adj = pd.read_csv(t_out, sep="\t", index_col=0)
     what = f"covariates = {covariate}" if covariate else "no covariates"
     with open(target, "w", encoding="utf-8", newline="") as fh:
@@ -462,7 +492,15 @@ def build_model(key, seed):
     if key == "enet":
         return LogisticRegression(l1_ratio=0.5, solver="saga", max_iter=5000, random_state=seed)
     if key == "svm":
-        return SVC(kernel="rbf", random_state=seed)
+        # SVC gives no probabilities, and its raw decision values are on a
+        # different scale in every fold, so pooling them across folds (Step 7C)
+        # distorted the AUROC (e.g. a C=0.001 fold scored every person ~-1.0).
+        # Platt scaling inside the training data turns them into calibrated
+        # probabilities, so SVM is scored like the other models: probability
+        # of CRC, cut-off 0.5.
+        return CalibratedClassifierCV(SVC(kernel="rbf", random_state=seed), method="sigmoid",
+                                      cv=StratifiedKFold(N_INNER, shuffle=True, random_state=seed),
+                                      ensemble=False)
     if key == "knn":
         return KNeighborsClassifier()
     if key == "mlp":
@@ -484,10 +522,9 @@ def build_pipeline(key, seed, kind, quick):
 
 
 def positive_score(pipe, X):
-    """Probability of the case class; SVM uses its decision value (Step 7B)."""
-    if hasattr(pipe, "predict_proba"):
-        return pipe.predict_proba(X)[:, 1]
-    return pipe.decision_function(X)
+    """Probability of the case class for every model (Step 7B); SVM is
+    calibrated, so it has one too."""
+    return pipe.predict_proba(X)[:, 1]
 
 
 def describe_params(params):
@@ -495,7 +532,7 @@ def describe_params(params):
     tree depth) and integers are counted and shown correctly."""
     out = {}
     for k, v in params.items():
-        k = k.replace("model__", "")
+        k = k.replace("model__estimator__", "").replace("model__", "")
         if k == "scale":
             v = type(v).__name__.replace("StandardScaler", "z-score").replace("MinMaxScaler", "min-max")
         out[k] = str(v)
@@ -508,12 +545,18 @@ def compute_shap(pipe, key, X_train, X_test, seed):
     Tree models: TreeExplainer (tree-path-dependent, i.e. the training data's
     own cover). Linear models: LinearExplainer with the training samples as
     background. SVM/KNN/MLP: Permutation explainer, background = up to 100
-    training samples. Values are on the scale the model sees: relative
-    abundance for trees, CLR + scaler for the others."""
+    training samples, PERM_PERMUTATIONS permutations per person (it used to
+    be one, which made single values noisy).
+    SHAP values are on the scale the model sees (relative abundance for trees,
+    CLR + scaler for the others). The stored "values", used for the direction
+    test and the beeswarm colours, are now the raw relative abundances, the
+    same scale in every fold; they used to be the transformed values, which
+    mixed z-score and min-max folds."""
     import shap
     kept = pipe.named_steps["drop"].keep_
     pre = pipe[:-1]
     Xtr, Xte = pre.transform(X_train), pre.transform(X_test)
+    raw_te = np.asarray(X_test, dtype=float)[:, kept]
     model = pipe.named_steps["model"]
     if key in TREE:
         sv = shap.TreeExplainer(model).shap_values(Xte)
@@ -527,10 +570,11 @@ def compute_shap(pipe, key, X_train, X_test, seed):
     else:
         rng = np.random.default_rng(seed)
         bg = Xtr[rng.choice(len(Xtr), min(PERM_BACKGROUND, len(Xtr)), replace=False)]
-        f = model.decision_function if key == "svm" else (lambda Z: model.predict_proba(Z)[:, 1])
-        explainer = shap.PermutationExplainer(f, shap.maskers.Independent(bg), seed=seed)
-        sv = explainer(Xte, max_evals=2 * Xte.shape[1] + 1, silent=True).values
-    return {"kept": kept, "shap": np.asarray(sv, dtype=np.float32), "values": np.asarray(Xte, dtype=np.float32)}
+        def f(Z):
+            return model.predict_proba(Z)[:, 1]
+        explainer = shap.PermutationExplainer(f, shap.maskers.Independent(bg, max_samples=len(bg)), seed=seed)
+        sv = explainer(Xte, max_evals=PERM_PERMUTATIONS * (2 * Xte.shape[1] + 1), silent=True).values
+    return {"kept": kept, "shap": np.asarray(sv, dtype=np.float32), "values": np.asarray(raw_te, dtype=np.float32)}
 
 
 # ============================================= outer loop (Steps 2, 5, 9) ===
@@ -539,12 +583,18 @@ def run_block(ds, key, test, seeds, args, balance, cache_dir, want_shap):
     run resumes where it stopped. A cached block without SHAP is tuned and
     fitted again from scratch when SHAP is wanted."""
     cache = cache_dir / f"{ds.key}__{key}__{slug(test.name)}.pkl"
+    signature = block_signature(ds, key, test, seeds, args, balance, want_shap)
     if cache.exists() and not args.fresh:
         with open(cache, "rb") as fh:
             result = pickle.load(fh)
-        if result["shap"] or not want_shap:                # refit if SHAP is now wanted
+        # reuse only a block made with exactly the same data, grid, seeds and
+        # code version (the old cache key ignored all of these, so a changed
+        # grid or a rebuilt input silently reused old results)
+        if result.get("signature") == signature:
             result["from_cache"] = True
             return result
+        LOG.info(f"  {ds.label} | {test.name} | {MODEL_NAMES[key]}: cached block made with other "
+                 f"settings, fitting again")
     t0 = time.time()
     preds, settings, shap_parts = [], [], []
     for seed in seeds:
@@ -555,28 +605,63 @@ def run_block(ds, key, test, seeds, args, balance, cache_dir, want_shap):
                 fit_params["model__sample_weight"] = compute_sample_weight("balanced", ds.y[tr])
             search = GridSearchCV(pipe, grid, scoring="roc_auc", refit=True, n_jobs=args.jobs,
                                   cv=StratifiedKFold(N_INNER, shuffle=True, random_state=seed))
-            with warnings.catch_warnings():
-                warnings.simplefilter("ignore", ConvergenceWarning)
-                warnings.simplefilter("ignore", UserWarning)
+            # convergence warnings of the final (refitted) model are recorded
+            # per round instead of being hidden; other warnings are shown
+            with warnings.catch_warnings(record=True) as caught:
+                warnings.simplefilter("always", ConvergenceWarning)
                 search.fit(ds.X[tr], ds.y[tr], **fit_params)
+            not_converged = any(issubclass(w.category, ConvergenceWarning) for w in caught)
+            for w in caught:
+                if not issubclass(w.category, ConvergenceWarning):
+                    warnings.warn_explicit(w.message, w.category, w.filename, w.lineno)
             best = search.best_estimator_
             score = positive_score(best, ds.X[te])
             pred = best.predict(ds.X[te]).astype(int)
             for i, s, p in zip(te, score, pred):
                 preds.append((seed, fold, ds.samples[i], ds.study[i], int(ds.y[i]), float(s), int(p)))
-            settings.append({"seed": seed, "fold": fold, "inner_AUROC": search.best_score_,
-                             "n_features_used": int(best.named_steps["drop"].keep_.sum()),
-                             **describe_params(search.best_params_)})
+            row = {"seed": seed, "fold": fold, "inner_AUROC": search.best_score_,
+                   "n_features_used": int(best.named_steps["drop"].keep_.sum()),
+                   "class_weights": bool(balance and key != "knn"),
+                   "refit_not_converged": not_converged}
+            if key in LINEAR:                              # how many genera the model really uses
+                row["n_genera_nonzero_coef"] = int((best.named_steps["model"].coef_ != 0).sum())
+            settings.append({**row, **describe_params(search.best_params_)})
             if want_shap:
                 part = compute_shap(best, key, ds.X[tr], ds.X[te], seed)
                 part.update(seed=seed, fold=fold, test_index=te)
                 shap_parts.append(part)
     result = {"predictions": pd.DataFrame(preds, columns=["seed", "fold", "sample", "study", "y",
                                                           "score", "pred"]),
-              "settings": pd.DataFrame(settings), "shap": shap_parts, "seconds": time.time() - t0}
+              "settings": pd.DataFrame(settings), "shap": shap_parts, "seconds": time.time() - t0,
+              "signature": signature}
     with open(cache, "wb") as fh:
         pickle.dump(result, fh)
     return result
+
+
+def block_signature(ds, key, test, seeds, args, balance, want_shap):
+    """Everything a cached block depends on: data, test, grid, seeds, class
+    weights, SHAP settings and the code version."""
+    h = hashlib.sha256()
+    h.update(np.ascontiguousarray(ds.X).tobytes())
+    h.update(np.asarray(ds.y).tobytes())
+    h.update("|".join(map(str, ds.study)).encode())
+    grid = (QUICK_GRIDS if args.quick else GRIDS)[key]
+    parts = [CODE_VERSION, ds.kind, key, test.name, repr(sorted((k, repr(v)) for k, v in grid.items())),
+             repr(list(seeds)), str(N_OUTER), str(N_INNER), str(bool(balance)), str(bool(want_shap)),
+             str(PERM_PERMUTATIONS), str(PERM_BACKGROUND)]
+    h.update("||".join(parts).encode())
+    return h.hexdigest()
+
+
+def test_imbalance(test, y):
+    """Step 6, per test: imbalance ratio (larger / smaller class) of the people
+    this test trains on (the whole subset for CV tests, the training cohorts
+    for LOSO / study-to-study). It used to be computed once on the pooled data,
+    so a strongly imbalanced single cohort was never weighted."""
+    pool = test.subset if test.cv else test.train
+    n1, n0 = int((y[pool] == 1).sum()), int((y[pool] == 0).sum())
+    return max(n1, n0) / max(1, min(n1, n0))
 
 
 # ================================================================ Step 7 ===
@@ -590,7 +675,12 @@ def classification_metrics(y, score, pred):
 
     sens, spec = div(tp, tp + fn), div(tn, tn + fp)
     den = math.sqrt(float((tp + fp) * (tp + fn) * (tn + fp) * (tn + fn)))
-    mcc = (tp * tn - fp * fn) / den if den else float("nan")
+    # A model that calls everyone one class has an undefined MCC (0 / 0). It
+    # used to be NaN, and the mean over seeds then silently skipped those
+    # seeds, inflating MCC for the worst models. Following scikit-learn's
+    # matthews_corrcoef, it is now 0 ("no better than chance"), and the seed is
+    # counted in MCC_set_to_0.
+    mcc = (tp * tn - fp * fn) / den if den else 0.0
     n = tp + tn + fp + fn
     po, pe = (tp + tn) / n, ((tp + fp) * (tp + fn) + (tn + fn) * (tn + fp)) / n ** 2
     return {"AUROC": roc_auc_score(y, score) if two else float("nan"),
@@ -599,19 +689,28 @@ def classification_metrics(y, score, pred):
             "sensitivity": sens, "specificity": spec, "precision": div(tp, tp + fp),
             "NPV": div(tn, tn + fn), "F1": div(2 * tp, 2 * tp + fp + fn),
             "balanced_accuracy": (sens + spec) / 2, "MCC": mcc, "unitMCC": (mcc + 1) / 2,
+            "MCC_set_to_0": int(not den),
             "kappa": (po - pe) / (1 - pe) if pe < 1 else float("nan")}
 
 
-def bootstrap_ci(y, score, n_boot, seed):
-    """95% CI for AUROC and AUPRC, resampling each class separately."""
-    y, score = np.asarray(y), np.asarray(score)
+def bootstrap_ci(predictions, n_boot, seed):
+    """95% CI for the 5-seed mean AUROC and AUPRC (Step 7D).
+    People are resampled (each class separately); in each resample the AUROC
+    of every seed is computed on the same people and the seeds are averaged,
+    so the CI belongs to the same number as the reported mean. It used to be
+    computed from seed 12345 alone, so the 5-seed mean could fall outside it
+    (it did for SVM in two tests)."""
+    wide = predictions.pivot_table(index="sample", columns="seed", values="score", aggfunc="first")
+    y = predictions.groupby("sample")["y"].first().reindex(wide.index).to_numpy()
+    S = wide.to_numpy()
     pos, neg = np.where(y == 1)[0], np.where(y == 0)[0]
     rng = np.random.default_rng(seed)
     au, ap = [], []
     for _ in range(n_boot):
         idx = np.r_[rng.choice(pos, len(pos)), rng.choice(neg, len(neg))]
-        au.append(roc_auc_score(y[idx], score[idx]))
-        ap.append(average_precision_score(y[idx], score[idx]))
+        yy = y[idx]
+        au.append(np.mean([roc_auc_score(yy, S[idx, j]) for j in range(S.shape[1])]))
+        ap.append(np.mean([average_precision_score(yy, S[idx, j]) for j in range(S.shape[1])]))
     return (np.percentile(au, 2.5), np.percentile(au, 97.5),
             np.percentile(ap, 2.5), np.percentile(ap, 97.5))
 
@@ -619,7 +718,7 @@ def bootstrap_ci(y, score, n_boot, seed):
 def score_blocks(ds, blocks, n_boot):
     """Per seed: all predictions of that seed scored at once (Step 7C main);
     per round: AUROC of each round (supplement). Summary: mean +/- SD over
-    seeds plus bootstrap CI on the primary seed (Step 7D)."""
+    seeds plus a bootstrap CI of that 5-seed mean (Step 7D)."""
     per_seed, per_round, summary = [], [], []
     for (key, tname), res in blocks.items():
         p = res["predictions"]
@@ -638,16 +737,16 @@ def score_blocks(ds, blocks, n_boot):
         for m in METRICS:
             row[f"{m}_mean"] = g[m].mean()
             row[f"{m}_sd"] = sd(g[m])
-        primary = blocks[(key, tname)]["predictions"]
-        primary = primary[primary["seed"] == (PRIMARY_SEED if PRIMARY_SEED in primary["seed"].values
-                                              else primary["seed"].iloc[0])]
-        lo, hi, plo, phi = bootstrap_ci(primary["y"], primary["score"], n_boot, PRIMARY_SEED)
+        lo, hi, plo, phi = bootstrap_ci(blocks[(key, tname)]["predictions"], n_boot, PRIMARY_SEED)
         row.update(AUROC_CI_low=lo, AUROC_CI_high=hi, AUPRC_CI_low=plo, AUPRC_CI_high=phi)
         r = per_round[(per_round["test"] == tname) & (per_round["model"] == key)] if len(per_round) else []
         if len(r):
             by_seed = r.groupby("seed")["AUROC"].mean()
             row["per_round_AUROC_mean"], row["per_round_AUROC_sd"] = by_seed.mean(), sd(by_seed)
-        undefined = [m for m in METRICS if g[m].isna().any()]
+        row["MCC_set_to_0_seeds"] = int(g["MCC_set_to_0"].sum())
+        # metrics still undefined in some seeds (e.g. precision when nobody is
+        # called CRC): their mean uses only the defined seeds, so say how many
+        undefined = [f"{m} ({int(g[m].notna().sum())}/{len(g)} seeds)" for m in METRICS if g[m].isna().any()]
         row["undefined_metrics"] = ", ".join(undefined)
         summary.append(row)
     return per_seed, per_round, pd.DataFrame(summary)
@@ -786,8 +885,8 @@ def shap_tables(ds, blocks, summary, out_dir):
         S, V = np.vstack(shap_all), np.vstack(vals_all)
         seed_imp = {s: np.abs(np.vstack(v)).mean(axis=0) for s, v in per_seed_imp.items()}
         overall = np.mean(list(seed_imp.values()), axis=0)
-        top_by_seed = {s: set(np.argsort(-imp)[:TOP_K]) for s, imp in seed_imp.items()}
-        top_all = set(np.argsort(-overall)[:TOP_K])
+        top_by_seed = {s: top_k(imp) for s, imp in seed_imp.items()}
+        top_all = top_k(overall)
         for f in range(nfeat):
             ok = ~np.isnan(V[:, f])
             rho = spearmanr(V[ok, f], S[ok, f]).statistic if ok.sum() > 2 and np.ptp(V[ok, f]) > 0 \
@@ -807,9 +906,17 @@ def shap_tables(ds, blocks, summary, out_dir):
     imp = pd.DataFrame(imp_rows)
     if imp.empty:
         return imp, pd.DataFrame()
-    top_rows = imp[imp["in_top20"]].sort_values(["test", "model", "rank"])
     plot_heatmap(ds, imp, out_dir / "shap_rank_heatmap.png")
     return imp, key_genera(ds, imp, summary)
+
+
+def top_k(importance, k=TOP_K):
+    """The k most important genera, counting only genera the model actually
+    used (importance > 0). Before, a sparse model (e.g. LASSO keeping < 20
+    genera) had its top 20 filled up with zero-importance genera in index
+    order."""
+    order = np.argsort(-importance, kind="stable")
+    return {int(i) for i in order[:k] if importance[i] > 0}
 
 
 def key_genera(ds, imp, summary):
@@ -818,24 +925,33 @@ def key_genera(ds, imp, summary):
     for at least one passing model. Check 3: that stable top-20 status in >=
     half of the passing models, spanning >= 2 model types. Check 4: in the top
     20 of every LOSO model with one consistent direction, for >= half of the
-    passing models. Check 5 (statistics branch) is pending."""
+    passing models; with CHECK4_LOSO_MUST_WORK a model counts only if its
+    AUROC CI is above 0.5 in every LOSO test (check 1, "the model predicts
+    better than chance", applied to the cross-cohort tests too - before, a
+    model at AUROC 0.37 across cohorts could still count). Check 5 (statistics
+    branch) is pending."""
     mixed = summary[summary["test"] == "mixed CV"]
     passing = sorted(mixed.loc[mixed["AUROC_CI_low"] > 0.5, "model"])
     m_imp = imp[imp["test"] == "mixed CV"]
     n_seeds = int(m_imp["seeds"].max()) if len(m_imp) else 1
     need_seeds = min(CHECK2_SEEDS, n_seeds)
     loso_tests = sorted(t for t in imp["test"].unique() if t.startswith("LOSO"))
+    loso_sum = summary[summary["test"].isin(loso_tests)]
+    loso_ok = {m for m in passing
+               if len(loso_sum[loso_sum["model"] == m]) == len(loso_tests)
+               and (loso_sum.loc[loso_sum["model"] == m, "AUROC_CI_low"] > 0.5).all()}
     need = max(1, math.ceil(CHECK34_FRACTION * len(passing))) if passing else 1
     rows = []
     for f, g in m_imp.groupby("feature", sort=False):
         stable = sorted(g.loc[(g["model"].isin(passing)) & (g["seeds_in_top20"] >= need_seeds), "model"])
         types = sorted({MODEL_TYPE[m] for m in stable})
-        cross = []
+        cross_any = []
         for mdl in passing:
             lg = imp[(imp["feature"] == f) & (imp["model"] == mdl) & (imp["test"].isin(loso_tests))]
             if loso_tests and len(lg) == len(loso_tests) and lg["in_top20"].all() \
                     and lg["direction"].nunique() == 1 and lg["direction"].iloc[0]:
-                cross.append(mdl)
+                cross_any.append(mdl)
+        cross = [m for m in cross_any if m in loso_ok] if CHECK4_LOSO_MUST_WORK else cross_any
         c1 = len(passing) > 0
         c2 = len(stable) >= 1
         c3 = len(stable) >= need and len(types) >= CHECK3_TYPES
@@ -855,7 +971,10 @@ def key_genera(ds, imp, summary):
         rows.append({"input": ds.label, "feature": f, "name": g["name"].iloc[0], "direction": direction,
                      "check1_passing_models": len(passing), "check2_stable_models": len(stable),
                      "stable_models": ", ".join(stable), "model_types": ", ".join(types),
-                     "check3": c3, "check4_models_consistent_across_cohorts": len(cross),
+                     "check3": c3, "check4_models_needed": need,
+                     "check4_models_working_in_LOSO": ", ".join(sorted(loso_ok)),
+                     "check4_models_consistent_any": len(cross_any),
+                     "check4_models_consistent_across_cohorts": len(cross),
                      "check4": c4, "check5_statistics": "pending", "label": label})
     order = {"supported (pending statistics)": 0, "cohort-specific": 1, "model-specific": 2, "not supported": 3}
     out = pd.DataFrame(rows)
@@ -889,11 +1008,36 @@ def plot_beeswarm(ds, key, tname, res, path):
 
 
 def plot_heatmap(ds, imp, path):
+    """SHAP rank heatmap, mixed CV. Every genus in the top 20 of at least one
+    model - unclassified ones included - goes to shap_rank_heatmap.xlsx (ranks,
+    directions, importance); the figure shows only classified genera in the
+    top 20 of >= 2 models (unclassified genera are left out of the plot only)."""
     m = imp[imp["test"] == "mixed CV"]
     if m.empty:
         return
     counts = m[m["in_top20"]].groupby("name")["model"].nunique().sort_values(ascending=False)
-    names = list(counts[counts >= 2].index[:40]) or list(counts.index[:40])
+    cols = [k for k in MODELS if k in set(m["model"])]
+    table = pd.DataFrame(index=pd.Index(counts.index, name="genus"))
+    table["unclassified"] = [is_unclassified(n) for n in table.index]
+    table["models_in_top20"] = counts
+    table["feature"] = m.drop_duplicates("name").set_index("name")["feature"].reindex(table.index)
+    sheets = {}
+    for value, sheet in (("rank", "SHAP rank"), ("direction", "direction"), ("importance", "mean abs SHAP")):
+        w = m[m["name"].isin(table.index)].pivot_table(index="name", columns="model", values=value,
+                                                       aggfunc="first").reindex(index=table.index, columns=cols)
+        w.columns = [MODEL_NAMES[k] for k in w.columns]
+        sheets[sheet] = table.join(w)
+    try:
+        with pd.ExcelWriter(path.with_suffix(".xlsx")) as xl:
+            for sheet, df in sheets.items():
+                df.to_excel(xl, sheet_name=sheet)
+    except ImportError:                                    # openpyxl missing: still keep the table
+        sheets["SHAP rank"].to_csv(path.with_suffix(".csv"))
+        LOG.info("  openpyxl not installed: heatmap table written as CSV instead of Excel")
+    plot_counts = counts[[not is_unclassified(n) for n in counts.index]]
+    names = list(plot_counts[plot_counts >= 2].index[:40]) or list(plot_counts.index[:40])
+    if not names:
+        return
     wide = m[m["name"].isin(names)].pivot_table(index="name", columns="model", values="rank")
     wide = wide.reindex(index=names, columns=[k for k in MODELS if k in wide.columns])
     fig, ax = plt.subplots(figsize=(1.0 + 0.7 * wide.shape[1], 1.5 + 0.28 * len(names)))
@@ -907,9 +1051,69 @@ def plot_heatmap(ds, imp, path):
             if v == v and v <= TOP_K:
                 ax.text(j, i, int(v), ha="center", va="center", fontsize=6, color="w")
     fig.colorbar(im, ax=ax, label="SHAP rank (1 = most important; capped at 50)")
-    ax.set_title(f"{ds.label} - mixed CV: genera in the top 20 of >= 2 models", fontsize=9)
+    ax.set_title(f"{ds.label} - mixed CV: classified genera in the top 20 of >= 2 models\n"
+                 f"(all genera incl. unclassified: shap_rank_heatmap.xlsx)", fontsize=9)
     fig.tight_layout()
     fig.savefig(path, dpi=200)
+    plt.close(fig)
+
+
+TEST_AXIS = {"mixed CV": "mixed CV (India + China together)",
+             "within": "within-cohort CV", "loso": "leave-one-study-out"}
+
+
+def plot_model_auroc(ds, summary, tests, out_dir):
+    """One figure per test: the AUROC of all models, models on the y axis (best
+    at the top), x = AUROC. Dot = mean of the 5 seeds, line = 95% bootstrap CI
+    of that mean, value printed on the right; the best model (highest mean) is
+    highlighted. Also a combined figure with every test side by side.
+    Files: figures/model_auroc_<test>.png and model_auroc_all_tests.png."""
+    best_c, other_c, ink = "#c2410c", "#4b5563", "#1f2937"
+    names = [t.name for t in tests if t.name in set(summary["test"])]
+    if not names:
+        return
+
+    def draw(ax, tname, labels=True):
+        s = summary[summary["test"] == tname].sort_values("AUROC_mean").reset_index(drop=True)
+        y = np.arange(len(s))
+        best = len(s) - 1
+        for i, r in s.iterrows():
+            c = best_c if i == best else other_c
+            ax.plot([r["AUROC_CI_low"], r["AUROC_CI_high"]], [i, i], color=c, lw=2, solid_capstyle="round",
+                    alpha=0.55 if i != best else 0.9)
+            ax.plot(r["AUROC_mean"], i, "o", ms=8, color=c, mec="white", mew=1.5, zorder=3)
+            ax.text(1.005, i, f"{r['AUROC_mean']:.3f} ± {r['AUROC_sd']:.3f}", transform=ax.get_yaxis_transform(),
+                    va="center", fontsize=7.5, color=ink, fontweight="bold" if i == best else "normal")
+        ax.axvline(0.5, color="#9ca3af", ls="--", lw=1)
+        ax.set_yticks(y, [MODEL_NAMES[k] + ("  (best)" if i == best else "") for i, k in enumerate(s["model"])]
+                      if labels else [""] * len(s), fontsize=8)
+        for lab, i in zip(ax.get_yticklabels(), y):
+            if i == best:
+                lab.set_color(best_c)
+                lab.set_fontweight("bold")
+        kind = next((t.kind for t in tests if t.name == tname), "")
+        ax.set_xlabel(f"AUROC - {tname}\n(dot = mean of {int(s['seeds'].max())} seeds, line = 95% CI)", fontsize=8)
+        lo = min(0.3, float(s["AUROC_CI_low"].min()) - 0.02)
+        ax.set_xlim(lo, 1.0)
+        ax.grid(axis="x", color="#e5e7eb", lw=0.8)
+        ax.set_axisbelow(True)
+        for side in ("top", "right"):
+            ax.spines[side].set_visible(False)
+        ax.set_title(TEST_AXIS.get(tname, TEST_AXIS.get(kind, tname)) if kind != "loso" else tname, fontsize=9)
+
+    for tname in names:
+        fig, ax = plt.subplots(figsize=(6.2, 4.2))
+        draw(ax, tname)
+        fig.suptitle(f"{ds.label} - model comparison, {tname}", fontsize=10)
+        fig.tight_layout()
+        fig.savefig(out_dir / f"model_auroc_{slug(tname)}.png", dpi=200, bbox_inches="tight")
+        plt.close(fig)
+    fig, axes = plt.subplots(1, len(names), figsize=(4.4 * len(names), 4.4))
+    for ax, tname in zip(np.atleast_1d(axes), names):
+        draw(ax, tname)
+    fig.suptitle(f"{ds.label} - AUROC of every model in every test (best model highlighted)", fontsize=11)
+    fig.tight_layout()
+    fig.savefig(out_dir / "model_auroc_all_tests.png", dpi=200, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -959,6 +1163,8 @@ def permanova(ds, out_csv):
         if run.returncode != 0:
             LOG.info(f"  PERMANOVA failed: {run.stderr[-500:]}")
             return pd.DataFrame()
+        if run.stdout.strip():                         # "vegan x.y.z | R version ..."
+            R_VERSIONS["permanova.R"] = run.stdout.strip().splitlines()[-1]
         res = pd.read_csv(t_out)
     res.insert(0, "input", ds.label)
     res.to_csv(out_csv, index=False)
@@ -992,10 +1198,18 @@ def compare_inputs(summaries, key_tables, base_label, out_dir, extra_pairs=()):
             tests_out.append({"test": tname, "comparison": f"{label_b} vs {label_a}", "models": len(common),
                               "median_difference": float(np.median(diffs)) if len(diffs) else float("nan"),
                               "models_higher": int((diffs > 0).sum()), "models_lower": int((diffs < 0).sum()),
-                              "wilcoxon_p": p})
+                              "wilcoxon_p": p,
+                              # smallest p the exact two-sided test can give with this many
+                              # non-zero differences (all of them in one direction)
+                              "smallest_possible_p": 2 / 2 ** int(np.sum(diffs != 0)) if np.any(diffs != 0)
+                              else float("nan")})
     diff_df, test_df = pd.DataFrame(rows), pd.DataFrame(tests_out)
     if len(test_df):
         test_df["p_holm"] = holm(test_df["wilcoxon_p"])
+        # with m comparisons the Holm-adjusted p can never go below m x the
+        # smallest possible p: p_holm at this floor means "every model moved
+        # the same way", not a large effect
+        test_df["smallest_possible_p_holm"] = np.minimum(1, len(test_df) * test_df["smallest_possible_p"])
     overlap = []
     sets = {}
     for label, kt in key_tables.items():
@@ -1044,7 +1258,7 @@ def plot_input_comparison(diff_df, base_label, out_dir):
 
 
 # ============================================================ run 1 input ===
-def analyse_input(ds, tests, seeds, args, balance, root):
+def analyse_input(ds, tests, seeds, args, root):
     out = root / slug(ds.label)
     figs = out / "figures"
     figs.mkdir(parents=True, exist_ok=True)
@@ -1052,8 +1266,12 @@ def analyse_input(ds, tests, seeds, args, balance, root):
     cache.mkdir(exist_ok=True)
     models = [m for m in MODELS if m in args.models]
     shap_kinds = {"mixed", "loso", "s2s"} | ({"within"} if args.within_shap else set())
-    blocks = {}
+    blocks, balance_rows = {}, []
     for test in tests:
+        ratio = test_imbalance(test, ds.y)                 # Step 6, decided per test
+        balance = ratio > IMBALANCE_LIMIT
+        balance_rows.append({"input": ds.label, "test": test.name, "imbalance_ratio": round(ratio, 3),
+                             "class_weights": "ON (not KNN)" if balance else "OFF"})
         for key in models:
             want_shap = ds.kind == "abundance" and not args.no_shap and test.kind in shap_kinds
             blocks[(key, test.name)] = run_block(ds, key, test, seeds, args, balance, cache, want_shap)
@@ -1061,6 +1279,7 @@ def analyse_input(ds, tests, seeds, args, balance, root):
             source = "loaded from cache" if res.get("from_cache") else "fitted"
             LOG.info(f"  {ds.label} | {test.name:<24} | {MODEL_NAMES[key]:<21} "
                      f"done ({source}, {res['seconds']:.0f} s)")
+    pd.DataFrame(balance_rows).to_csv(out / "class_balance_per_test.csv", index=False)
     per_seed, per_round, summary = score_blocks(ds, blocks, args.n_boot)
     per_seed.to_csv(out / "metrics_per_seed.csv", index=False)
     per_round.to_csv(out / "auroc_per_round.csv", index=False)
@@ -1075,8 +1294,13 @@ def analyse_input(ds, tests, seeds, args, balance, root):
     settings.to_csv(out / "chosen_settings.csv", index=False)
     freq = []
     for (tname, key), g in settings.groupby(["test", "model"], sort=False):
+        if "n_genera_nonzero_coef" in g and g["n_genera_nonzero_coef"].notna().any():
+            nz = g["n_genera_nonzero_coef"].dropna()
+            freq.append({"test": tname, "model": key, "setting": "genera with non-zero coefficient",
+                         "chosen": f"median {nz.median():.0f} (range {nz.min():.0f}-{nz.max():.0f}) "
+                                   f"of {int(g['n_features_used'].median())}"})
         for col in [c for c in g.columns if c not in ("test", "model", "seed", "fold", "inner_AUROC",
-                                                         "n_features_used")]:
+                                                         "n_features_used", "n_genera_nonzero_coef")]:
             vc = g[col].dropna().astype(str).value_counts()
             if len(vc):
                 freq.append({"test": tname, "model": key, "setting": col, "chosen": "; ".join(
@@ -1089,6 +1313,7 @@ def analyse_input(ds, tests, seeds, args, balance, root):
     best = best_model_claim(ds, summary, tests)
     best.to_csv(out / "best_model_selected_and_confirmed.csv", index=False)
     plot_curves(ds, blocks, figs)
+    plot_model_auroc(ds, summary, tests, figs)
     imp, keys = pd.DataFrame(), pd.DataFrame()
     if ds.kind == "abundance" and not args.no_shap:
         imp, keys = shap_tables(ds, blocks, summary, figs)
@@ -1174,10 +1399,10 @@ def main():
     cohorts = pd.DataFrame(cohort_rows)
     cohorts.to_csv(root / "cohorts.csv", index=False)
     ratio = float(cohorts.loc[cohorts["cohort"] == "pooled", "imbalance_ratio"].iloc[0])
-    balance = ratio > IMBALANCE_LIMIT                                   # Step 6
     LOG.info(f"  cohorts:\n{cohorts.to_string(index=False)}")
-    LOG.info(f"  Step 6: imbalance ratio {ratio:.2f} -> class weights {'ON' if balance else 'OFF'} "
-             f"(limit {IMBALANCE_LIMIT}; KNN cannot be weighted)")
+    LOG.info(f"  Step 6: class weights are decided per test from the people that test trains on "
+             f"(ON above a ratio of {IMBALANCE_LIMIT}; KNN cannot be weighted); pooled ratio {ratio:.2f}. "
+             f"See <input>/class_balance_per_test.csv")
 
     tests = build_tests(primary.study, primary.y, study_names)
     LOG.info("  Step 2 tests: " + "; ".join(t.name for t in tests))
@@ -1186,7 +1411,7 @@ def main():
     for ds in datasets:
         LOG.info(f"--- {ds.label}: {len(ds.samples)} samples x {len(ds.features)} features ---")
         ds_tests = build_tests(ds.study, ds.y, study_names)
-        summary, keys = analyse_input(ds, ds_tests, seeds, args, balance, root)
+        summary, keys = analyse_input(ds, ds_tests, seeds, args, root)
         summaries[ds.label], key_tables[ds.label] = summary, keys
         if not args.skip_permanova:
             permanova(ds, root / slug(ds.label) / "permanova.csv")
@@ -1197,7 +1422,7 @@ def main():
                      primary.samples, primary.features, primary.names, source=primary.source, kind="presence")
         pa_tests = [t for t in build_tests(pa.study, pa.y, study_names) if t.kind in ("mixed", "loso", "s2s")]
         LOG.info(f"--- {pa.label} (Step 10C) ---")
-        summaries[pa.label], _ = analyse_input(pa, pa_tests, seeds, args, balance, root)
+        summaries[pa.label], _ = analyse_input(pa, pa_tests, seeds, args, root)
 
     # Step 10B: input comparison
     comp = root / "input_comparison"
@@ -1211,7 +1436,10 @@ def main():
 
     info = {"condition": args.condition, "case": args.case, "control": args.control,
             "files": {k: str(v) for k, v in files.items()}, "seeds": seeds, "quick": args.quick,
-            "class_weights": balance, "imbalance_ratio": ratio, "models": args.models,
+            "class_weights": "per test (see <input>/class_balance_per_test.csv)",
+            "imbalance_ratio_pooled": ratio, "models": args.models,
+            "shap_permutations": PERM_PERMUTATIONS, "check4_loso_must_work": CHECK4_LOSO_MUST_WORK,
+            "code_version": CODE_VERSION, "R": R_VERSIONS,
             "n_boot": args.n_boot, "minutes": round((time.time() - t_start) / 60, 1),
             "python": platform.python_version()}
     import importlib.metadata as md

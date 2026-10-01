@@ -37,3 +37,4 @@ res[["margin"]] <- data.frame(model = "~ StudyID + Disease (marginal)",
 out <- do.call(rbind, res)
 out$samples <- ncol(tab)
 write.csv(out, args[3], row.names = FALSE)
+cat("vegan", as.character(packageVersion("vegan")), "|", R.version.string, "\n")

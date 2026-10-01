@@ -2,16 +2,22 @@
 results/CRC_RUN with 2-5 lines (what it is, which step, what it shows). Image-specific numbers are read
 from the result CSVs. The page sits in results/CRC_RUN and links the images by relative path.
 
-Usage: python build_guide.py
+Usage: python build_guide.py [path/to/results/CRC_RUN]
+       (default: ../../results/CRC_RUN next to this script's repository)
+Note: the "What the whole analysis found" section is written by hand from the
+first CRC run; update it after a re-run. Every per-image text is read from the
+result CSVs.
 """
 import html
 import re
+import sys
 from pathlib import Path
 
 import pandas as pd
 
-RUN = Path(r"D:/Prince/Projects-Bioinfo/ML-GutTIC/FreshStart/results/CRC_RUN")
-WIN = r"D:\Prince\Projects-Bioinfo\ML-GutTIC\FreshStart\results\CRC_RUN"
+RUN = (Path(sys.argv[1]) if len(sys.argv) > 1
+       else Path(__file__).resolve().parents[2] / "results" / "CRC_RUN").resolve()
+WIN = str(RUN)                       # shown as each figure's location
 ML, ST = RUN / "results", RUN / "statistics"
 INPUTS = {"1_uncorrected": "#1 uncorrected", "2_MMUPHin_Disease": "#2 MMUPHin + Disease",
           "3_MMUPHin_study_only": "#3 MMUPHin study only", "4_MMUPHin_Disease_from_1": "#4 MMUPHin + Disease (from #1)",
@@ -85,6 +91,22 @@ def cd_text(k, test):
     if k == "1_presence_absence":
         lines[1] = lines[1].replace("<b>Step 8</b> (model comparison)", "<b>Step 8</b> on the <b>Step 10C</b> presence/absence data")
     return lines
+
+
+def auroc_text(k, test):
+    if test is None:
+        return [f"AUROC of every model in every test, side by side — {INPUTS[k]}.",
+                "<b>Step 7/8</b>. One panel per test; dot = mean of the 5 seeds, line = 95% CI of that mean; "
+                "the best model of each test is highlighted."]
+    m = allm[(allm["input"] == INPUTS[k]) & (allm["test"] == test)].sort_values("AUROC_mean", ascending=False)
+    b = m.iloc[0]
+    return [f"Model comparison — AUROC of all models, {INPUTS[k]}, {TEST_DESC[test]}.",
+            "<b>Step 7/8</b>. Models on the y axis (best at the top), AUROC on the x axis; dot = mean of the 5 "
+            "seeds, line = 95% bootstrap CI of that mean, dashed line = chance (0.5).",
+            f"Best: {NAMES[b['model']]} {b['AUROC_mean']:.3f} ± {b['AUROC_sd']:.3f} "
+            f"(95% CI {b['AUROC_CI_low']:.2f}–{b['AUROC_CI_high']:.2f}); lowest: "
+            f"{NAMES[m.iloc[-1]['model']]} {m.iloc[-1]['AUROC_mean']:.3f}. Overlapping CIs mean the "
+            "models are not clearly different."]
 
 
 def heat_text(k):
@@ -174,6 +196,9 @@ def describe(rel):
         return ("Step 7" if k != "1_presence_absence" else "Step 10C", roc_text(k, SLUG_TEST[name[7:]]))
     if name.startswith("cd_"):
         return ("Step 8", cd_text(k, SLUG_TEST[name[3:]]))
+    if name.startswith("model_auroc_"):
+        test = SLUG_TEST.get(name[len("model_auroc_"):])
+        return ("Step 7/8", auroc_text(k, test))
     if name == "shap_rank_heatmap":
         return ("Step 9", heat_text(k))
     m = re.match(r"shap_beeswarm_([a-z]+)(?:_(within_India|within_China))?$", name)
@@ -320,7 +345,8 @@ FOLDER_INTRO = {
 
 def sort_key(rel):
     name = Path(rel).stem
-    order = ["roc_pr_mixed", "roc_pr_within_India", "roc_pr_within_China", "roc_pr_LOSO_India", "roc_pr_LOSO_China",
+    order = ["model_auroc_all", "model_auroc_mixed", "model_auroc_within_India", "model_auroc_within_China",
+             "model_auroc_LOSO_India", "model_auroc_LOSO_China", "roc_pr_mixed", "roc_pr_within_India", "roc_pr_within_China", "roc_pr_LOSO_India", "roc_pr_LOSO_China",
              "cd_mixed", "cd_within_India", "cd_within_China", "cd_LOSO_India", "cd_LOSO_China", "shap_rank"]
     for i, o in enumerate(order):
         if name.startswith(o):
