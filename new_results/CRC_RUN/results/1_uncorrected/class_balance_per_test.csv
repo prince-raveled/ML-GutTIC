@@ -1,0 +1,6 @@
+input,test,imbalance_ratio,class_weights
+#1 uncorrected,mixed CV,1.041,OFF
+#1 uncorrected,LOSO: India held out,1.222,OFF
+#1 uncorrected,LOSO: China held out,1.07,OFF
+#1 uncorrected,within India,1.07,OFF
+#1 uncorrected,within China,1.222,OFF

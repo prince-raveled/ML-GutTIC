@@ -1,0 +1,51 @@
+input,test,model,average_rank,mean_AUROC
+#4 MMUPHin + Disease (from #1),mixed CV,svm,1.6,0.854506128334535
+#4 MMUPHin + Disease (from #1),mixed CV,et,2.8,0.8455299206921414
+#4 MMUPHin + Disease (from #1),mixed CV,rf,2.8,0.8468276856524873
+#4 MMUPHin + Disease (from #1),mixed CV,ridge,3.8,0.8407714491708724
+#4 MMUPHin + Disease (from #1),mixed CV,mlp,5.0,0.8247656813266042
+#4 MMUPHin + Disease (from #1),mixed CV,enet,6.0,0.8246214852198991
+#4 MMUPHin + Disease (from #1),mixed CV,hgb,7.2,0.8067411679884643
+#4 MMUPHin + Disease (from #1),mixed CV,xgb,7.8,0.8039653929343908
+#4 MMUPHin + Disease (from #1),mixed CV,lasso,8.2,0.7937635183850036
+#4 MMUPHin + Disease (from #1),mixed CV,knn,9.8,0.7579307858687816
+#4 MMUPHin + Disease (from #1),LOSO: India held out,ridge,2.2,0.7093023255813955
+#4 MMUPHin + Disease (from #1),LOSO: India held out,enet,2.6,0.6820020222446916
+#4 MMUPHin + Disease (from #1),LOSO: India held out,svm,3.4,0.6392315470171892
+#4 MMUPHin + Disease (from #1),LOSO: India held out,knn,3.6,0.6253791708796765
+#4 MMUPHin + Disease (from #1),LOSO: India held out,mlp,4.4,0.6128412537917087
+#4 MMUPHin + Disease (from #1),LOSO: India held out,lasso,5.2,0.6145601617795753
+#4 MMUPHin + Disease (from #1),LOSO: India held out,rf,6.8,0.5142062689585438
+#4 MMUPHin + Disease (from #1),LOSO: India held out,et,7.8,0.48670374115267945
+#4 MMUPHin + Disease (from #1),LOSO: India held out,xgb,9.0,0.34661274014155713
+#4 MMUPHin + Disease (from #1),LOSO: India held out,hgb,10.0,0.3004044489383216
+#4 MMUPHin + Disease (from #1),LOSO: China held out,ridge,2.2,0.7115600448933781
+#4 MMUPHin + Disease (from #1),LOSO: China held out,enet,2.9,0.7191919191919192
+#4 MMUPHin + Disease (from #1),LOSO: China held out,hgb,3.6,0.7014590347923683
+#4 MMUPHin + Disease (from #1),LOSO: China held out,mlp,3.8,0.6924803591470259
+#4 MMUPHin + Disease (from #1),LOSO: China held out,svm,3.8,0.6949494949494949
+#4 MMUPHin + Disease (from #1),LOSO: China held out,lasso,4.7,0.6855218855218854
+#4 MMUPHin + Disease (from #1),LOSO: China held out,xgb,7.4,0.6186307519640852
+#4 MMUPHin + Disease (from #1),LOSO: China held out,rf,7.6,0.6072951739618406
+#4 MMUPHin + Disease (from #1),LOSO: China held out,et,9.0,0.5615039281705949
+#4 MMUPHin + Disease (from #1),LOSO: China held out,knn,10.0,0.5246913580246912
+#4 MMUPHin + Disease (from #1),within India,lasso,2.2,0.8869565217391304
+#4 MMUPHin + Disease (from #1),within India,svm,2.6,0.8907987866531851
+#4 MMUPHin + Disease (from #1),within India,mlp,4.4,0.8775530839231547
+#4 MMUPHin + Disease (from #1),within India,et,4.4,0.8745197168857433
+#4 MMUPHin + Disease (from #1),within India,enet,5.2,0.8699696663296258
+#4 MMUPHin + Disease (from #1),within India,xgb,5.7,0.8546006066734074
+#4 MMUPHin + Disease (from #1),within India,rf,6.4,0.8635490394337715
+#4 MMUPHin + Disease (from #1),within India,ridge,6.4,0.8603640040444894
+#4 MMUPHin + Disease (from #1),within India,hgb,8.3,0.8418604651162791
+#4 MMUPHin + Disease (from #1),within India,knn,9.4,0.8156218402426694
+#4 MMUPHin + Disease (from #1),within China,knn,2.4,0.8026936026936028
+#4 MMUPHin + Disease (from #1),within China,rf,3.0,0.800561167227834
+#4 MMUPHin + Disease (from #1),within China,svm,4.1,0.7946127946127944
+#4 MMUPHin + Disease (from #1),within China,et,4.2,0.794949494949495
+#4 MMUPHin + Disease (from #1),within China,enet,4.5,0.7775533108866443
+#4 MMUPHin + Disease (from #1),within China,mlp,4.8,0.778226711560045
+#4 MMUPHin + Disease (from #1),within China,ridge,6.9,0.7362514029180696
+#4 MMUPHin + Disease (from #1),within China,lasso,7.2,0.7575757575757576
+#4 MMUPHin + Disease (from #1),within China,xgb,8.3,0.7378226711560045
+#4 MMUPHin + Disease (from #1),within China,hgb,9.6,0.7113355780022447

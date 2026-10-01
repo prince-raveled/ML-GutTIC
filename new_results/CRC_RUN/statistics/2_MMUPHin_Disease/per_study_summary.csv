@@ -1,0 +1,3 @@
+study,StudyID,controls,cases,tested,genera_tested,genera_absent_not_tested,significant_q<0.05,enriched_in_patients,depleted_in_patients,percent_enriched_in_patients
+India,PRJEB53415,43,46,True,118,0,39,37,2,94.87179487179488
+China,PRJNA824020,33,27,True,118,0,1,1,0,100.0

@@ -1,0 +1,615 @@
+10:00:44  === ML-GutTIC | CRC | case 'CRC' vs control 'Healthy' ===
+10:00:44  === ML-GutTIC | CRC | case 'CRC' vs control 'Healthy' ===
+10:00:44  === ML-GutTIC | CRC | case 'CRC' vs control 'Healthy' ===
+10:00:44  === ML-GutTIC | CRC | case 'CRC' vs control 'Healthy' ===
+10:00:44  === ML-GutTIC | CRC | case 'CRC' vs control 'Healthy' ===
+10:00:44  === ML-GutTIC | CRC | case 'CRC' vs control 'Healthy' ===
+10:00:44  === ML-GutTIC | CRC | case 'CRC' vs control 'Healthy' ===
+10:00:44  === ML-GutTIC | CRC | case 'CRC' vs control 'Healthy' ===
+10:00:44  === ML-GutTIC | CRC | case 'CRC' vs control 'Healthy' ===
+10:00:44  === ML-GutTIC | CRC | case 'CRC' vs control 'Healthy' ===
+10:00:44  === ML-GutTIC | CRC | case 'CRC' vs control 'Healthy' ===
+10:00:44    cohorts:
+cohort     StudyID  CRC  Healthy  case_share  imbalance_ratio
+ India  PRJEB53415   46       43    0.516854         1.069767
+ China PRJNA824020   27       33    0.450000         1.222222
+pooled      pooled   73       76    0.489933         1.041096
+10:00:44    Step 6: class weights are decided per test from the people that test trains on (ON above a ratio of 2.0; KNN cannot be weighted); pooled ratio 1.04. See <input>/class_balance_per_test.csv
+10:00:44    Step 2 tests: mixed CV; LOSO: India held out; LOSO: China held out; within India; within China
+10:00:44  --- #1 uncorrected: 149 samples x 275 features ---
+10:00:44    cohorts:
+cohort     StudyID  CRC  Healthy  case_share  imbalance_ratio
+ India  PRJEB53415   46       43    0.516854         1.069767
+ China PRJNA824020   27       33    0.450000         1.222222
+pooled      pooled   73       76    0.489933         1.041096
+10:00:44    Step 6: class weights are decided per test from the people that test trains on (ON above a ratio of 2.0; KNN cannot be weighted); pooled ratio 1.04. See <input>/class_balance_per_test.csv
+10:00:44    cohorts:
+cohort     StudyID  CRC  Healthy  case_share  imbalance_ratio
+ India  PRJEB53415   46       43    0.516854         1.069767
+ China PRJNA824020   27       33    0.450000         1.222222
+pooled      pooled   73       76    0.489933         1.041096
+10:00:44    Step 6: class weights are decided per test from the people that test trains on (ON above a ratio of 2.0; KNN cannot be weighted); pooled ratio 1.04. See <input>/class_balance_per_test.csv
+10:00:44    Step 2 tests: mixed CV; LOSO: India held out; LOSO: China held out; within India; within China
+10:00:44  --- #2 MMUPHin + Disease: 149 samples x 118 features ---
+10:00:44    Step 2 tests: mixed CV; LOSO: India held out; LOSO: China held out; within India; within China
+10:00:44  --- #4 MMUPHin + Disease (from #1): 149 samples x 275 features ---
+10:00:44    cohorts:
+cohort     StudyID  CRC  Healthy  case_share  imbalance_ratio
+ India  PRJEB53415   46       43    0.516854         1.069767
+ China PRJNA824020   27       33    0.450000         1.222222
+pooled      pooled   73       76    0.489933         1.041096
+10:00:44    Step 6: class weights are decided per test from the people that test trains on (ON above a ratio of 2.0; KNN cannot be weighted); pooled ratio 1.04. See <input>/class_balance_per_test.csv
+10:00:44    Step 2 tests: mixed CV; LOSO: India held out; LOSO: China held out; within India; within China
+10:00:44  --- #4 MMUPHin + Disease (from #1): 149 samples x 275 features ---
+10:00:44    cohorts:
+cohort     StudyID  CRC  Healthy  case_share  imbalance_ratio
+ India  PRJEB53415   46       43    0.516854         1.069767
+ China PRJNA824020   27       33    0.450000         1.222222
+pooled      pooled   73       76    0.489933         1.041096
+10:00:44    cohorts:
+cohort     StudyID  CRC  Healthy  case_share  imbalance_ratio
+ India  PRJEB53415   46       43    0.516854         1.069767
+ China PRJNA824020   27       33    0.450000         1.222222
+pooled      pooled   73       76    0.489933         1.041096
+10:00:44    Step 6: class weights are decided per test from the people that test trains on (ON above a ratio of 2.0; KNN cannot be weighted); pooled ratio 1.04. See <input>/class_balance_per_test.csv
+10:00:44    Step 6: class weights are decided per test from the people that test trains on (ON above a ratio of 2.0; KNN cannot be weighted); pooled ratio 1.04. See <input>/class_balance_per_test.csv
+10:00:44    Step 2 tests: mixed CV; LOSO: India held out; LOSO: China held out; within India; within China
+10:00:44  --- #2 MMUPHin + Disease: 149 samples x 118 features ---
+10:00:44    Step 2 tests: mixed CV; LOSO: India held out; LOSO: China held out; within India; within China
+10:00:44  --- #3 MMUPHin study only: 149 samples x 275 features ---
+10:00:44    cohorts:
+cohort     StudyID  CRC  Healthy  case_share  imbalance_ratio
+ India  PRJEB53415   46       43    0.516854         1.069767
+ China PRJNA824020   27       33    0.450000         1.222222
+pooled      pooled   73       76    0.489933         1.041096
+10:00:44    Step 6: class weights are decided per test from the people that test trains on (ON above a ratio of 2.0; KNN cannot be weighted); pooled ratio 1.04. See <input>/class_balance_per_test.csv
+10:00:44    Step 2 tests: mixed CV; LOSO: India held out; LOSO: China held out; within India; within China
+10:00:44  --- #1 uncorrected: 149 samples x 275 features ---
+10:00:44    cohorts:
+cohort     StudyID  CRC  Healthy  case_share  imbalance_ratio
+ India  PRJEB53415   46       43    0.516854         1.069767
+ China PRJNA824020   27       33    0.450000         1.222222
+pooled      pooled   73       76    0.489933         1.041096
+10:00:44    Step 6: class weights are decided per test from the people that test trains on (ON above a ratio of 2.0; KNN cannot be weighted); pooled ratio 1.04. See <input>/class_balance_per_test.csv
+10:00:44    Step 2 tests: mixed CV; LOSO: India held out; LOSO: China held out; within India; within China
+10:00:44  --- #3 MMUPHin study only: 149 samples x 275 features ---
+10:00:44    cohorts:
+cohort     StudyID  CRC  Healthy  case_share  imbalance_ratio
+ India  PRJEB53415   46       43    0.516854         1.069767
+ China PRJNA824020   27       33    0.450000         1.222222
+pooled      pooled   73       76    0.489933         1.041096
+10:00:44    Step 6: class weights are decided per test from the people that test trains on (ON above a ratio of 2.0; KNN cannot be weighted); pooled ratio 1.04. See <input>/class_balance_per_test.csv
+10:00:44    Step 2 tests: mixed CV; LOSO: India held out; LOSO: China held out; within India; within China
+10:00:44  --- #1 uncorrected: 149 samples x 275 features ---
+10:00:44    cohorts:
+cohort     StudyID  CRC  Healthy  case_share  imbalance_ratio
+ India  PRJEB53415   46       43    0.516854         1.069767
+ China PRJNA824020   27       33    0.450000         1.222222
+pooled      pooled   73       76    0.489933         1.041096
+10:00:44    Step 6: class weights are decided per test from the people that test trains on (ON above a ratio of 2.0; KNN cannot be weighted); pooled ratio 1.04. See <input>/class_balance_per_test.csv
+10:00:44    Step 2 tests: mixed CV; LOSO: India held out; LOSO: China held out; within India; within China
+10:00:44  --- #1 uncorrected: 149 samples x 275 features ---
+10:00:44    cohorts:
+cohort     StudyID  CRC  Healthy  case_share  imbalance_ratio
+ India  PRJEB53415   46       43    0.516854         1.069767
+ China PRJNA824020   27       33    0.450000         1.222222
+pooled      pooled   73       76    0.489933         1.041096
+10:00:44    Step 6: class weights are decided per test from the people that test trains on (ON above a ratio of 2.0; KNN cannot be weighted); pooled ratio 1.04. See <input>/class_balance_per_test.csv
+10:00:44    Step 2 tests: mixed CV; LOSO: India held out; LOSO: China held out; within India; within China
+10:00:44  --- #4 MMUPHin + Disease (from #1): 149 samples x 275 features ---
+10:00:45  === ML-GutTIC | CRC | case 'CRC' vs control 'Healthy' ===
+10:00:45  === ML-GutTIC | CRC | case 'CRC' vs control 'Healthy' ===
+10:00:45    cohorts:
+cohort     StudyID  CRC  Healthy  case_share  imbalance_ratio
+ India  PRJEB53415   46       43    0.516854         1.069767
+ China PRJNA824020   27       33    0.450000         1.222222
+pooled      pooled   73       76    0.489933         1.041096
+10:00:45    Step 6: class weights are decided per test from the people that test trains on (ON above a ratio of 2.0; KNN cannot be weighted); pooled ratio 1.04. See <input>/class_balance_per_test.csv
+10:00:45    Step 2 tests: mixed CV; LOSO: India held out; LOSO: China held out; within India; within China
+10:00:45  --- #2 MMUPHin + Disease: 149 samples x 118 features ---
+10:00:45    cohorts:
+cohort     StudyID  CRC  Healthy  case_share  imbalance_ratio
+ India  PRJEB53415   46       43    0.516854         1.069767
+ China PRJNA824020   27       33    0.450000         1.222222
+pooled      pooled   73       76    0.489933         1.041096
+10:00:45    Step 6: class weights are decided per test from the people that test trains on (ON above a ratio of 2.0; KNN cannot be weighted); pooled ratio 1.04. See <input>/class_balance_per_test.csv
+10:00:45    Step 2 tests: mixed CV; LOSO: India held out; LOSO: China held out; within India; within China
+10:00:45  --- #3 MMUPHin study only: 149 samples x 275 features ---
+10:05:58    #1 uncorrected | mixed CV                 | Random forest         done (fitted, 314 s)
+10:09:46    #1 uncorrected | mixed CV                 | Extra trees           done (fitted, 227 s)
+10:10:20    #1 uncorrected | mixed CV                 | XGBoost               done (fitted, 34 s)
+10:15:31    #1 uncorrected | mixed CV                 | HistGradientBoosting  done (fitted, 311 s)
+10:15:39    #1 uncorrected | mixed CV                 | Ridge                 done (fitted, 8 s)
+10:16:58    #2 MMUPHin + Disease | mixed CV                 | KNN                   done (fitted, 973 s)
+10:17:42    #2 MMUPHin + Disease | mixed CV                 | MLP                   done (fitted, 1018 s)
+10:18:29    #1 uncorrected | mixed CV                 | LASSO                 done (fitted, 170 s)
+10:19:53    #2 MMUPHin + Disease | LOSO: India held out     | KNN                   done (fitted, 175 s)
+10:21:03    #2 MMUPHin + Disease | LOSO: India held out     | MLP                   done (fitted, 201 s)
+10:24:27    #1 uncorrected | mixed CV                 | Elastic net           done (fitted, 358 s)
+10:24:43    #2 MMUPHin + Disease | LOSO: China held out     | KNN                   done (fitted, 290 s)
+10:24:57    #2 MMUPHin + Disease | LOSO: China held out     | MLP                   done (fitted, 234 s)
+10:25:25    #1 uncorrected | LOSO: India held out     | Random forest         done (fitted, 58 s)
+10:26:11    #1 uncorrected | LOSO: India held out     | Extra trees           done (fitted, 46 s)
+10:26:14    #1 uncorrected | LOSO: India held out     | XGBoost               done (fitted, 3 s)
+10:26:41    #1 uncorrected | LOSO: India held out     | HistGradientBoosting  done (fitted, 26 s)
+10:26:43    #1 uncorrected | LOSO: India held out     | Ridge                 done (fitted, 1 s)
+10:26:57    #1 uncorrected | LOSO: India held out     | LASSO                 done (fitted, 14 s)
+10:27:32    #1 uncorrected | LOSO: India held out     | Elastic net           done (fitted, 35 s)
+10:28:36    #1 uncorrected | LOSO: China held out     | Random forest         done (fitted, 64 s)
+10:29:25    #1 uncorrected | LOSO: China held out     | Extra trees           done (fitted, 49 s)
+10:29:30    #1 uncorrected | LOSO: China held out     | XGBoost               done (fitted, 5 s)
+10:29:44    #2 MMUPHin + Disease | mixed CV                 | SVM (RBF)             done (fitted, 1739 s)
+10:30:13    #1 uncorrected | LOSO: China held out     | HistGradientBoosting  done (fitted, 44 s)
+10:30:15    #1 uncorrected | LOSO: China held out     | Ridge                 done (fitted, 1 s)
+10:30:19    #2 MMUPHin + Disease | within India             | KNN                   done (fitted, 335 s)
+10:30:42    #1 uncorrected | LOSO: China held out     | LASSO                 done (fitted, 27 s)
+10:31:39    #1 uncorrected | LOSO: China held out     | Elastic net           done (fitted, 56 s)
+10:32:00    #2 MMUPHin + Disease | within China             | KNN                   done (fitted, 101 s)
+10:33:41  === finished in 32.9 min; results in ../new_results/CRC_RUN/results ===
+10:35:29    #2 MMUPHin + Disease | LOSO: India held out     | SVM (RBF)             done (fitted, 345 s)
+10:36:05    #1 uncorrected | within India             | Random forest         done (fitted, 265 s)
+10:36:09    #1 uncorrected | mixed CV                 | MLP                   done (fitted, 2125 s)
+10:36:49    #4 MMUPHin + Disease (from #1) | mixed CV                 | MLP                   done (fitted, 2165 s)
+10:36:54    #3 MMUPHin study only | mixed CV                 | MLP                   done (fitted, 2170 s)
+10:37:49    #2 MMUPHin + Disease | within India             | MLP                   done (fitted, 772 s)
+10:39:14    #1 uncorrected | within India             | Extra trees           done (fitted, 188 s)
+10:39:33    #1 uncorrected | within India             | XGBoost               done (fitted, 19 s)
+10:42:08    #2 MMUPHin + Disease | LOSO: China held out     | SVM (RBF)             done (fitted, 399 s)
+10:42:10    #1 uncorrected | LOSO: India held out     | MLP                   done (fitted, 361 s)
+10:42:21    #1 uncorrected | within India             | HistGradientBoosting  done (fitted, 168 s)
+10:42:29    #1 uncorrected | within India             | Ridge                 done (fitted, 7 s)
+10:43:18    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | MLP                   done (fitted, 388 s)
+10:43:32    #3 MMUPHin study only | LOSO: India held out     | MLP                   done (fitted, 398 s)
+10:44:27    #1 uncorrected | within India             | LASSO                 done (fitted, 118 s)
+10:44:31    #3 MMUPHin study only | mixed CV                 | KNN                   done (fitted, 2626 s)
+10:47:01    #4 MMUPHin + Disease (from #1) | mixed CV                 | KNN                   done (fitted, 2777 s)
+10:47:12    #1 uncorrected | mixed CV                 | KNN                   done (fitted, 2788 s)
+10:47:43    #2 MMUPHin + Disease | within China             | MLP                   done (fitted, 593 s)
+10:48:01    #1 uncorrected | within India             | Elastic net           done (fitted, 214 s)
+10:49:11  === finished in 48.5 min; results in ../new_results/CRC_RUN/results ===
+10:49:26    #2 MMUPHin + Disease | within India             | SVM (RBF)             done (fitted, 438 s)
+10:51:28    #1 uncorrected | LOSO: China held out     | MLP                   done (fitted, 557 s)
+10:51:59    #3 MMUPHin study only | LOSO: India held out     | KNN                   done (fitted, 448 s)
+10:52:09    #1 uncorrected | within China             | Random forest         done (fitted, 248 s)
+10:52:19    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | MLP                   done (fitted, 541 s)
+10:52:21    #2 MMUPHin + Disease | within China             | SVM (RBF)             done (fitted, 175 s)
+10:53:19    #3 MMUPHin study only | LOSO: China held out     | MLP                   done (fitted, 587 s)
+10:54:06  === finished in 53.4 min; results in ../new_results/CRC_RUN/results ===
+10:55:12    #1 uncorrected | LOSO: India held out     | KNN                   done (fitted, 479 s)
+10:55:14    #1 uncorrected | within China             | Extra trees           done (fitted, 186 s)
+10:55:28    #1 uncorrected | within China             | XGBoost               done (fitted, 13 s)
+10:55:34    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | KNN                   done (fitted, 512 s)
+10:57:27    #1 uncorrected | within China             | HistGradientBoosting  done (fitted, 115 s)
+10:57:34    #1 uncorrected | within China             | Ridge                 done (fitted, 7 s)
+10:58:26    #1 uncorrected | within China             | LASSO                 done (fitted, 52 s)
+11:00:29    #1 uncorrected | within China             | Elastic net           done (fitted, 123 s)
+11:06:47    #3 MMUPHin study only | LOSO: China held out     | KNN                   done (fitted, 889 s)
+11:10:13    #1 uncorrected | LOSO: China held out     | KNN                   done (fitted, 902 s)
+11:10:43    #1 uncorrected | within India             | MLP                   done (fitted, 1155 s)
+11:10:46    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | KNN                   done (fitted, 913 s)
+11:11:03  --- #2 MMUPHin + Disease: 149 samples x 118 features ---
+11:11:22    #4 MMUPHin + Disease (from #1) | within India             | MLP                   done (fitted, 1143 s)
+11:12:25    #3 MMUPHin study only | within India             | MLP                   done (fitted, 1145 s)
+11:16:02    #2 MMUPHin + Disease | mixed CV                 | Random forest         done (fitted, 298 s)
+11:19:50    #2 MMUPHin + Disease | mixed CV                 | Extra trees           done (fitted, 228 s)
+11:20:12    #2 MMUPHin + Disease | mixed CV                 | XGBoost               done (fitted, 23 s)
+11:23:12    #2 MMUPHin + Disease | mixed CV                 | HistGradientBoosting  done (fitted, 180 s)
+11:23:23    #2 MMUPHin + Disease | mixed CV                 | Ridge                 done (fitted, 11 s)
+11:23:40    #1 uncorrected | within China             | MLP                   done (fitted, 776 s)
+11:23:51    #3 MMUPHin study only | within India             | KNN                   done (fitted, 1023 s)
+11:24:36    #4 MMUPHin + Disease (from #1) | within China             | MLP                   done (fitted, 793 s)
+11:24:36    #2 MMUPHin + Disease | mixed CV                 | LASSO                 done (fitted, 73 s)
+11:25:33  --- #1 presence-absence (Step 10C) ---
+11:25:38    #3 MMUPHin study only | within China             | MLP                   done (fitted, 794 s)
+11:26:39  === finished in 85.9 min; results in ../new_results/CRC_RUN/results ===
+11:27:09    #1 uncorrected | within India             | KNN                   done (fitted, 1015 s)
+11:27:32    #2 MMUPHin + Disease | mixed CV                 | Elastic net           done (fitted, 175 s)
+11:27:35  === finished in 86.9 min; results in ../new_results/CRC_RUN/results ===
+11:28:04    #4 MMUPHin + Disease (from #1) | within India             | KNN                   done (fitted, 1037 s)
+11:28:10    #3 MMUPHin study only | within China             | KNN                   done (fitted, 259 s)
+11:28:31    #2 MMUPHin + Disease | LOSO: India held out     | Random forest         done (fitted, 59 s)
+11:29:13    #2 MMUPHin + Disease | LOSO: India held out     | Extra trees           done (fitted, 42 s)
+11:29:16    #2 MMUPHin + Disease | LOSO: India held out     | XGBoost               done (fitted, 3 s)
+11:29:38    #2 MMUPHin + Disease | LOSO: India held out     | HistGradientBoosting  done (fitted, 22 s)
+11:29:40    #2 MMUPHin + Disease | LOSO: India held out     | Ridge                 done (fitted, 2 s)
+11:29:48    #2 MMUPHin + Disease | LOSO: India held out     | LASSO                 done (fitted, 9 s)
+11:29:53  === finished in 89.1 min; results in ../new_results/CRC_RUN/results ===
+11:30:05    #2 MMUPHin + Disease | LOSO: India held out     | Elastic net           done (fitted, 16 s)
+11:30:55    #2 MMUPHin + Disease | LOSO: China held out     | Random forest         done (fitted, 51 s)
+11:31:11    #1 uncorrected | within China             | KNN                   done (fitted, 242 s)
+11:31:33    #2 MMUPHin + Disease | LOSO: China held out     | Extra trees           done (fitted, 38 s)
+11:31:37    #2 MMUPHin + Disease | LOSO: China held out     | XGBoost               done (fitted, 4 s)
+11:31:55    #4 MMUPHin + Disease (from #1) | within China             | KNN                   done (fitted, 231 s)
+11:32:00    #2 MMUPHin + Disease | LOSO: China held out     | HistGradientBoosting  done (fitted, 23 s)
+11:32:02    #2 MMUPHin + Disease | LOSO: China held out     | Ridge                 done (fitted, 1 s)
+11:32:13    #2 MMUPHin + Disease | LOSO: China held out     | LASSO                 done (fitted, 11 s)
+11:32:38    #2 MMUPHin + Disease | LOSO: China held out     | Elastic net           done (fitted, 26 s)
+11:32:44  --- #1 presence-absence (Step 10C) ---
+11:32:52    #1 presence-absence | mixed CV                 | KNN                   done (fitted, 7 s)
+11:32:53    #1 presence-absence | LOSO: India held out     | KNN                   done (fitted, 2 s)
+11:32:55    #1 presence-absence | LOSO: China held out     | KNN                   done (fitted, 2 s)
+11:33:38  === finished in 92.9 min; results in ../new_results/CRC_RUN/results ===
+11:33:56  === finished in 93.2 min; results in ../new_results/CRC_RUN/results ===
+11:34:18    #1 presence-absence | mixed CV                 | MLP                   done (fitted, 524 s)
+11:35:32    #1 presence-absence | LOSO: India held out     | MLP                   done (fitted, 74 s)
+11:37:00    #1 presence-absence | LOSO: China held out     | MLP                   done (fitted, 88 s)
+11:37:31    #2 MMUPHin + Disease | within India             | Random forest         done (fitted, 292 s)
+11:38:08  === finished in 97.4 min; results in ../new_results/CRC_RUN/results ===
+11:41:04    #2 MMUPHin + Disease | within India             | Extra trees           done (fitted, 213 s)
+11:41:20    #2 MMUPHin + Disease | within India             | XGBoost               done (fitted, 16 s)
+11:43:13    #2 MMUPHin + Disease | within India             | HistGradientBoosting  done (fitted, 113 s)
+11:43:23    #2 MMUPHin + Disease | within India             | Ridge                 done (fitted, 10 s)
+11:44:11    #2 MMUPHin + Disease | within India             | LASSO                 done (fitted, 49 s)
+11:45:53    #2 MMUPHin + Disease | within India             | Elastic net           done (fitted, 101 s)
+11:50:30    #2 MMUPHin + Disease | within China             | Random forest         done (fitted, 278 s)
+11:54:01    #2 MMUPHin + Disease | within China             | Extra trees           done (fitted, 211 s)
+11:54:16    #2 MMUPHin + Disease | within China             | XGBoost               done (fitted, 14 s)
+11:55:52    #2 MMUPHin + Disease | within China             | HistGradientBoosting  done (fitted, 96 s)
+11:55:59    #2 MMUPHin + Disease | within China             | Ridge                 done (fitted, 7 s)
+11:56:29    #2 MMUPHin + Disease | within China             | LASSO                 done (fitted, 29 s)
+11:57:35    #2 MMUPHin + Disease | within China             | Elastic net           done (fitted, 67 s)
+12:06:15    #4 MMUPHin + Disease (from #1) | mixed CV                 | SVM (RBF)             done (fitted, 7531 s)
+12:07:47  --- #3 MMUPHin study only: 149 samples x 275 features ---
+12:08:58    #1 uncorrected | mixed CV                 | SVM (RBF)             done (fitted, 7694 s)
+12:12:25    #3 MMUPHin study only | mixed CV                 | Random forest         done (fitted, 278 s)
+12:14:30    #3 MMUPHin study only | mixed CV                 | SVM (RBF)             done (fitted, 8025 s)
+12:15:34    #3 MMUPHin study only | mixed CV                 | Extra trees           done (fitted, 190 s)
+12:16:06    #3 MMUPHin study only | mixed CV                 | XGBoost               done (fitted, 32 s)
+12:21:10    #3 MMUPHin study only | mixed CV                 | HistGradientBoosting  done (fitted, 304 s)
+12:21:19    #3 MMUPHin study only | mixed CV                 | Ridge                 done (fitted, 9 s)
+12:23:37    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | SVM (RBF)             done (fitted, 1042 s)
+12:24:04    #3 MMUPHin study only | mixed CV                 | LASSO                 done (fitted, 165 s)
+12:27:05    #1 uncorrected | LOSO: India held out     | SVM (RBF)             done (fitted, 1087 s)
+12:30:16    #3 MMUPHin study only | mixed CV                 | Elastic net           done (fitted, 372 s)
+12:31:09    #3 MMUPHin study only | LOSO: India held out     | Random forest         done (fitted, 53 s)
+12:31:44    #3 MMUPHin study only | LOSO: India held out     | Extra trees           done (fitted, 34 s)
+12:31:46    #3 MMUPHin study only | LOSO: India held out     | XGBoost               done (fitted, 3 s)
+12:32:11    #3 MMUPHin study only | LOSO: India held out     | HistGradientBoosting  done (fitted, 25 s)
+12:32:12    #3 MMUPHin study only | LOSO: India held out     | Ridge                 done (fitted, 1 s)
+12:32:26    #3 MMUPHin study only | LOSO: India held out     | LASSO                 done (fitted, 14 s)
+12:32:51    #3 MMUPHin study only | LOSO: India held out     | Elastic net           done (fitted, 24 s)
+12:33:40    #3 MMUPHin study only | LOSO: China held out     | Random forest         done (fitted, 49 s)
+12:34:02    #3 MMUPHin study only | LOSO: India held out     | SVM (RBF)             done (fitted, 1172 s)
+12:34:15    #3 MMUPHin study only | LOSO: China held out     | Extra trees           done (fitted, 36 s)
+12:34:21    #3 MMUPHin study only | LOSO: China held out     | XGBoost               done (fitted, 6 s)
+12:35:09    #3 MMUPHin study only | LOSO: China held out     | HistGradientBoosting  done (fitted, 47 s)
+12:35:11    #3 MMUPHin study only | LOSO: China held out     | Ridge                 done (fitted, 2 s)
+12:35:41    #3 MMUPHin study only | LOSO: China held out     | LASSO                 done (fitted, 31 s)
+12:36:47    #3 MMUPHin study only | LOSO: China held out     | Elastic net           done (fitted, 66 s)
+12:41:06    #3 MMUPHin study only | within India             | Random forest         done (fitted, 259 s)
+12:44:13    #3 MMUPHin study only | within India             | Extra trees           done (fitted, 187 s)
+12:44:36    #3 MMUPHin study only | within India             | XGBoost               done (fitted, 23 s)
+12:47:35    #3 MMUPHin study only | within India             | HistGradientBoosting  done (fitted, 179 s)
+12:47:42    #3 MMUPHin study only | within India             | Ridge                 done (fitted, 6 s)
+12:49:14    #3 MMUPHin study only | within India             | LASSO                 done (fitted, 92 s)
+12:52:45    #3 MMUPHin study only | within India             | Elastic net           done (fitted, 211 s)
+12:54:44    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | SVM (RBF)             done (fitted, 1867 s)
+12:57:12    #3 MMUPHin study only | within China             | Random forest         done (fitted, 267 s)
+12:58:44    #1 uncorrected | LOSO: China held out     | SVM (RBF)             done (fitted, 1899 s)
+13:00:05    #3 MMUPHin study only | within China             | Extra trees           done (fitted, 173 s)
+13:00:18    #3 MMUPHin study only | within China             | XGBoost               done (fitted, 13 s)
+13:02:07    #3 MMUPHin study only | within China             | HistGradientBoosting  done (fitted, 109 s)
+13:02:14    #3 MMUPHin study only | within China             | Ridge                 done (fitted, 7 s)
+13:03:16    #3 MMUPHin study only | within China             | LASSO                 done (fitted, 62 s)
+13:05:09    #3 MMUPHin study only | within China             | Elastic net           done (fitted, 113 s)
+13:07:09    #3 MMUPHin study only | LOSO: China held out     | SVM (RBF)             done (fitted, 1987 s)
+13:15:06  --- #4 MMUPHin + Disease (from #1): 149 samples x 275 features ---
+13:19:27    #4 MMUPHin + Disease (from #1) | mixed CV                 | Random forest         done (fitted, 261 s)
+13:22:44    #4 MMUPHin + Disease (from #1) | mixed CV                 | Extra trees           done (fitted, 197 s)
+13:23:12    #4 MMUPHin + Disease (from #1) | mixed CV                 | XGBoost               done (fitted, 28 s)
+13:24:54    #4 MMUPHin + Disease (from #1) | within India             | SVM (RBF)             done (fitted, 1811 s)
+13:28:01    #4 MMUPHin + Disease (from #1) | mixed CV                 | HistGradientBoosting  done (fitted, 289 s)
+13:28:09    #4 MMUPHin + Disease (from #1) | mixed CV                 | Ridge                 done (fitted, 8 s)
+13:29:09    #1 uncorrected | within India             | SVM (RBF)             done (fitted, 1825 s)
+13:30:28    #4 MMUPHin + Disease (from #1) | mixed CV                 | LASSO                 done (fitted, 139 s)
+13:32:21    #4 MMUPHin + Disease (from #1) | within China             | SVM (RBF)             done (fitted, 446 s)
+13:34:00  === finished in 213.3 min; results in ../new_results/CRC_RUN/results ===
+13:35:43    #4 MMUPHin + Disease (from #1) | mixed CV                 | Elastic net           done (fitted, 314 s)
+13:36:27    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | Random forest         done (fitted, 44 s)
+13:36:30    #1 uncorrected | within China             | SVM (RBF)             done (fitted, 440 s)
+13:37:02    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | Extra trees           done (fitted, 35 s)
+13:37:05    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | XGBoost               done (fitted, 3 s)
+13:37:31    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | HistGradientBoosting  done (fitted, 26 s)
+13:37:33    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | Ridge                 done (fitted, 1 s)
+13:37:47    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | LASSO                 done (fitted, 14 s)
+13:37:58  --- #1 presence-absence (Step 10C) ---
+13:38:12    #1 presence-absence | mixed CV                 | SVM (RBF)             done (fitted, 14 s)
+13:38:12    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | Elastic net           done (fitted, 26 s)
+13:38:14    #1 presence-absence | LOSO: India held out     | SVM (RBF)             done (fitted, 2 s)
+13:38:16    #1 presence-absence | LOSO: China held out     | SVM (RBF)             done (fitted, 2 s)
+13:39:04    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | Random forest         done (fitted, 52 s)
+13:39:10  === finished in 218.4 min; results in ../new_results/CRC_RUN/results ===
+13:39:48    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | Extra trees           done (fitted, 44 s)
+13:39:53    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | XGBoost               done (fitted, 5 s)
+13:40:01    #3 MMUPHin study only | within India             | SVM (RBF)             done (fitted, 1972 s)
+13:40:32    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | HistGradientBoosting  done (fitted, 39 s)
+13:40:34    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | Ridge                 done (fitted, 1 s)
+13:40:59    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | LASSO                 done (fitted, 24 s)
+13:41:46    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | Elastic net           done (fitted, 48 s)
+13:45:43    #4 MMUPHin + Disease (from #1) | within India             | Random forest         done (fitted, 237 s)
+13:48:29    #3 MMUPHin study only | within China             | SVM (RBF)             done (fitted, 508 s)
+13:48:42    #4 MMUPHin + Disease (from #1) | within India             | Extra trees           done (fitted, 179 s)
+13:48:59    #4 MMUPHin + Disease (from #1) | within India             | XGBoost               done (fitted, 16 s)
+13:49:59  === finished in 229.3 min; results in ../new_results/CRC_RUN/results ===
+13:51:34    #4 MMUPHin + Disease (from #1) | within India             | HistGradientBoosting  done (fitted, 155 s)
+13:51:43    #4 MMUPHin + Disease (from #1) | within India             | Ridge                 done (fitted, 8 s)
+13:53:21    #4 MMUPHin + Disease (from #1) | within India             | LASSO                 done (fitted, 97 s)
+13:56:50    #4 MMUPHin + Disease (from #1) | within India             | Elastic net           done (fitted, 209 s)
+14:00:36    #4 MMUPHin + Disease (from #1) | within China             | Random forest         done (fitted, 226 s)
+14:03:36    #4 MMUPHin + Disease (from #1) | within China             | Extra trees           done (fitted, 180 s)
+14:03:49    #4 MMUPHin + Disease (from #1) | within China             | XGBoost               done (fitted, 12 s)
+14:05:32    #4 MMUPHin + Disease (from #1) | within China             | HistGradientBoosting  done (fitted, 103 s)
+14:05:39    #4 MMUPHin + Disease (from #1) | within China             | Ridge                 done (fitted, 7 s)
+14:06:32    #4 MMUPHin + Disease (from #1) | within China             | LASSO                 done (fitted, 53 s)
+14:08:27    #4 MMUPHin + Disease (from #1) | within China             | Elastic net           done (fitted, 115 s)
+14:17:36  --- #1 presence-absence (Step 10C) ---
+14:21:45    #1 presence-absence | mixed CV                 | Random forest         done (fitted, 248 s)
+14:24:46    #1 presence-absence | mixed CV                 | Extra trees           done (fitted, 180 s)
+14:25:03    #1 presence-absence | mixed CV                 | XGBoost               done (fitted, 17 s)
+14:31:43    #1 presence-absence | mixed CV                 | HistGradientBoosting  done (fitted, 400 s)
+14:31:48    #1 presence-absence | mixed CV                 | Ridge                 done (fitted, 4 s)
+14:33:06    #1 presence-absence | mixed CV                 | LASSO                 done (fitted, 78 s)
+14:35:34    #1 presence-absence | mixed CV                 | Elastic net           done (fitted, 148 s)
+14:36:19    #1 presence-absence | LOSO: India held out     | Random forest         done (fitted, 45 s)
+14:36:52    #1 presence-absence | LOSO: India held out     | Extra trees           done (fitted, 33 s)
+14:36:54    #1 presence-absence | LOSO: India held out     | XGBoost               done (fitted, 2 s)
+14:37:24    #1 presence-absence | LOSO: India held out     | HistGradientBoosting  done (fitted, 29 s)
+14:37:25    #1 presence-absence | LOSO: India held out     | Ridge                 done (fitted, 1 s)
+14:37:34    #1 presence-absence | LOSO: India held out     | LASSO                 done (fitted, 9 s)
+14:37:46    #1 presence-absence | LOSO: India held out     | Elastic net           done (fitted, 13 s)
+14:38:33    #1 presence-absence | LOSO: China held out     | Random forest         done (fitted, 46 s)
+14:39:08    #1 presence-absence | LOSO: China held out     | Extra trees           done (fitted, 35 s)
+14:39:11    #1 presence-absence | LOSO: China held out     | XGBoost               done (fitted, 3 s)
+14:40:03    #1 presence-absence | LOSO: China held out     | HistGradientBoosting  done (fitted, 52 s)
+14:40:04    #1 presence-absence | LOSO: China held out     | Ridge                 done (fitted, 1 s)
+14:40:19    #1 presence-absence | LOSO: China held out     | LASSO                 done (fitted, 15 s)
+14:40:43    #1 presence-absence | LOSO: China held out     | Elastic net           done (fitted, 24 s)
+14:46:05  === finished in 285.4 min; results in ../new_results/CRC_RUN/results ===
+19:23:53  === ML-GutTIC | CRC | case 'CRC' vs control 'Healthy' ===
+19:23:53    cohorts:
+cohort     StudyID  CRC  Healthy  case_share  imbalance_ratio
+ India  PRJEB53415   46       43    0.516854         1.069767
+ China PRJNA824020   27       33    0.450000         1.222222
+pooled      pooled   73       76    0.489933         1.041096
+19:23:53    Step 6: class weights are decided per test from the people that test trains on (ON above a ratio of 2.0; KNN cannot be weighted); pooled ratio 1.04. See <input>/class_balance_per_test.csv
+19:23:53    Step 2 tests: mixed CV; LOSO: India held out; LOSO: China held out; within India; within China
+19:23:53  --- #1 uncorrected: 149 samples x 275 features ---
+19:23:53    #1 uncorrected | mixed CV                 | Random forest         done (loaded from cache, 314 s)
+19:23:53    #1 uncorrected | mixed CV                 | Extra trees           done (loaded from cache, 227 s)
+19:23:54    #1 uncorrected | mixed CV                 | XGBoost               done (loaded from cache, 34 s)
+19:23:54    #1 uncorrected | mixed CV                 | HistGradientBoosting  done (loaded from cache, 311 s)
+19:23:54    #1 uncorrected | mixed CV                 | Ridge                 done (loaded from cache, 8 s)
+19:23:54    #1 uncorrected | mixed CV                 | LASSO                 done (loaded from cache, 170 s)
+19:23:54    #1 uncorrected | mixed CV                 | Elastic net           done (loaded from cache, 358 s)
+19:23:54    #1 uncorrected | mixed CV                 | SVM (RBF)             done (loaded from cache, 7694 s)
+19:23:54    #1 uncorrected | mixed CV                 | KNN                   done (loaded from cache, 2788 s)
+19:23:54    #1 uncorrected | mixed CV                 | MLP                   done (loaded from cache, 2125 s)
+19:23:54    #1 uncorrected | LOSO: India held out     | Random forest         done (loaded from cache, 58 s)
+19:23:54    #1 uncorrected | LOSO: India held out     | Extra trees           done (loaded from cache, 46 s)
+19:23:54    #1 uncorrected | LOSO: India held out     | XGBoost               done (loaded from cache, 3 s)
+19:23:54    #1 uncorrected | LOSO: India held out     | HistGradientBoosting  done (loaded from cache, 26 s)
+19:23:54    #1 uncorrected | LOSO: India held out     | Ridge                 done (loaded from cache, 1 s)
+19:23:54    #1 uncorrected | LOSO: India held out     | LASSO                 done (loaded from cache, 14 s)
+19:23:54    #1 uncorrected | LOSO: India held out     | Elastic net           done (loaded from cache, 35 s)
+19:23:54    #1 uncorrected | LOSO: India held out     | SVM (RBF)             done (loaded from cache, 1087 s)
+19:23:54    #1 uncorrected | LOSO: India held out     | KNN                   done (loaded from cache, 479 s)
+19:23:54    #1 uncorrected | LOSO: India held out     | MLP                   done (loaded from cache, 361 s)
+19:23:54    #1 uncorrected | LOSO: China held out     | Random forest         done (loaded from cache, 64 s)
+19:23:54    #1 uncorrected | LOSO: China held out     | Extra trees           done (loaded from cache, 49 s)
+19:23:54    #1 uncorrected | LOSO: China held out     | XGBoost               done (loaded from cache, 5 s)
+19:23:54    #1 uncorrected | LOSO: China held out     | HistGradientBoosting  done (loaded from cache, 44 s)
+19:23:54    #1 uncorrected | LOSO: China held out     | Ridge                 done (loaded from cache, 1 s)
+19:23:54    #1 uncorrected | LOSO: China held out     | LASSO                 done (loaded from cache, 27 s)
+19:23:54    #1 uncorrected | LOSO: China held out     | Elastic net           done (loaded from cache, 56 s)
+19:23:54    #1 uncorrected | LOSO: China held out     | SVM (RBF)             done (loaded from cache, 1899 s)
+19:23:54    #1 uncorrected | LOSO: China held out     | KNN                   done (loaded from cache, 902 s)
+19:23:54    #1 uncorrected | LOSO: China held out     | MLP                   done (loaded from cache, 557 s)
+19:23:54    #1 uncorrected | within India             | Random forest         done (loaded from cache, 265 s)
+19:23:54    #1 uncorrected | within India             | Extra trees           done (loaded from cache, 188 s)
+19:23:54    #1 uncorrected | within India             | XGBoost               done (loaded from cache, 19 s)
+19:23:54    #1 uncorrected | within India             | HistGradientBoosting  done (loaded from cache, 168 s)
+19:23:54    #1 uncorrected | within India             | Ridge                 done (loaded from cache, 7 s)
+19:23:54    #1 uncorrected | within India             | LASSO                 done (loaded from cache, 118 s)
+19:23:54    #1 uncorrected | within India             | Elastic net           done (loaded from cache, 214 s)
+19:23:54    #1 uncorrected | within India             | SVM (RBF)             done (loaded from cache, 1825 s)
+19:23:54    #1 uncorrected | within India             | KNN                   done (loaded from cache, 1015 s)
+19:23:54    #1 uncorrected | within India             | MLP                   done (loaded from cache, 1155 s)
+19:23:54    #1 uncorrected | within China             | Random forest         done (loaded from cache, 248 s)
+19:23:54    #1 uncorrected | within China             | Extra trees           done (loaded from cache, 186 s)
+19:23:54    #1 uncorrected | within China             | XGBoost               done (loaded from cache, 13 s)
+19:23:54    #1 uncorrected | within China             | HistGradientBoosting  done (loaded from cache, 115 s)
+19:23:54    #1 uncorrected | within China             | Ridge                 done (loaded from cache, 7 s)
+19:23:54    #1 uncorrected | within China             | LASSO                 done (loaded from cache, 52 s)
+19:23:54    #1 uncorrected | within China             | Elastic net           done (loaded from cache, 123 s)
+19:23:54    #1 uncorrected | within China             | SVM (RBF)             done (loaded from cache, 440 s)
+19:23:54    #1 uncorrected | within China             | KNN                   done (loaded from cache, 242 s)
+19:23:54    #1 uncorrected | within China             | MLP                   done (loaded from cache, 776 s)
+19:36:11    Rscript not found: PERMANOVA skipped
+19:36:11  --- #2 MMUPHin + Disease: 149 samples x 118 features ---
+19:36:11    #2 MMUPHin + Disease | mixed CV                 | Random forest         done (loaded from cache, 298 s)
+19:36:11    #2 MMUPHin + Disease | mixed CV                 | Extra trees           done (loaded from cache, 228 s)
+19:36:11    #2 MMUPHin + Disease | mixed CV                 | XGBoost               done (loaded from cache, 23 s)
+19:36:11    #2 MMUPHin + Disease | mixed CV                 | HistGradientBoosting  done (loaded from cache, 180 s)
+19:36:11    #2 MMUPHin + Disease | mixed CV                 | Ridge                 done (loaded from cache, 11 s)
+19:36:11    #2 MMUPHin + Disease | mixed CV                 | LASSO                 done (loaded from cache, 73 s)
+19:36:11    #2 MMUPHin + Disease | mixed CV                 | Elastic net           done (loaded from cache, 175 s)
+19:36:11    #2 MMUPHin + Disease | mixed CV                 | SVM (RBF)             done (loaded from cache, 1739 s)
+19:36:11    #2 MMUPHin + Disease | mixed CV                 | KNN                   done (loaded from cache, 973 s)
+19:36:11    #2 MMUPHin + Disease | mixed CV                 | MLP                   done (loaded from cache, 1018 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: India held out     | Random forest         done (loaded from cache, 59 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: India held out     | Extra trees           done (loaded from cache, 42 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: India held out     | XGBoost               done (loaded from cache, 3 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: India held out     | HistGradientBoosting  done (loaded from cache, 22 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: India held out     | Ridge                 done (loaded from cache, 2 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: India held out     | LASSO                 done (loaded from cache, 9 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: India held out     | Elastic net           done (loaded from cache, 16 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: India held out     | SVM (RBF)             done (loaded from cache, 345 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: India held out     | KNN                   done (loaded from cache, 175 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: India held out     | MLP                   done (loaded from cache, 201 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: China held out     | Random forest         done (loaded from cache, 51 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: China held out     | Extra trees           done (loaded from cache, 38 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: China held out     | XGBoost               done (loaded from cache, 4 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: China held out     | HistGradientBoosting  done (loaded from cache, 23 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: China held out     | Ridge                 done (loaded from cache, 1 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: China held out     | LASSO                 done (loaded from cache, 11 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: China held out     | Elastic net           done (loaded from cache, 26 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: China held out     | SVM (RBF)             done (loaded from cache, 399 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: China held out     | KNN                   done (loaded from cache, 290 s)
+19:36:11    #2 MMUPHin + Disease | LOSO: China held out     | MLP                   done (loaded from cache, 234 s)
+19:36:11    #2 MMUPHin + Disease | within India             | Random forest         done (loaded from cache, 292 s)
+19:36:11    #2 MMUPHin + Disease | within India             | Extra trees           done (loaded from cache, 213 s)
+19:36:11    #2 MMUPHin + Disease | within India             | XGBoost               done (loaded from cache, 16 s)
+19:36:11    #2 MMUPHin + Disease | within India             | HistGradientBoosting  done (loaded from cache, 113 s)
+19:36:11    #2 MMUPHin + Disease | within India             | Ridge                 done (loaded from cache, 10 s)
+19:36:11    #2 MMUPHin + Disease | within India             | LASSO                 done (loaded from cache, 49 s)
+19:36:11    #2 MMUPHin + Disease | within India             | Elastic net           done (loaded from cache, 101 s)
+19:36:11    #2 MMUPHin + Disease | within India             | SVM (RBF)             done (loaded from cache, 438 s)
+19:36:11    #2 MMUPHin + Disease | within India             | KNN                   done (loaded from cache, 335 s)
+19:36:11    #2 MMUPHin + Disease | within India             | MLP                   done (loaded from cache, 772 s)
+19:36:11    #2 MMUPHin + Disease | within China             | Random forest         done (loaded from cache, 278 s)
+19:36:11    #2 MMUPHin + Disease | within China             | Extra trees           done (loaded from cache, 211 s)
+19:36:11    #2 MMUPHin + Disease | within China             | XGBoost               done (loaded from cache, 14 s)
+19:36:11    #2 MMUPHin + Disease | within China             | HistGradientBoosting  done (loaded from cache, 96 s)
+19:36:11    #2 MMUPHin + Disease | within China             | Ridge                 done (loaded from cache, 7 s)
+19:36:11    #2 MMUPHin + Disease | within China             | LASSO                 done (loaded from cache, 29 s)
+19:36:11    #2 MMUPHin + Disease | within China             | Elastic net           done (loaded from cache, 67 s)
+19:36:11    #2 MMUPHin + Disease | within China             | SVM (RBF)             done (loaded from cache, 175 s)
+19:36:11    #2 MMUPHin + Disease | within China             | KNN                   done (loaded from cache, 101 s)
+19:36:11    #2 MMUPHin + Disease | within China             | MLP                   done (loaded from cache, 593 s)
+19:48:29    Rscript not found: PERMANOVA skipped
+19:48:29  --- #3 MMUPHin study only: 149 samples x 275 features ---
+19:48:29    #3 MMUPHin study only | mixed CV                 | Random forest         done (loaded from cache, 278 s)
+19:48:29    #3 MMUPHin study only | mixed CV                 | Extra trees           done (loaded from cache, 190 s)
+19:48:29    #3 MMUPHin study only | mixed CV                 | XGBoost               done (loaded from cache, 32 s)
+19:48:29    #3 MMUPHin study only | mixed CV                 | HistGradientBoosting  done (loaded from cache, 304 s)
+19:48:30    #3 MMUPHin study only | mixed CV                 | Ridge                 done (loaded from cache, 9 s)
+19:48:30    #3 MMUPHin study only | mixed CV                 | LASSO                 done (loaded from cache, 165 s)
+19:48:30    #3 MMUPHin study only | mixed CV                 | Elastic net           done (loaded from cache, 372 s)
+19:48:30    #3 MMUPHin study only | mixed CV                 | SVM (RBF)             done (loaded from cache, 8025 s)
+19:48:30    #3 MMUPHin study only | mixed CV                 | KNN                   done (loaded from cache, 2626 s)
+19:48:30    #3 MMUPHin study only | mixed CV                 | MLP                   done (loaded from cache, 2170 s)
+19:48:30    #3 MMUPHin study only | LOSO: India held out     | Random forest         done (loaded from cache, 53 s)
+19:48:30    #3 MMUPHin study only | LOSO: India held out     | Extra trees           done (loaded from cache, 34 s)
+19:48:30    #3 MMUPHin study only | LOSO: India held out     | XGBoost               done (loaded from cache, 3 s)
+19:48:30    #3 MMUPHin study only | LOSO: India held out     | HistGradientBoosting  done (loaded from cache, 25 s)
+19:48:30    #3 MMUPHin study only | LOSO: India held out     | Ridge                 done (loaded from cache, 1 s)
+19:48:30    #3 MMUPHin study only | LOSO: India held out     | LASSO                 done (loaded from cache, 14 s)
+19:48:30    #3 MMUPHin study only | LOSO: India held out     | Elastic net           done (loaded from cache, 24 s)
+19:48:30    #3 MMUPHin study only | LOSO: India held out     | SVM (RBF)             done (loaded from cache, 1172 s)
+19:48:30    #3 MMUPHin study only | LOSO: India held out     | KNN                   done (loaded from cache, 448 s)
+19:48:30    #3 MMUPHin study only | LOSO: India held out     | MLP                   done (loaded from cache, 398 s)
+19:48:30    #3 MMUPHin study only | LOSO: China held out     | Random forest         done (loaded from cache, 49 s)
+19:48:30    #3 MMUPHin study only | LOSO: China held out     | Extra trees           done (loaded from cache, 36 s)
+19:48:30    #3 MMUPHin study only | LOSO: China held out     | XGBoost               done (loaded from cache, 6 s)
+19:48:30    #3 MMUPHin study only | LOSO: China held out     | HistGradientBoosting  done (loaded from cache, 47 s)
+19:48:30    #3 MMUPHin study only | LOSO: China held out     | Ridge                 done (loaded from cache, 2 s)
+19:48:30    #3 MMUPHin study only | LOSO: China held out     | LASSO                 done (loaded from cache, 31 s)
+19:48:30    #3 MMUPHin study only | LOSO: China held out     | Elastic net           done (loaded from cache, 66 s)
+19:48:30    #3 MMUPHin study only | LOSO: China held out     | SVM (RBF)             done (loaded from cache, 1987 s)
+19:48:30    #3 MMUPHin study only | LOSO: China held out     | KNN                   done (loaded from cache, 889 s)
+19:48:30    #3 MMUPHin study only | LOSO: China held out     | MLP                   done (loaded from cache, 587 s)
+19:48:30    #3 MMUPHin study only | within India             | Random forest         done (loaded from cache, 259 s)
+19:48:30    #3 MMUPHin study only | within India             | Extra trees           done (loaded from cache, 187 s)
+19:48:30    #3 MMUPHin study only | within India             | XGBoost               done (loaded from cache, 23 s)
+19:48:30    #3 MMUPHin study only | within India             | HistGradientBoosting  done (loaded from cache, 179 s)
+19:48:30    #3 MMUPHin study only | within India             | Ridge                 done (loaded from cache, 6 s)
+19:48:30    #3 MMUPHin study only | within India             | LASSO                 done (loaded from cache, 92 s)
+19:48:30    #3 MMUPHin study only | within India             | Elastic net           done (loaded from cache, 211 s)
+19:48:30    #3 MMUPHin study only | within India             | SVM (RBF)             done (loaded from cache, 1972 s)
+19:48:30    #3 MMUPHin study only | within India             | KNN                   done (loaded from cache, 1023 s)
+19:48:30    #3 MMUPHin study only | within India             | MLP                   done (loaded from cache, 1145 s)
+19:48:30    #3 MMUPHin study only | within China             | Random forest         done (loaded from cache, 267 s)
+19:48:30    #3 MMUPHin study only | within China             | Extra trees           done (loaded from cache, 173 s)
+19:48:30    #3 MMUPHin study only | within China             | XGBoost               done (loaded from cache, 13 s)
+19:48:30    #3 MMUPHin study only | within China             | HistGradientBoosting  done (loaded from cache, 109 s)
+19:48:30    #3 MMUPHin study only | within China             | Ridge                 done (loaded from cache, 7 s)
+19:48:30    #3 MMUPHin study only | within China             | LASSO                 done (loaded from cache, 62 s)
+19:48:30    #3 MMUPHin study only | within China             | Elastic net           done (loaded from cache, 113 s)
+19:48:30    #3 MMUPHin study only | within China             | SVM (RBF)             done (loaded from cache, 508 s)
+19:48:30    #3 MMUPHin study only | within China             | KNN                   done (loaded from cache, 259 s)
+19:48:30    #3 MMUPHin study only | within China             | MLP                   done (loaded from cache, 794 s)
+20:00:43    Rscript not found: PERMANOVA skipped
+20:00:43  --- #4 MMUPHin + Disease (from #1): 149 samples x 275 features ---
+20:00:43    #4 MMUPHin + Disease (from #1) | mixed CV                 | Random forest         done (loaded from cache, 261 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | mixed CV                 | Extra trees           done (loaded from cache, 197 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | mixed CV                 | XGBoost               done (loaded from cache, 28 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | mixed CV                 | HistGradientBoosting  done (loaded from cache, 289 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | mixed CV                 | Ridge                 done (loaded from cache, 8 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | mixed CV                 | LASSO                 done (loaded from cache, 139 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | mixed CV                 | Elastic net           done (loaded from cache, 314 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | mixed CV                 | SVM (RBF)             done (loaded from cache, 7531 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | mixed CV                 | KNN                   done (loaded from cache, 2777 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | mixed CV                 | MLP                   done (loaded from cache, 2165 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | Random forest         done (loaded from cache, 44 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | Extra trees           done (loaded from cache, 35 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | XGBoost               done (loaded from cache, 3 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | HistGradientBoosting  done (loaded from cache, 26 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | Ridge                 done (loaded from cache, 1 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | LASSO                 done (loaded from cache, 14 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | Elastic net           done (loaded from cache, 26 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | SVM (RBF)             done (loaded from cache, 1042 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | KNN                   done (loaded from cache, 512 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | LOSO: India held out     | MLP                   done (loaded from cache, 388 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | Random forest         done (loaded from cache, 52 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | Extra trees           done (loaded from cache, 44 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | XGBoost               done (loaded from cache, 5 s)
+20:00:43    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | HistGradientBoosting  done (loaded from cache, 39 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | Ridge                 done (loaded from cache, 1 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | LASSO                 done (loaded from cache, 24 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | Elastic net           done (loaded from cache, 48 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | SVM (RBF)             done (loaded from cache, 1867 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | KNN                   done (loaded from cache, 913 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | LOSO: China held out     | MLP                   done (loaded from cache, 541 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within India             | Random forest         done (loaded from cache, 237 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within India             | Extra trees           done (loaded from cache, 179 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within India             | XGBoost               done (loaded from cache, 16 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within India             | HistGradientBoosting  done (loaded from cache, 155 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within India             | Ridge                 done (loaded from cache, 8 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within India             | LASSO                 done (loaded from cache, 97 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within India             | Elastic net           done (loaded from cache, 209 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within India             | SVM (RBF)             done (loaded from cache, 1811 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within India             | KNN                   done (loaded from cache, 1037 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within India             | MLP                   done (loaded from cache, 1143 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within China             | Random forest         done (loaded from cache, 226 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within China             | Extra trees           done (loaded from cache, 180 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within China             | XGBoost               done (loaded from cache, 12 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within China             | HistGradientBoosting  done (loaded from cache, 103 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within China             | Ridge                 done (loaded from cache, 7 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within China             | LASSO                 done (loaded from cache, 53 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within China             | Elastic net           done (loaded from cache, 115 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within China             | SVM (RBF)             done (loaded from cache, 446 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within China             | KNN                   done (loaded from cache, 231 s)
+20:00:44    #4 MMUPHin + Disease (from #1) | within China             | MLP                   done (loaded from cache, 793 s)
+20:13:07    Rscript not found: PERMANOVA skipped
+20:13:07  --- #1 presence-absence (Step 10C) ---
+20:13:07    #1 presence-absence | mixed CV                 | Random forest         done (loaded from cache, 248 s)
+20:13:07    #1 presence-absence | mixed CV                 | Extra trees           done (loaded from cache, 180 s)
+20:13:07    #1 presence-absence | mixed CV                 | XGBoost               done (loaded from cache, 17 s)
+20:13:07    #1 presence-absence | mixed CV                 | HistGradientBoosting  done (loaded from cache, 400 s)
+20:13:07    #1 presence-absence | mixed CV                 | Ridge                 done (loaded from cache, 4 s)
+20:13:07    #1 presence-absence | mixed CV                 | LASSO                 done (loaded from cache, 78 s)
+20:13:07    #1 presence-absence | mixed CV                 | Elastic net           done (loaded from cache, 148 s)
+20:13:07    #1 presence-absence | mixed CV                 | SVM (RBF)             done (loaded from cache, 14 s)
+20:13:07    #1 presence-absence | mixed CV                 | KNN                   done (loaded from cache, 7 s)
+20:13:07    #1 presence-absence | mixed CV                 | MLP                   done (loaded from cache, 524 s)
+20:13:07    #1 presence-absence | LOSO: India held out     | Random forest         done (loaded from cache, 45 s)
+20:13:07    #1 presence-absence | LOSO: India held out     | Extra trees           done (loaded from cache, 33 s)
+20:13:07    #1 presence-absence | LOSO: India held out     | XGBoost               done (loaded from cache, 2 s)
+20:13:07    #1 presence-absence | LOSO: India held out     | HistGradientBoosting  done (loaded from cache, 29 s)
+20:13:07    #1 presence-absence | LOSO: India held out     | Ridge                 done (loaded from cache, 1 s)
+20:13:07    #1 presence-absence | LOSO: India held out     | LASSO                 done (loaded from cache, 9 s)
+20:13:07    #1 presence-absence | LOSO: India held out     | Elastic net           done (loaded from cache, 13 s)
+20:13:07    #1 presence-absence | LOSO: India held out     | SVM (RBF)             done (loaded from cache, 2 s)
+20:13:07    #1 presence-absence | LOSO: India held out     | KNN                   done (loaded from cache, 2 s)
+20:13:07    #1 presence-absence | LOSO: India held out     | MLP                   done (loaded from cache, 74 s)
+20:13:07    #1 presence-absence | LOSO: China held out     | Random forest         done (loaded from cache, 46 s)
+20:13:07    #1 presence-absence | LOSO: China held out     | Extra trees           done (loaded from cache, 35 s)
+20:13:07    #1 presence-absence | LOSO: China held out     | XGBoost               done (loaded from cache, 3 s)
+20:13:07    #1 presence-absence | LOSO: China held out     | HistGradientBoosting  done (loaded from cache, 52 s)
+20:13:07    #1 presence-absence | LOSO: China held out     | Ridge                 done (loaded from cache, 1 s)
+20:13:07    #1 presence-absence | LOSO: China held out     | LASSO                 done (loaded from cache, 15 s)
+20:13:07    #1 presence-absence | LOSO: China held out     | Elastic net           done (loaded from cache, 24 s)
+20:13:07    #1 presence-absence | LOSO: China held out     | SVM (RBF)             done (loaded from cache, 2 s)
+20:13:07    #1 presence-absence | LOSO: China held out     | KNN                   done (loaded from cache, 2 s)
+20:13:07    #1 presence-absence | LOSO: China held out     | MLP                   done (loaded from cache, 88 s)
+20:20:30  === finished in 56.6 min; results in ../new_results/CRC_RUN/results ===

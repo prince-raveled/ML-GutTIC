@@ -1,0 +1,24 @@
+test,comparison,models,median_difference,models_higher,models_lower,wilcoxon_p,smallest_possible_p,p_holm,smallest_possible_p_holm
+mixed CV,#2 MMUPHin + Disease vs #1 uncorrected,10,0.008002883922134107,6,4,0.431640625,0.001953125,1.0,0.044921875
+LOSO: India held out,#2 MMUPHin + Disease vs #1 uncorrected,10,0.11001011122345813,10,0,0.001953125,0.001953125,0.044921875,0.044921875
+LOSO: China held out,#2 MMUPHin + Disease vs #1 uncorrected,10,0.03434343434343429,9,1,0.013671875,0.001953125,0.19140625,0.044921875
+within India,#2 MMUPHin + Disease vs #1 uncorrected,10,0.02264914054600614,8,2,0.02734375,0.001953125,0.328125,0.044921875
+within China,#2 MMUPHin + Disease vs #1 uncorrected,10,-0.019079685746352548,2,8,0.009765625,0.001953125,0.15625,0.044921875
+mixed CV,#3 MMUPHin study only vs #1 uncorrected,10,0.009300648882480167,8,2,0.013671875,0.001953125,0.19140625,0.044921875
+LOSO: India held out,#3 MMUPHin study only vs #1 uncorrected,10,0.06905965621840252,10,0,0.001953125,0.001953125,0.044921875,0.044921875
+LOSO: China held out,#3 MMUPHin study only vs #1 uncorrected,10,0.00493827160493826,5,5,0.4921875,0.001953125,1.0,0.044921875
+within India,#3 MMUPHin study only vs #1 uncorrected,10,0.004676440849342822,7,3,0.431640625,0.001953125,1.0,0.044921875
+within China,#3 MMUPHin study only vs #1 uncorrected,10,0.012794612794612803,7,3,0.130859375,0.001953125,1.0,0.044921875
+mixed CV,#4 MMUPHin + Disease (from #1) vs #1 uncorrected,10,0.005353280461427468,6,4,0.921875,0.001953125,1.0,0.044921875
+LOSO: India held out,#4 MMUPHin + Disease (from #1) vs #1 uncorrected,10,0.008518705763397194,6,4,0.921875,0.001953125,1.0,0.044921875
+LOSO: China held out,#4 MMUPHin + Disease (from #1) vs #1 uncorrected,10,-0.007968574635241255,4,6,0.625,0.001953125,1.0,0.044921875
+within India,#4 MMUPHin + Disease (from #1) vs #1 uncorrected,10,0.008038422649140675,8,2,0.201171875,0.001953125,1.0,0.044921875
+within China,#4 MMUPHin + Disease (from #1) vs #1 uncorrected,10,0.004040404040404066,6,4,0.322265625,0.001953125,1.0,0.044921875
+mixed CV,#1 presence-absence vs #1 uncorrected,10,0.008507570295602063,9,1,0.037109375,0.001953125,0.408203125,0.044921875
+LOSO: India held out,#1 presence-absence vs #1 uncorrected,10,0.1527805864509606,9,1,0.00390625,0.001953125,0.078125,0.044921875
+LOSO: China held out,#1 presence-absence vs #1 uncorrected,10,0.07800224466891142,10,0,0.001953125,0.001953125,0.044921875,0.044921875
+mixed CV,#4 MMUPHin + Disease (from #1) vs #3 MMUPHin study only,10,-0.007642393655371171,2,8,0.009765625,0.001953125,0.15625,0.044921875
+LOSO: India held out,#4 MMUPHin + Disease (from #1) vs #3 MMUPHin study only,10,-0.06511627906976736,1,9,0.00390625,0.001953125,0.078125,0.044921875
+LOSO: China held out,#4 MMUPHin + Disease (from #1) vs #3 MMUPHin study only,10,-0.010044893378226727,1,8,0.0078125,0.00390625,0.1328125,0.08984375
+within India,#4 MMUPHin + Disease (from #1) vs #3 MMUPHin study only,10,0.003993933265925231,9,1,0.00390625,0.001953125,0.078125,0.044921875
+within China,#4 MMUPHin + Disease (from #1) vs #3 MMUPHin study only,10,-0.008080808080808188,4,6,0.6953125,0.001953125,1.0,0.044921875

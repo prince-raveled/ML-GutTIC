@@ -1,0 +1,3 @@
+input,selected_in,selected_model,selection_AUROC,confirmed_on,confirmed_AUROC_mean,confirmed_AUROC_sd,confirmed_AUROC_CI,confirmed_AUPRC_mean,confirmed_MCC_mean
+#2 MMUPHin + Disease,within India,SVM (RBF),0.9102123356926187,LOSO: China held out,0.7416386083052748,0.019003611460185404,0.613-0.861,0.7417906373434014,0.2355474188016053
+#2 MMUPHin + Disease,within China,SVM (RBF),0.7991021324354657,LOSO: India held out,0.7688574317492417,0.021848784046761036,0.666-0.859,0.808446315469968,0.374531999716057

@@ -1,0 +1,5 @@
+input_a,input_b,supported_a,supported_b,shared,only_a,only_b,jaccard
+#1 uncorrected,#2 MMUPHin + Disease,0,2,0,,"Faecalibacillus, Fusobacterium_C",0.0
+#1 uncorrected,#3 MMUPHin study only,0,0,0,,,
+#1 uncorrected,#4 MMUPHin + Disease (from #1),0,0,0,,,
+#3 MMUPHin study only,#4 MMUPHin + Disease (from #1),0,0,0,,,

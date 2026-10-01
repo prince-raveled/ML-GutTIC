@@ -1,0 +1,48 @@
+{
+  "condition": "CRC",
+  "case": "CRC",
+  "control": "Healthy",
+  "files": {
+    "input1": "../CRC_inputs/10% Relative abundance merged raw file.tsv",
+    "input2": "../CRC_inputs/10% batch-corrected relative abundance file-covariate=disesase.tsv",
+    "input3": "../CRC_inputs/RA+10%+batchnormal_CRC.tsv",
+    "input4": "../CRC_inputs/RA+10%+batchcovariate_CRC.tsv",
+    "meta": "../CRC_inputs/metadata_with_studyid.tsv"
+  },
+  "seeds": [
+    12345,
+    1,
+    7,
+    2024,
+    99
+  ],
+  "quick": false,
+  "class_weights": "per test (see <input>/class_balance_per_test.csv)",
+  "imbalance_ratio_pooled": 1.0410958904109588,
+  "models": [
+    "rf",
+    "et",
+    "xgb",
+    "hgb",
+    "ridge",
+    "lasso",
+    "enet",
+    "svm",
+    "knn",
+    "mlp"
+  ],
+  "shap_permutations": 10,
+  "check4_loso_must_work": true,
+  "code_version": "2026-10-01",
+  "R": {},
+  "n_boot": 2000,
+  "minutes": 56.6,
+  "python": "3.12.14",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "xgboost": "3.4.1",
+  "shap": "0.52.0",
+  "matplotlib": "3.11.2"
+}

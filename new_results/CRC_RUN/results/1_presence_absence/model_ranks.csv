@@ -1,0 +1,31 @@
+input,test,model,average_rank,mean_AUROC
+#1 presence-absence,mixed CV,rf,3.0,0.8471881759192502
+#1 presence-absence,mixed CV,et,3.4,0.8454037490987742
+#1 presence-absence,mixed CV,ridge,3.8,0.8439437635183851
+#1 presence-absence,mixed CV,xgb,4.4,0.8400144196106705
+#1 presence-absence,mixed CV,mlp,4.6,0.8406633020908435
+#1 presence-absence,mixed CV,svm,5.0,0.8350757029560201
+#1 presence-absence,mixed CV,enet,6.0,0.8270007209805336
+#1 presence-absence,mixed CV,hgb,6.0,0.8243691420331652
+#1 presence-absence,mixed CV,lasso,8.8,0.8086697909156453
+#1 presence-absence,mixed CV,knn,10.0,0.7870583994232155
+#1 presence-absence,LOSO: India held out,et,1.4,0.7918099089989888
+#1 presence-absence,LOSO: India held out,rf,3.0,0.7626895854398382
+#1 presence-absence,LOSO: India held out,svm,4.2,0.7529828109201213
+#1 presence-absence,LOSO: India held out,hgb,4.4,0.7520728008088978
+#1 presence-absence,LOSO: India held out,ridge,4.6,0.7511627906976746
+#1 presence-absence,LOSO: India held out,enet,4.8,0.7491405460060667
+#1 presence-absence,LOSO: India held out,mlp,6.6,0.7150657229524773
+#1 presence-absence,LOSO: India held out,lasso,7.0,0.7194135490394339
+#1 presence-absence,LOSO: India held out,xgb,9.4,0.6397371081900911
+#1 presence-absence,LOSO: India held out,knn,9.6,0.628665318503539
+#1 presence-absence,LOSO: China held out,rf,3.0,0.756341189674523
+#1 presence-absence,LOSO: China held out,et,3.2,0.7525252525252526
+#1 presence-absence,LOSO: China held out,ridge,3.8,0.7510662177328843
+#1 presence-absence,LOSO: China held out,mlp,4.5,0.7434343434343434
+#1 presence-absence,LOSO: China held out,xgb,4.8,0.7396184062850729
+#1 presence-absence,LOSO: China held out,hgb,5.2,0.7438832772166105
+#1 presence-absence,LOSO: China held out,enet,5.8,0.7369248035914703
+#1 presence-absence,LOSO: China held out,lasso,7.0,0.726374859708193
+#1 presence-absence,LOSO: China held out,svm,8.0,0.7225589225589226
+#1 presence-absence,LOSO: China held out,knn,9.7,0.6590347923681256

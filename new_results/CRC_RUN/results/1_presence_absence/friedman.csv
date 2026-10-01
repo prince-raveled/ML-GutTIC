@@ -1,0 +1,4 @@
+input,test,models,blocks_seeds,chi2,p
+#1 presence-absence,mixed CV,10,5,25.887272727272745,0.002131561999434453
+#1 presence-absence,LOSO: India held out,10,5,34.22181818181821,8.16681499777157e-05
+#1 presence-absence,LOSO: China held out,10,5,23.18048780487807,0.005803443304412751

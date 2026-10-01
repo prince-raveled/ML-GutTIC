@@ -1,0 +1,4 @@
+input,test,imbalance_ratio,class_weights
+#1 presence-absence,mixed CV,1.041,OFF
+#1 presence-absence,LOSO: India held out,1.222,OFF
+#1 presence-absence,LOSO: China held out,1.07,OFF

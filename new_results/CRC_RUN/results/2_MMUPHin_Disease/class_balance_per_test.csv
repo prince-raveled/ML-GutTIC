@@ -1,0 +1,6 @@
+input,test,imbalance_ratio,class_weights
+#2 MMUPHin + Disease,mixed CV,1.041,OFF
+#2 MMUPHin + Disease,LOSO: India held out,1.222,OFF
+#2 MMUPHin + Disease,LOSO: China held out,1.07,OFF
+#2 MMUPHin + Disease,within India,1.07,OFF
+#2 MMUPHin + Disease,within China,1.222,OFF
